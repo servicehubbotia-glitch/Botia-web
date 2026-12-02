@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko" data-botia-lang="ko" data-botia-path="/delete-account.html" dir="ltr" data-botia-translation="ko"><head>
+<meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title id="meta_title">BOTIA — 계정 및 데이터 삭제</title>
+<meta id="meta_description" content="BOTIA 계정 및 관련 데이터의 삭제를 요청하는 방법." name="description">
+<meta name="robots" content="noindex,follow">
+<link href="https://www.botia-safefood.com/ko/delete-account.html" rel="canonical">
+<link href="/botia_jar_512.png" rel="icon" type="image/png">
+<link as="style" href="/botia-landing.css" rel="preload">
+<link href="/botia-landing.css" rel="stylesheet">
+<link as="style" href="/botia/assets/botia-pages.css" rel="preload">
+<link href="/botia/assets/botia-pages.css" rel="stylesheet">
+<style>
+  .landing { max-width: 680px; margin: 0 auto; padding: 8px 20px 40px; }
+  .hero { padding: 16px 0 0; text-align: center; }
+  .hero img { width: 84px; height: 84px; margin-bottom: 16px; }
+  h1 { font-size: 1.6rem; color: var(--botia-text); margin-bottom: 8px; }
+  .subtitle { font-size: 1rem; color: var(--botia-text-muted); margin-bottom: 32px; }
+  h2 {
+    font-size: 1.15rem; color: var(--botia-accent);
+    margin: 32px 0 12px; line-height: 1.3;
+  }
+  p, li { color: var(--botia-text-muted); font-size: 0.97rem; line-height: 1.7; }
+  ul { padding-left: 22px; margin-bottom: 16px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--botia-accent); }
+  .box {
+    background: rgba(var(--botia-surface-rgb), 0.9);
+    border: 1px solid rgba(190,122,72,0.35);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 20px 0;
+  }
+  .box strong { color: var(--botia-text-soft); }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  th, td {
+    text-align: left; padding: 10px 8px;
+    border-bottom: 1px solid rgba(190,122,72,0.18);
+    font-size: 0.92rem; color: var(--botia-text-muted);
+  }
+  th { color: var(--botia-text-soft); font-weight: 600; }
+  .footer-note {
+    font-size: 0.8rem; color: var(--botia-text-subtle); line-height: 1.6;
+    border-top: 1px solid rgba(190,122,72,0.15);
+    margin-top: 36px; padding-top: 18px;
+  }
+</style>
+<link href="/botia/assets/menu.css" rel="stylesheet">
+<script src="/botia/assets/js/menu.js"></script>
+<link href="/botia/assets/footer.css" rel="stylesheet">
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:title" content="BOTIA — 계정 및 데이터 삭제"><meta property="og:description" content="BOTIA 계정 및 관련 데이터의 삭제를 요청하는 방법."><meta property="og:locale" content="ko_KR"><meta property="og:url" content="https://www.botia-safefood.com/ko/delete-account.html"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/delete-account.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/delete-account.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/delete-account.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/delete-account.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/delete-account.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/delete-account.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/delete-account.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/delete-account.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/delete-account.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/delete-account.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/delete-account.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/delete-account.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/delete-account.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/delete-account.html"><link rel="alternate" hreflang="ko" href="https://www.botia-safefood.com/ko/delete-account.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/delete-account.html"><link rel="manifest" href="/ko/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header" data-botia-module="delete-account" dir="ltr">
+
+<button aria-label="메뉴" id="menuBtn">☰</button>
+<div class="botia-header-bar">
+  <div class="botia-nav-left">
+    <a href="/ko/"><img alt="BOTIA" class="nav-logo" src="/botia_jar_512.png" style="width:28px;height:28px;"></a>
+  </div>
+</div>
+
+<aside class="botia-ios-install" hidden="hidden"><span>BOTIA를 설치하려면 공유 버튼을 누른 다음 ‘홈 화면에 추가’를 선택하세요.</span><button type="button">닫기</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/delete-account.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/delete-account.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/delete-account.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/delete-account.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/delete-account.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/delete-account.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/delete-account.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/delete-account.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/delete-account.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/delete-account.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/delete-account.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/delete-account.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/delete-account.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/delete-account.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+<a href="/ko/delete-account.html" lang="ko" hreflang="ko" dir="auto">한국어</a>
+</nav></noscript><main class="landing">
+
+  <section class="hero">
+    <img alt="BOTIA" src="/botia_jar_512.png">
+    <h1 id="h1">BOTIA 계정 및 데이터 삭제</h1>
+    <p class="subtitle" id="subtitle">BOTIA는 ServiceHub, Tilburg, 네덜란드에 의해 개발되었다.</p>
+  </section>
+
+  <p id="intro">이 페이지에서는 BOTIA 계정의 삭제 및 해당 계정과 관련된 데이터, 삭제된 내용 및 유지된 내용을 요청하는 방법을 설명합니다.</p>
+
+  <h2 id="how_title">삭제를 요청하는 방법</h2>
+
+  <div class="box">
+    <p style="margin-bottom:12px;">
+      <strong id="step1_label">1.</strong> <span data-botia-copy="send_email">다음 주소로 이메일을 보내세요</span> <a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a>
+    </p>
+    <p style="margin-bottom:12px;">
+      <strong id="step2_label">2.</strong> <span id="step2">"BOTIA 계정 삭제"를 제목 줄로 사용하십시오.</span>
+    </p>
+    <p style="margin-bottom:12px;">
+      <strong id="step3_label">3.</strong> <span id="step3">BOTIA에 로그인하는 데 사용하는 것과 동일한 Google 계정에서 전송합니다. 이것이 우리가 당신의 기록을 확인하는 방법입니다.</span>
+    </p>
+    <p style="margin-bottom:0;">
+      <strong id="step4_label">4.</strong> <span id="step4">우리는 이메일로 요청을 확인하고 30 일 이내에 삭제를 완료합니다.</span>
+    </p>
+  </div>
+
+  <p id="cancellation_note">당신은 이유를 줄 필요가 없습니다. 또한 구독을 먼저 취소하지 않고 언제든지 삭제를 요청할 수 있지만 구독을 취소하는 것은 Google Play을 통해 별도로 관리됩니다.</p>
+
+  <h2 id="stores_title">BOTIA 스토어</h2>
+
+  <p id="stores_intro">BOTIA는 가능한 한 적게 유지되도록 설계되었습니다. 귀하의 이름, 이메일 주소, 사진 또는 스캔 기록을 저장하지 않습니다.</p>
+
+  <table>
+    <tbody><tr>
+      <th id="th_data">데이터</th>
+      <th id="th_kept">보관</th>
+      <th id="th_on_deletion">삭제 시</th>
+    </tr>
+    <tr>
+      <td id="row_uid">익명 사용자 식별자</td>
+      <td id="row_uid_kept">예</td>
+      <td id="row_uid_deletion">삭제됨</td>
+    </tr>
+    <tr>
+      <td id="row_google_hash">Hashed Google 식별자(편도, 이메일로 되돌릴 수 없음)</td>
+      <td id="row_google_hash_kept">예</td>
+      <td id="row_google_hash_deletion">삭제됨</td>
+    </tr>
+    <tr>
+      <td id="row_counters">스캔 카운터 및 마지막 사용 날짜</td>
+      <td id="row_counters_kept">예</td>
+      <td id="row_counters_deletion">삭제됨</td>
+    </tr>
+    <tr>
+      <td id="row_lang">언어 및 국가 코드</td>
+      <td id="row_lang_kept">예</td>
+      <td id="row_lang_deletion">삭제됨</td>
+    </tr>
+    <tr>
+      <td id="row_subscription">구독 상태 및 구매 토큰</td>
+      <td id="row_subscription_kept">예</td>
+      <td id="row_subscription_deletion">삭제됨</td>
+    </tr>
+    <tr>
+      <td id="row_photos">라벨 사진</td>
+      <td id="row_photos_kept">아니요</td>
+      <td id="row_photos_deletion">저장하지 않음</td>
+    </tr>
+    <tr>
+      <td id="row_profile">이름, 이메일 주소, 프로필 사진</td>
+      <td id="row_profile_kept">아니요</td>
+      <td id="row_profile_deletion">저장하지 않음</td>
+    </tr>
+  </tbody></table>
+
+  <h2 id="kept_title">삭제 후 보관되는 사항</h2>
+
+  <p id="kept_intro">계정이 삭제되면 위에서 설명한 레코드가 제거되어 복구 할 수 없습니다.</p>
+
+  <p id="kept_paragraph">두 가지가 삭제되지 않습니다, 어느 쪽도 당신을 식별:</p>
+
+  <ul>
+    <li id="kept_item1">익명의 스캔 기록. BOTIA는 검출 정확도를 향상시키기 위해 사용자 식별자가 부착되지 않은 라벨에서 읽은 성분 텍스트를 유지합니다. 이러한 기록은 귀하에게 다시 연결될 수 없습니다.</li>
+    <li id="kept_item2">Google이 보유한 지불 기록. 구매는 BOTIA가 아닌 Google Play에 의해 처리됩니다. Google은 자체 보유 규칙에 따라 자체 거래 기록을 보관합니다. BOTIA는 삭제할 수 없습니다.</li>
+  </ul>
+
+  <h2 id="contact_title">문의</h2>
+
+  <div class="box">
+    <p style="margin-bottom:6px;" id="contact_name">ServiceHub</p>
+    <p style="margin-bottom:6px;" id="contact_address">Kolvelseweg 165, 5025 JD 틸부르크, 네덜란드</p>
+    <p style="margin-bottom:6px;" id="contact_kvk">KvK 42023784 · VAT NL005436838B84</p>
+    <p style="margin-bottom:0;">
+      <a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a>
+    </p>
+  </div>
+
+  <p class="footer-note">
+    <span id="footer_text_before">자세히 보기 Our</span>
+    <a href="/ko/privacy.html" id="footer_privacy">개인 정보 보호 정책</a>
+    <span id="footer_text_and">그리고</span>
+    <a href="/ko/legal.html" id="footer_legal">법적 고지</a>.
+  </p>
+
+<p class="botia-app-invite">BOTIA는 식품 라벨을 읽습니다. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=ko">Google Play에서 Android 앱을 다운로드하세요.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">회사</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">문의</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/ko/help.html">도움말 및 자주 묻는 질문</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">법적 고지</h4>
+      <p class="footer-text"><a href="/ko/privacy.html">개인정보 처리방침</a></p>
+      <p class="footer-text"><a href="/ko/legal.html">법적 고지</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">BOTIA 체험하기</h4>
+      <p class="footer-text"><a href="/ko/try.html">BOTIA 체험하기</a></p>
+      <p class="footer-text">라벨을 촬영하고 라벨만으로 알기 어려운 점을 살펴보세요.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA는 WHO, EFSA, 유럽위원회, FDA 등 보건·식품 당국이나 과학 연구를 대신하지 않습니다. 복잡한 식품 관련 근거를 라벨을 읽을 때 활용할 수 있도록 쉽게 풀어 설명합니다.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+<script defer src="/botia/assets/js/i18n-loader.js"></script>
+<script src="/botia/assets/js/footer.js"></script>
+
+
+</body></html>

@@ -1,0 +1,46 @@
+{
+  "name": "열량",
+  "e_code": "",
+  "module_icon": "energy.png",
+  "aliases": "kilojoules, kilocalories, Calories",
+  "what_is_title": "어떤 원재료인가요?",
+  "what_is": "열량은 음식이 제공하는 열량의 양입니다. 영양 라벨은 일반적으로 킬로줄, 킬로칼로리, 또는 둘 다로 표시됩니다.",
+  "why_botia_title": "BOTIA가 이 원재료를 표시하는 이유",
+  "why_botia": "열량 그림은 선언 된 총 금액을 알려주지 만 열량이 지방, 탄수화물, 단백질 또는 다른 열량 제공 구성 요소간에 어떻게 분배되는지는 알려주지 않습니다. BOTIA는 선언된 값을 규제적인 계산 규칙과 그 값을 해석하는 데 사용되는 증거와 분리하여 관리합니다.",
+  "can_title": "BOTIA가 할 수 있는 일",
+  "can_1": "영양 라벨에 선언 된 열량 값을 읽고 그 단위와 기초를 보존하십시오.",
+  "can_2": "kilojoules와 kilocalories는 둘 다 선언될 때 분리되 유지하십시오.",
+  "can_3": "선언 된 가치를 해당 규제 정보 및 관련있는 문서화 된 증거와 연결하십시오.",
+  "cannot_title": "BOTIA가 할 수 없는 일",
+  "cannot_1": "열량만으로 식품의 전체 영양 성분을 알 수 없습니다.",
+  "cannot_2": "영양표시만으로 개인에게 적절한 열량 섭취량을 정할 수 없습니다.",
+  "cannot_3": "열량 수치가 표시되지 않았다고 해서 0으로 볼 수 없습니다.",
+  "sources_title": "출처",
+  "back-button": "← 뒤로",
+  "title": "열량",
+  "description": "열량은 음식이 제공하는 열량의 양입니다. 영양 라벨은 일반적으로 킬로줄, 킬로칼로리, 또는 둘 다로 표시됩니다.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "EU 규정(EU) No 1169/2011 (2025년 4월 1일 체결)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 식품의 영양 표시",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "건강 캐나다 - 영양 표시 : 일일 값 표",
+      "url": "https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html"
+    },
+    {
+      "label": "중국 NHC - GB 28050-2025 영양 라벨링",
+      "url": "https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml"
+    }
+  ],
+  "robot_answers": [
+    "열량은 시장별 계산 및 반올림 규칙에 따라 여러 구성 요소에서 계산되기 때문에. 탄수화물 수치만으로는 라벨의 칼로리를 정확하게 재구성하기에 충분하지 않습니다.",
+    "라벨링 시스템 및 임계값은 국가마다 다르기 때문입니다. 같은 수치가 한 시장에서는 경고를 유발할 수 있고 다른 시장에서는 그렇지 않을 수 있습니다.",
+    "왜냐하면 \"0\"은 열량의 완전한 부재가 아닌 둥근 값일 수 있기 때문이다. 부분 당 소량은 레테르를 붙이는 체계가 선언될 것을 요구하는 문턱의 밑에 떨어질지도 모릅니다."
+  ]
+}

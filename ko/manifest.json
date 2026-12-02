@@ -1,0 +1,47 @@
+{
+  "name": "BOTIA SafeFood",
+  "short_name": "BOTIA",
+  "description": "BOTIA는 식품 라벨을 읽습니다. 과학적 근거를 확인하고 직접 판단하세요.",
+  "start_url": "/ko/try.html",
+  "display": "standalone",
+  "background_color": "#080505",
+  "theme_color": "#e6a06b",
+  "icons": [
+    {
+      "src": "/botia/assets/pwa/robot-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/botia/assets/pwa/robot-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/botia/assets/pwa/robot-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/botia/assets/pwa/robot-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.botia.safefood",
+      "id": "com.botia.safefood"
+    }
+  ],
+  "prefer_related_applications": false,
+  "lang": "ko",
+  "id": "/",
+  "scope": "/",
+  "dir": "ltr"
+}

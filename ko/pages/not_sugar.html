@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="ko" data-botia-lang="ko" data-botia-path="/pages/not_sugar.html" dir="ltr" data-botia-translation="ko"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>BOTIA — 설탕 이외의 단맛</title>
+
+  <meta name="description" content="감미료는 거의 또는 전혀 열량을 포함하지 않으면서 단맛을 더해줍니다. 일부는 설탕이 아닌 감미료입니다. 또 다른 일부는 설탕 알코올로, 칼로리를 제공합니다. 이들은 ‘라이트’, ‘제로’, ‘디톨’이라고 표시된 제품에 사용됩니다.">
+
+  <meta property="og:title" content="BOTIA — 설탕 이외의 단맛">
+  <meta property="og:description" content="감미료는 거의 또는 전혀 열량을 포함하지 않으면서 단맛을 더해줍니다. 일부는 설탕이 아닌 감미료입니다. 또 다른 일부는 설탕 알코올로, 칼로리를 제공합니다. 이들은 ‘라이트’, ‘제로’, ‘디톨’이라고 표시된 제품에 사용됩니다.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/ko/pages/not_sugar.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — 설탕 이외의 단맛">
+  <meta name="twitter:description" content="감미료는 거의 또는 전혀 열량을 포함하지 않으면서 단맛을 더해줍니다. 일부는 설탕이 아닌 감미료입니다. 또 다른 일부는 설탕 알코올로, 칼로리를 제공합니다. 이들은 ‘라이트’, ‘제로’, ‘디톨’이라고 표시된 제품에 사용됩니다.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/ko/pages/not_sugar.html">
+
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <!-- hreflang -->
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — 설탕 이외의 단맛", "description": "감미료는 거의 또는 전혀 열량을 포함하지 않으면서 단맛을 더해줍니다. 일부는 설탕이 아닌 감미료입니다. 또 다른 일부는 설탕 알코올로, 칼로리를 제공합니다. 이들은 ‘라이트’, ‘제로’, ‘디톨’이라고 표시된 제품에 사용됩니다.", "url": "https://www.botia-safefood.com/ko/pages/not_sugar.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA Food Transparency"}, "inLanguage": "ko"}</script>
+
+  <style>
+    :root {
+      --page-bg: var(--botia-bg);
+      --page-panel: var(--botia-surface);
+      --page-panel2: var(--botia-surface-2);
+
+      --page-text: var(--botia-text);
+      --page-muted: var(--botia-text-muted);
+      --page-soft: var(--botia-text-subtle);
+
+      --page-accent: var(--botia-accent);
+      --page-accent2: var(--botia-text-soft);
+
+      --page-line: rgba(190, 122, 72, .28);
+      --page-shadow: 0 18px 60px rgba(0, 0, 0, .38);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 20% 5%,
+          rgba(100, 28, 35, .15),
+          transparent 34rem
+        ),
+        radial-gradient(
+          circle at 80% 20%,
+          rgba(138, 74, 37, .10),
+          transparent 30rem
+        ),
+        linear-gradient(
+          180deg,
+          var(--botia-bg-2),
+          var(--botia-bg) 50%,
+          var(--botia-bg)
+        );
+
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .sweetener-wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+
+    /* =====================================================
+       HERO
+       ===================================================== */
+
+    .sweetener-hero {
+      padding: 46px 0 36px;
+    }
+
+    .sweetener-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 280px;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .sweetener-hero-copy {
+      min-width: 0;
+    }
+
+    .sweetener-hero h1 {
+      max-width: 900px;
+
+      margin: 0 0 14px;
+
+      color: var(--page-text);
+
+      font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+      line-height: .95;
+
+      letter-spacing: -.055em;
+
+      font-weight: 900;
+    }
+
+    .sweetener-hero .subtitle {
+      margin: 0 0 8px;
+
+      color: var(--page-accent);
+
+      font-size: 1.05rem;
+      line-height: 1.55;
+
+      font-weight: 800;
+    }
+
+    .sweetener-hero .description {
+      max-width: 720px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* =====================================================
+       ICONO SWEETENERS
+       ===================================================== */
+
+    .sweetener-icon-stage {
+      min-height: 230px;
+      width: 270px;
+
+      display: grid;
+      place-items: center;
+      justify-self: end;
+
+      overflow: visible;
+    }
+
+    .sweetener-main-icon {
+      width: 240px;
+      max-width: 240px;
+      height: auto;
+      max-height: 230px;
+
+      position: relative;
+      z-index: 2;
+
+      object-fit: contain;
+      margin: 0;
+
+      animation: none !important;
+      transform: none !important;
+
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .22));
+    }
+
+
+    /* =====================================================
+       WHY
+       ===================================================== */
+
+    .sweetener-why {
+      padding: 52px 0;
+    }
+
+    .sweetener-why-box {
+      padding: 26px;
+
+      border: 1px solid var(--page-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at 15% 25%,
+          rgba(148, 61, 50, .11),
+          transparent 22rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .90)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .sweetener-why-box h2 {
+      max-width: 850px;
+
+      margin: 0 0 18px;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.8rem, 3.1vw, 2.7rem);
+      line-height: 1.04;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .sweetener-why-box p {
+      max-width: 900px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1.02rem;
+      line-height: 1.7;
+    }
+
+
+    /* =====================================================
+       SECCIONES
+       ===================================================== */
+
+    .sweetener-section {
+      padding: 48px 0;
+    }
+
+    .sweetener-section-alt {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-bg-rgb), .45),
+          rgba(var(--botia-surface-2-rgb), .22)
+        );
+    }
+
+    .sweetener-section-head {
+      margin-bottom: 22px;
+    }
+
+    .sweetener-section-head h2 {
+      max-width: 760px;
+
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.75rem, 3vw, 2.6rem);
+      line-height: 1.05;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+
+    /* =====================================================
+       WHAT BOTIA LOOKS FOR
+       ===================================================== */
+
+    .sweetener-what-box {
+      padding: 24px;
+
+      border: 1px solid var(--page-line);
+      border-radius: 26px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(var(--botia-surface-2-rgb), .84),
+          rgba(var(--botia-bg-rgb), .94)
+        );
+    }
+
+    .sweetener-what-box h2 {
+      margin: 0 0 18px;
+
+      color: var(--page-accent2);
+
+      font-size: clamp(1.9rem, 3.5vw, 3rem);
+      line-height: 1.08;
+
+      letter-spacing: -.035em;
+
+      font-weight: 900;
+    }
+
+    .sweetener-what-box p {
+      max-width: 900px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* =====================================================
+       RELATED INGREDIENTS — 10 ENLACES CONSERVADOS
+       ===================================================== */
+
+    .sweetener-ingredient-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+      gap: 14px;
+    }
+
+    .sweetener-ingredient-card {
+      min-height: 110px;
+
+      display: flex;
+      align-items: flex-end;
+
+      padding: 18px;
+
+      text-decoration: none;
+
+      border: 1px solid var(--page-line);
+      border-radius: 20px;
+
+      background:
+        radial-gradient(
+          circle at 88% 10%,
+          rgba(230, 160, 107, .10),
+          transparent 10rem
+        ),
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+
+      transition:
+        transform .18s ease,
+        border-color .18s ease,
+        background .18s ease;
+    }
+
+    .sweetener-ingredient-card:hover,
+    .sweetener-ingredient-card:focus-visible {
+      transform: translateY(-3px);
+
+      border-color: rgba(230, 160, 107, .56);
+
+      background: rgba(var(--botia-surface-2-rgb), .90);
+
+      outline: none;
+    }
+
+    .sweetener-ingredient-card span {
+      color: var(--page-text);
+
+      font-size: 1rem;
+      line-height: 1.3;
+
+      font-weight: 850;
+    }
+
+
+    /* =====================================================
+       CAN / CANNOT
+       ===================================================== */
+
+    .sweetener-can-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+    }
+
+    .sweetener-can-card {
+      padding: 26px;
+
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .sweetener-can-card.can {
+      border: 1px solid rgba(100, 180, 100, .38);
+    }
+
+    .sweetener-can-card.cannot {
+      border: 1px solid rgba(180, 100, 100, .38);
+    }
+
+    .sweetener-can-card h2 {
+      margin: 0 0 24px;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      line-height: 1.1;
+
+      font-weight: 900;
+    }
+
+    .sweetener-can-card ul {
+      margin: 0;
+      padding: 0;
+
+      list-style: none;
+    }
+
+    .sweetener-can-card li {
+      position: relative;
+
+      margin-bottom: 14px;
+      padding-left: 28px;
+
+      color: var(--page-muted);
+
+      font-size: .96rem;
+      line-height: 1.6;
+    }
+
+    .sweetener-can-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .sweetener-can-card.can li::before {
+      content: "✓";
+
+      position: absolute;
+      left: 0;
+
+      color: var(--botia-can);
+
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .sweetener-can-card.cannot li::before {
+      content: "×";
+
+      position: absolute;
+      left: 1px;
+
+      color: var(--botia-cannot);
+
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+
+    /* =====================================================
+       CIERRE
+       ===================================================== */
+
+    .sweetener-closing {
+      padding: 54px 0 62px;
+    }
+
+    .sweetener-closing-box {
+      padding: 26px;
+
+      text-align: center;
+
+      border: 1px solid var(--page-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at center,
+          rgba(148, 61, 50, .11),
+          transparent 28rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .92)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .closing-claim {
+      max-width: 850px;
+
+      margin: 0 auto 30px;
+
+      color: var(--page-accent2);
+
+      font-size: clamp(1.5rem, 3vw, 2.35rem);
+      line-height: 1.4;
+
+      letter-spacing: -.025em;
+
+      font-weight: 850;
+    }
+
+    .source-links {
+      max-width: 940px;
+
+      margin: 0 auto 28px;
+
+      color: var(--page-soft);
+
+      font-size: .86rem;
+      line-height: 1.8;
+    }
+
+    .source-links a {
+      color: var(--page-accent);
+
+      text-decoration: none;
+    }
+
+    .source-links a:hover,
+    .source-links a:focus-visible {
+      color: var(--page-accent2);
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 46px;
+
+      padding: 0 20px;
+
+      border: 1px solid rgba(230, 160, 107, .55);
+      border-radius: 999px;
+
+      background: rgba(190, 122, 72, .12);
+
+      color: var(--page-accent2);
+
+      font-weight: 800;
+
+      text-decoration: none;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background: rgba(190, 122, 72, .24);
+      outline: none;
+    }
+
+
+    /* FOOTER */
+
+    #botia-footer {
+      width: 100%;
+    }
+
+
+    /* RTL */
+
+    body[dir="rtl"] .sweetener-hero-grid {
+      direction: rtl;
+    }
+
+    body[dir="rtl"] .sweetener-why-box,
+    body[dir="rtl"] .sweetener-what-box,
+    body[dir="rtl"] .sweetener-ingredient-card,
+    body[dir="rtl"] .sweetener-can-card {
+      text-align: right;
+    }
+
+    body[dir="rtl"] .sweetener-can-card li {
+      padding-left: 0;
+      padding-right: 28px;
+    }
+
+    body[dir="rtl"] .sweetener-can-card li::before {
+      left: auto;
+      right: 0;
+    }
+
+
+    /* RESPONSIVE */
+
+    @media (max-width: 1100px) {
+
+      .sweetener-ingredient-grid {
+        grid-template-columns:
+          repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 900px) {
+
+      .sweetener-hero-grid {
+        grid-template-columns:
+          minmax(0, 1fr)
+          180px;
+
+        gap: 35px;
+      }
+
+      .sweetener-icon-stage {
+        min-height: 145px;
+        width: 170px;
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .sweetener-wrap {
+        width: min(100% - 30px, 1180px);
+      }
+
+      .sweetener-hero {
+        padding: 48px 0 44px;
+      }
+
+      .sweetener-hero-grid {
+        grid-template-columns: minmax(0, 1fr) 112px;
+        gap: 18px;
+      }
+
+      .sweetener-hero h1 {
+        font-size: clamp(2.7rem, 13vw, 4.4rem);
+      }
+
+      .sweetener-icon-stage {
+        min-height: 104px;
+        width: 112px;
+      }
+
+      .sweetener-main-icon {
+        width: 108px;
+        max-width: 108px;
+      }
+
+      .sweetener-ingredient-grid,
+      .sweetener-can-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sweetener-section {
+        padding: 54px 0;
+      }
+
+      .sweetener-why {
+        padding: 58px 0;
+      }
+
+      .sweetener-why-box,
+      .sweetener-what-box,
+      .sweetener-closing-box {
+        padding: 30px 26px;
+      }
+
+      .sweetener-ingredient-card {
+        min-height: 125px;
+      }
+    }
+  </style>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<style id="botia-skip-link-fix">
+.skip-link {
+  position: absolute;
+  left: auto;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  z-index: 9999;
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="ko_KR"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/not_sugar.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/not_sugar.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/not_sugar.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/not_sugar.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/not_sugar.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/not_sugar.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/not_sugar.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/not_sugar.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/not_sugar.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/not_sugar.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/not_sugar.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/not_sugar.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/not_sugar.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/not_sugar.html"><link rel="alternate" hreflang="ko" href="https://www.botia-safefood.com/ko/pages/not_sugar.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/not_sugar.html"><link rel="manifest" href="/ko/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header botia-info-page" data-botia-module="not_sugar" dir="ltr">
+
+  <!-- CABECERA COMÚN -->
+
+  <button aria-label="메뉴" id="menuBtn">
+    ☰
+  </button>
+
+  <div class="botia-header-bar">
+
+    <div class="botia-nav-left">
+
+      <a href="/ko/">
+        <img alt="BOTIA" class="nav-logo" src="/botia_jar_512.png" style="width:28px;height:28px;">
+      </a>
+
+    </div>
+
+    <div class="lang-switcher">
+
+      <label class="sr-only" for="lang-select" style="
+          position:absolute;
+          width:1px;
+          height:1px;
+          overflow:hidden;
+          clip:rect(0,0,0,0);
+        ">언어 선택</label>
+
+      <select id="lang-select" data-botia-aria-label="select_language" aria-label="언어 선택" onchange="cambiarIdioma(this.value)">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      <option value="ko" selected>한국어</option></select>
+
+    </div>
+
+  </div>
+
+
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+
+
+  <aside class="botia-ios-install" hidden="hidden"><span>BOTIA를 설치하려면 공유 버튼을 누른 다음 ‘홈 화면에 추가’를 선택하세요.</span><button type="button">닫기</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/pages/not_sugar.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/pages/not_sugar.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/pages/not_sugar.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/pages/not_sugar.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/pages/not_sugar.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/pages/not_sugar.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/pages/not_sugar.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/pages/not_sugar.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/pages/not_sugar.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/pages/not_sugar.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/pages/not_sugar.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/pages/not_sugar.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/pages/not_sugar.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/pages/not_sugar.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+<a href="/ko/pages/not_sugar.html" lang="ko" hreflang="ko" dir="auto">한국어</a>
+</nav></noscript><main id="main-content">
+
+    <!-- HERO -->
+
+    <section class="sweetener-hero">
+
+      <div class="sweetener-wrap sweetener-hero-grid">
+
+        <div class="sweetener-hero-copy">
+
+          <h1 id="title">설탕 이외의 단맛</h1>
+
+          <p class="subtitle" id="subtitle">설탕이 아니라 또한 중립적이지 않습니다.</p>
+
+          <p class="description" id="description">감미료는 거의 또는 전혀 열량을 포함하지 않으면서 단맛을 더해줍니다. 일부는 설탕이 아닌 감미료입니다. 또 다른 일부는 설탕 알코올로, 칼로리를 제공합니다. 이들은 ‘라이트’, ‘제로’, ‘디톨’이라고 표시된 제품에 사용됩니다.</p>
+
+        </div>
+
+
+        <div class="sweetener-icon-stage">
+
+          <img class="sweetener-main-icon hero-logo" src="/botia/assets/sweeteners_capa.png" alt="BOTIA Not Sugar — non-sugar sweeteners" fetchpriority="high" onerror="this.src='/botia/assets/sweeteners.png'; this.onerror=null;">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY -->
+
+    <section class="sweetener-why">
+
+      <div class="sweetener-wrap">
+
+        <div class="sweetener-why-box">
+
+          <h2 id="why_title">왜 이것이 중요한가</h2>
+
+          <p id="why_body">WHO는 2023년에 체중 조절을 위해 설탕이 아닌 감미료를 사용하지 말 것을 권고했다. 그 권고는 조건부이고, 안전 평가가 아닙니다 - 증거가 체중 관리를 위한 장기 이득을 보여주지 않다는 것을, 이 물질이 안전하지 않다는 것을 진술합니다. 그것은 아스파탐, 아세설팜칼륨, 수크랄로스, 사카린, 사이클라메이트, 어드밴탐, 네오탐 및 스테비아 유래물에 적용합니다. 그것은 소비톨, maltitol, 자일리톨 및 에리스리톨과 같은 설탕 알콜에 적용되지 않으며, 가이드 라인은 열량을 제공하는 설탕 유도체이기 때문에 명시 적으로 제외됩니다.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHAT BOTIA LOOKS FOR -->
+
+    <section class="sweetener-section sweetener-section-alt">
+
+      <div class="sweetener-wrap">
+
+        <div class="sweetener-what-box">
+
+          <h2 id="what_title">BOTIA가 찾는 것</h2>
+
+          <p id="what_body">BOTIA는 두 개의 별개의 그룹을 감지합니다. 비 설탕 감미료 : 아스파탐 (E951), 아세설팜칼륨 (E950), 수크랄로스 (E955), 사카린 (E954), 사이클라메이트 (E952), 어드밴탐 (E969), 네오탐 (E961) 및 스테비올배당체 (E960). 그리고 설탕 알코올 : 소비톨, maltitol, 자일리톨 및 에리스리톨 - WHO 2023 권장 사항에 포함되지 않으며 칼로리가 포함되어 있습니다. 각각 다른 프로필이 있습니다.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- RELATED INGREDIENTS -->
+
+    <section class="sweetener-section">
+
+      <div class="sweetener-wrap">
+
+        <div class="sweetener-section-head">
+
+          <h2 id="ingredients_title">관련 재료</h2>
+
+        </div>
+
+
+        <div class="sweetener-ingredient-grid">
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/aspartame.html">
+            <span id="ingredient_aspartame">아스파탐 (E951)</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/acesulfame_k.html">
+            <span id="ingredient_acesulfame_k">아세설팜칼륨 (E950)</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/sucralose.html">
+            <span id="ingredient_sucralose">수크랄로스 (E955)</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/saccharin.html">
+            <span id="ingredient_saccharin">사카린 (E954)</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/cyclamates.html">
+            <span id="ingredient_cyclamates">사이클라메이트 (E952)</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/steviol_glycosides.html">
+            <span id="ingredient_steviol_glycosides">스테비아 (E960)</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/sorbitol.html">
+            <span id="ingredient_sorbitol">소비톨</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/maltitol.html">
+            <span id="ingredient_maltitol">말티톨은</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/xylitol.html">
+            <span id="ingredient_xylitol">자일리톨</span>
+          </a>
+
+
+          <a class="sweetener-ingredient-card" href="/ko/ingredients/erythritol.html">
+            <span id="ingredient_erythritol">에리스리톨</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CAN / CANNOT -->
+
+    <section class="sweetener-section sweetener-section-alt">
+
+      <div class="sweetener-wrap sweetener-can-grid">
+
+        <article class="sweetener-can-card can">
+
+          <h2 id="can_title">BOTIA가 할 수 있는 일</h2>
+
+          <ul>
+
+            <li id="can_1">상표에 선언되는 non-sugar 감미료를 검출하십시오</li>
+
+            <li id="can_2">다른 기준에 따라 떨어지는 설탕 알코올과 구별하십시오.</li>
+
+            <li id="can_3">'설탕없는'제품에 여러 감미료가 포함되어있는 경우 신호.</li>
+
+          </ul>
+
+        </article>
+
+
+        <article class="sweetener-can-card cannot">
+
+          <h2 id="cannot_title">BOTIA가 할 수 없는 일</h2>
+
+          <ul>
+
+            <li id="cannot_1">감미료가 특정 개인에게 안전한지 판단할 수 없습니다.</li>
+
+            <li id="cannot_2">개인의 하루 감미료 섭취량이나 누적 노출량을 계산할 수 없습니다.</li>
+
+            <li id="cannot_3">의료·영양 상담을 대신할 수 없습니다.</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CIERRE / FUENTES -->
+
+    <section class="sweetener-closing">
+
+      <div class="sweetener-wrap">
+
+        <div class="sweetener-closing-box">
+
+          <p class="closing-claim" id="closing">감미료 섭취량을 모니터링하는 경우 성분 목록과 영양 라벨을 모두 확인하십시오.</p>
+
+
+          <p class="source-links">
+
+            <span id="sources-label">출처</span>
+
+            <a href="https://www.who.int/publications/i/item/9789240073616" rel="noopener" target="_blank" data-botia-copy="who_sweeteners">WHO 비당류 감미료 지침(2023)</a>
+
+            ·
+
+            <a href="https://www.efsa.europa.eu/en/topics/topic/sweeteners" rel="noopener" target="_blank" data-botia-copy="efsa_sweeteners">EFSA 감미료 재평가</a>
+
+          </p>
+
+
+          <a class="cta-button" href="/ko/pages/evidence.html" id="back-link">← 근거 자료로 돌아가기</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  <p class="botia-app-invite">BOTIA는 식품 라벨을 읽습니다. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=ko">Google Play에서 Android 앱을 다운로드하세요.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">회사</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">문의</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/ko/help.html">도움말 및 자주 묻는 질문</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">법적 고지</h4>
+      <p class="footer-text"><a href="/ko/privacy.html">개인정보 처리방침</a></p>
+      <p class="footer-text"><a href="/ko/legal.html">법적 고지</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">BOTIA 체험하기</h4>
+      <p class="footer-text"><a href="/ko/try.html">BOTIA 체험하기</a></p>
+      <p class="footer-text">라벨을 촬영하고 라벨만으로 알기 어려운 점을 살펴보세요.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA는 WHO, EFSA, 유럽위원회, FDA 등 보건·식품 당국이나 과학 연구를 대신하지 않습니다. 복잡한 식품 관련 근거를 라벨을 읽을 때 활용할 수 있도록 쉽게 풀어 설명합니다.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+
+  <script defer src="/botia/assets/js/i18n-loader.js"></script>
+
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

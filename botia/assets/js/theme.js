@@ -7,6 +7,10 @@
   let preference = window.__botiaThemePreference || null;
   const labels = {
     en: ['Switch to dark mode', 'Switch to light mode'],
+    ko: [
+      "어두운 모드로 전환",
+      "밝은 모드로 전환"
+    ],
     es: ['Cambiar a modo oscuro', 'Cambiar a modo claro'],
     ar: ['التبديل إلى الوضع الداكن', 'التبديل إلى الوضع الفاتح'],
     de: ['Zum dunklen Modus wechseln', 'Zum hellen Modus wechseln'],

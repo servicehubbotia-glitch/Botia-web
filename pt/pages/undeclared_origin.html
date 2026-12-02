@@ -810,7 +810,7 @@
 </style>
 <link rel="stylesheet" href="/botia/assets/theme.css">
 <script defer src="/botia/assets/js/theme.js"></script>
-<meta property="og:locale" content="pt_PT"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/undeclared_origin.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/undeclared_origin.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/undeclared_origin.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/undeclared_origin.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/undeclared_origin.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/undeclared_origin.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/undeclared_origin.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/undeclared_origin.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/undeclared_origin.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/undeclared_origin.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/undeclared_origin.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/undeclared_origin.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/undeclared_origin.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/undeclared_origin.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/undeclared_origin.html"><link rel="manifest" href="/pt/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header botia-info-page" data-botia-module="undeclared_origin" dir="ltr">
+<meta property="og:locale" content="pt_PT"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/undeclared_origin.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/undeclared_origin.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/undeclared_origin.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/undeclared_origin.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/undeclared_origin.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/undeclared_origin.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/undeclared_origin.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/undeclared_origin.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/undeclared_origin.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/undeclared_origin.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/undeclared_origin.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/undeclared_origin.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/undeclared_origin.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/undeclared_origin.html"><link rel="alternate" hreflang="ko" href="https://www.botia-safefood.com/ko/pages/undeclared_origin.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/undeclared_origin.html"><link rel="manifest" href="/pt/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header botia-info-page" data-botia-module="undeclared_origin" dir="ltr">
 
   <!-- CABECERA COMÚN -->
 
@@ -838,7 +838,7 @@
           clip:rect(0,0,0,0);
         ">Selecionar idioma</label>
 
-      <select id="lang-select" aria-label="Selecionar idioma" onchange="cambiarIdioma(this.value)">
+      <select id="lang-select" data-botia-aria-label="select_language" aria-label="Selecionar idioma" onchange="cambiarIdioma(this.value)">
         <option value="en">English</option>
         <option value="ar">العربية</option>
         <option value="de">Deutsch</option>
@@ -853,7 +853,7 @@
         <option value="ru">Русский</option>
         <option value="tr">Türkçe</option>
         <option value="zh">中文</option>
-      </select>
+      <option value="ko">한국어</option></select>
 
     </div>
 
@@ -877,6 +877,7 @@
 <a href="/tr/pages/undeclared_origin.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
 <a href="/zh/pages/undeclared_origin.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
 <a href="/id/pages/undeclared_origin.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+<a href="/ko/pages/undeclared_origin.html" lang="ko" hreflang="ko" dir="auto">한국어</a>
 </nav></noscript><main id="main-content">
 
     <!-- HERO -->
@@ -1055,39 +1056,25 @@
 
         <div class="origin-related-grid">
 
-          <a class="origin-related-card" href="/pt/ingredients/e471.html">
-            E471
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/e471.html" data-profile-slug="e471">Mono- e diglicéridos de ácidos gordos</a>
 
 
-          <a class="origin-related-card" href="/pt/ingredients/e472.html">
-            E472
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/e472.html" data-profile-slug="e472">Ésteres de mono e diglicerídeos de ácidos graxos</a>
 
 
-          <a class="origin-related-card" href="/pt/ingredients/lecithins.html">
-            Lecithins
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/lecithins.html" data-profile-slug="lecithins">Lecitinas</a>
 
 
-          <a class="origin-related-card" href="/pt/ingredients/natural_flavourings.html">
-            Natural Flavourings
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/natural_flavourings.html" data-profile-slug="natural_flavourings">Aromas Naturais</a>
 
 
-          <a class="origin-related-card" href="/pt/ingredients/enzymes.html">
-            Food enzymes
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/enzymes.html" data-profile-slug="enzymes">Enzimas alimentares</a>
 
 
-          <a class="origin-related-card" href="/pt/ingredients/gelatine.html">
-            Gelatine
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/gelatine.html" data-profile-slug="gelatine">Gelatina</a>
 
 
-          <a class="origin-related-card" href="/pt/ingredients/glycerol.html">
-            Glycerol
-          </a>
+          <a class="origin-related-card" href="/pt/ingredients/glycerol.html" data-profile-slug="glycerol">Glicerol</a>
 
         </div>
 

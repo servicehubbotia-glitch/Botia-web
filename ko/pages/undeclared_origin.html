@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="ko" data-botia-lang="ko" data-botia-path="/pages/undeclared_origin.html" dir="ltr" data-botia-translation="ko"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>BOTIA — 표시되지 않은 원료의 기원</title>
+
+  <meta name="description" content="대부분의 재료들은 숨겨져 있지 않습니다. 그것들은 단순히 설명조차 되지 않습니다.">
+
+  <meta property="og:title" content="BOTIA — 표시되지 않은 원료의 기원">
+  <meta property="og:description" content="대부분의 재료들은 숨겨져 있지 않습니다. 그것들은 단순히 설명조차 되지 않습니다.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/ko/pages/undeclared_origin.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — 표시되지 않은 원료의 기원">
+  <meta name="twitter:description" content="대부분의 재료들은 숨겨져 있지 않습니다. 그것들은 단순히 설명조차 되지 않습니다.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/ko/pages/undeclared_origin.html">
+
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <!-- hreflang -->
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — 표시되지 않은 원료의 기원", "description": "대부분의 재료들은 숨겨져 있지 않습니다. 그것들은 단순히 설명조차 되지 않습니다.", "url": "https://www.botia-safefood.com/ko/pages/undeclared_origin.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA Food Transparency"}, "inLanguage": "ko"}</script>
+
+  <style>
+    :root {
+      --page-bg: var(--botia-bg);
+      --page-panel: var(--botia-surface);
+      --page-panel2: var(--botia-surface-2);
+
+      --page-text: var(--botia-text);
+      --page-muted: var(--botia-text-muted);
+      --page-soft: var(--botia-text-subtle);
+
+      --page-accent: var(--botia-accent);
+      --page-accent2: var(--botia-text-soft);
+
+      --page-line: rgba(190, 122, 72, .28);
+      --page-shadow: 0 18px 60px rgba(0, 0, 0, .38);
+
+      --mashbooh: var(--botia-status-mashbooh);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 20% 5%,
+          rgba(100, 28, 35, .15),
+          transparent 34rem
+        ),
+        radial-gradient(
+          circle at 80% 20%,
+          rgba(138, 74, 37, .10),
+          transparent 30rem
+        ),
+        linear-gradient(
+          180deg,
+          var(--botia-bg-2),
+          var(--botia-bg) 50%,
+          var(--botia-bg)
+        );
+
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .origin-wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+
+    /* HERO */
+
+    .origin-hero {
+      padding: 46px 0 36px;
+    }
+
+    .origin-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 280px;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .origin-hero-copy {
+      min-width: 0;
+    }
+
+    .origin-hero h1 {
+      max-width: 900px;
+
+      margin: 0 0 14px;
+
+      color: var(--page-text);
+
+      font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+      line-height: .95;
+
+      letter-spacing: -.055em;
+
+      font-weight: 900;
+    }
+
+    .origin-hero .subtitle {
+      margin: 0 0 8px;
+
+      color: var(--page-accent);
+
+      font-size: 1.05rem;
+      line-height: 1.55;
+
+      font-weight: 800;
+    }
+
+    .origin-hero .description {
+      max-width: 720px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* ICONO */
+
+    .origin-icon-stage {
+      min-height: 230px;
+      width: 270px;
+
+      display: grid;
+      place-items: center;
+      justify-self: end;
+
+      overflow: visible;
+    }
+
+    .origin-main-icon {
+      width: 240px;
+      max-width: 240px;
+      height: auto;
+      max-height: 230px;
+
+      position: relative;
+      z-index: 2;
+
+      object-fit: contain;
+      margin: 0;
+
+      animation: none !important;
+      transform: none !important;
+
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .22));
+    }
+
+
+    /* 72% */
+
+    .origin-stats {
+      padding: 8px 0 78px;
+    }
+
+    .origin-stats-box {
+      position: relative;
+      overflow: hidden;
+
+      display: grid;
+      grid-template-columns: .38fr 1.62fr;
+      gap: 38px;
+      align-items: center;
+
+      padding: 26px;
+
+      border: 1px solid rgba(212, 155, 69, .42);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at 8% 50%,
+          rgba(212, 155, 69, .15),
+          transparent 19rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(42, 22, 10, .54),
+          rgba(var(--botia-bg-rgb), .94)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .stats-number {
+      color: var(--botia-status-mashbooh);
+
+      font-size: clamp(4rem, 9vw, 7.5rem);
+      line-height: .8;
+
+      letter-spacing: -.07em;
+
+      font-weight: 950;
+    }
+
+    .stats-text {
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.15rem, 2vw, 1.55rem);
+      line-height: 1.55;
+
+      font-weight: 750;
+    }
+
+    .stats-note {
+      grid-column: 2;
+
+      margin: -16px 0 0;
+
+      color: var(--page-soft);
+
+      font-size: .78rem;
+      line-height: 1.6;
+    }
+
+
+    /* WHY */
+
+    .origin-why {
+      padding: 52px 0;
+    }
+
+    .origin-why-box {
+      padding: 26px;
+
+      border: 1px solid var(--page-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at 15% 25%,
+          rgba(148, 61, 50, .11),
+          transparent 22rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .90)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .origin-why-box h2 {
+      max-width: 900px;
+
+      margin: 0 0 18px;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.8rem, 3.1vw, 2.7rem);
+      line-height: 1.04;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .origin-why-box p {
+      max-width: 900px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1.02rem;
+      line-height: 1.7;
+    }
+
+
+    /* HIGHLIGHT */
+
+    .origin-highlight {
+      padding: 0 0 72px;
+    }
+
+    .origin-highlight-box {
+      padding: 34px 38px;
+
+      border-left: 4px solid var(--mashbooh);
+
+      border-radius: 0 22px 22px 0;
+
+      background:
+        linear-gradient(
+          135deg,
+          rgba(58, 37, 15, .52),
+          rgba(var(--botia-bg-rgb), .94)
+        );
+    }
+
+    .origin-highlight-box p {
+      max-width: 930px;
+
+      margin: 0;
+
+      color: var(--botia-status-mashbooh);
+
+      font-size: 1.05rem;
+      line-height: 1.62;
+
+      font-weight: 650;
+    }
+
+
+    /* SECCIONES */
+
+    .origin-section {
+      padding: 48px 0;
+    }
+
+    .origin-section-alt {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-bg-rgb), .45),
+          rgba(var(--botia-surface-2-rgb), .22)
+        );
+    }
+
+    .origin-section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+
+      gap: 30px;
+
+      margin-bottom: 22px;
+    }
+
+    .origin-section-head h2 {
+      max-width: 760px;
+
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.75rem, 3vw, 2.6rem);
+      line-height: 1.05;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .origin-section-head p {
+      max-width: 560px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+
+    /* TABLA */
+
+    .origin-table-shell {
+      overflow-x: auto;
+
+      border: 1px solid var(--page-line);
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .94),
+          rgba(12, 7, 7, .96)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .comparison-table {
+      width: 100%;
+      min-width: 850px;
+
+      border-collapse: collapse;
+
+      font-size: .94rem;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 14px 16px;
+
+      text-align: left;
+      vertical-align: top;
+
+      border-right: 1px solid rgba(190, 122, 72, .16);
+      border-bottom: 1px solid rgba(190, 122, 72, .16);
+    }
+
+    .comparison-table th:last-child,
+    .comparison-table td:last-child {
+      border-right: 0;
+    }
+
+    .comparison-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .comparison-table th {
+      color: var(--page-accent2);
+
+      background: rgba(var(--botia-surface-2-rgb), .88);
+
+      font-weight: 850;
+
+      line-height: 1.4;
+    }
+
+    .comparison-table td {
+      color: var(--page-muted);
+
+      line-height: 1.6;
+    }
+
+
+    /* MASHBOOH INGREDIENTS */
+
+    .origin-related-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+      gap: 14px;
+    }
+
+    .origin-related-card {
+      min-height: 108px;
+
+      display: flex;
+      align-items: flex-end;
+
+      padding: 18px;
+
+      text-decoration: none;
+
+      border: 1px solid rgba(212, 155, 69, .36);
+      border-radius: 20px;
+
+      background:
+        radial-gradient(
+          circle at 88% 10%,
+          rgba(212, 155, 69, .10),
+          transparent 10rem
+        ),
+        linear-gradient(
+          145deg,
+          rgba(58, 37, 15, .44),
+          rgba(20, 10, 7, .95)
+        );
+
+      color: var(--botia-status-mashbooh);
+
+      font-size: 1rem;
+      line-height: 1.3;
+
+      font-weight: 850;
+
+      transition:
+        transform .18s ease,
+        border-color .18s ease,
+        background .18s ease;
+    }
+
+    .origin-related-card:hover,
+    .origin-related-card:focus-visible {
+      transform: translateY(-3px);
+
+      border-color: rgba(212, 155, 69, .68);
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(68, 43, 17, .62),
+          rgba(22, 10, 7, .96)
+        );
+
+      outline: none;
+    }
+
+
+    /* CLOSING */
+
+    .origin-closing {
+      padding: 54px 0 62px;
+    }
+
+    .origin-closing-box {
+      padding: 26px;
+
+      text-align: center;
+
+      border: 1px solid var(--page-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at center,
+          rgba(148, 61, 50, .11),
+          transparent 28rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .92)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .closing-claim {
+      max-width: 880px;
+
+      margin: 0 auto 30px;
+
+      color: var(--page-accent2);
+
+      font-size: clamp(1.5rem, 3vw, 2.35rem);
+      line-height: 1.4;
+
+      letter-spacing: -.025em;
+
+      font-weight: 850;
+    }
+
+    .source-links {
+      max-width: 940px;
+
+      margin: 0 auto 28px;
+
+      color: var(--page-soft);
+
+      font-size: .86rem;
+      line-height: 1.8;
+    }
+
+    .source-links a {
+      color: var(--page-accent);
+
+      text-decoration: none;
+    }
+
+    .source-links a:hover,
+    .source-links a:focus-visible {
+      color: var(--page-accent2);
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 46px;
+
+      padding: 0 20px;
+
+      border: 1px solid rgba(230, 160, 107, .55);
+      border-radius: 999px;
+
+      background: rgba(190, 122, 72, .12);
+
+      color: var(--page-accent2);
+
+      font-weight: 800;
+
+      text-decoration: none;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background: rgba(190, 122, 72, .24);
+      outline: none;
+    }
+
+
+    /* FOOTER */
+
+    #botia-footer {
+      width: 100%;
+    }
+
+
+    /* RTL */
+
+    body[dir="rtl"] .origin-hero-grid {
+      direction: rtl;
+    }
+
+    body[dir="rtl"] .origin-stats-box,
+    body[dir="rtl"] .origin-why-box,
+    body[dir="rtl"] .origin-highlight-box,
+    body[dir="rtl"] .origin-related-card {
+      text-align: right;
+    }
+
+    body[dir="rtl"] .origin-highlight-box {
+      border-left: 0;
+      border-right: 4px solid var(--mashbooh);
+
+      border-radius: 22px 0 0 22px;
+    }
+
+    body[dir="rtl"] .comparison-table th,
+    body[dir="rtl"] .comparison-table td {
+      text-align: right;
+    }
+
+
+    /* RESPONSIVE */
+
+    @media (max-width: 1000px) {
+
+      .origin-related-grid {
+        grid-template-columns:
+          repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 900px) {
+
+      .origin-hero-grid {
+        grid-template-columns:
+          minmax(0, 1fr)
+          180px;
+
+        gap: 35px;
+      }
+
+      .origin-icon-stage {
+        min-height: 145px;
+        width: 170px;
+      }
+
+      .origin-section-head {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .origin-stats-box {
+        grid-template-columns: .5fr 1.5fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .origin-wrap {
+        width: min(100% - 30px, 1180px);
+      }
+
+      .origin-hero {
+        padding: 48px 0 44px;
+      }
+
+      .origin-hero-grid {
+        grid-template-columns: minmax(0, 1fr) 112px;
+        gap: 18px;
+      }
+
+      .origin-hero h1 {
+        font-size: clamp(2.7rem, 13vw, 4.4rem);
+      }
+
+      .origin-icon-stage {
+        min-height: 104px;
+        width: 112px;
+      }
+
+      .origin-main-icon {
+        width: 108px;
+        max-width: 108px;
+      }
+
+      .origin-stats-box {
+        grid-template-columns: 1fr;
+        gap: 24px;
+
+        padding: 32px 26px;
+      }
+
+      .stats-number {
+        font-size: 5.4rem;
+      }
+
+      .stats-note {
+        grid-column: 1;
+
+        margin-top: 0;
+      }
+
+      .origin-related-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .origin-section {
+        padding: 54px 0;
+      }
+
+      .origin-why {
+        padding: 58px 0;
+      }
+
+      .origin-why-box,
+      .origin-closing-box {
+        padding: 30px 26px;
+      }
+
+      .origin-highlight-box {
+        padding: 28px 26px;
+      }
+
+      .origin-related-card {
+        min-height: 120px;
+      }
+    }
+  </style>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<style id="botia-skip-link-fix">
+.skip-link {
+  position: absolute;
+  left: auto;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  z-index: 9999;
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="ko_KR"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/undeclared_origin.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/undeclared_origin.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/undeclared_origin.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/undeclared_origin.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/undeclared_origin.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/undeclared_origin.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/undeclared_origin.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/undeclared_origin.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/undeclared_origin.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/undeclared_origin.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/undeclared_origin.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/undeclared_origin.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/undeclared_origin.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/undeclared_origin.html"><link rel="alternate" hreflang="ko" href="https://www.botia-safefood.com/ko/pages/undeclared_origin.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/undeclared_origin.html"><link rel="manifest" href="/ko/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header botia-info-page" data-botia-module="undeclared_origin" dir="ltr">
+
+  <!-- CABECERA COMÚN -->
+
+  <button aria-label="메뉴" id="menuBtn">
+    ☰
+  </button>
+
+  <div class="botia-header-bar">
+
+    <div class="botia-nav-left">
+
+      <a href="/ko/">
+        <img alt="BOTIA" class="nav-logo" src="/botia_jar_512.png" style="width:28px;height:28px;">
+      </a>
+
+    </div>
+
+    <div class="lang-switcher">
+
+      <label class="sr-only" for="lang-select" style="
+          position:absolute;
+          width:1px;
+          height:1px;
+          overflow:hidden;
+          clip:rect(0,0,0,0);
+        ">언어 선택</label>
+
+      <select id="lang-select" data-botia-aria-label="select_language" aria-label="언어 선택" onchange="cambiarIdioma(this.value)">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      <option value="ko" selected>한국어</option></select>
+
+    </div>
+
+  </div>
+
+
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+
+
+  <aside class="botia-ios-install" hidden="hidden"><span>BOTIA를 설치하려면 공유 버튼을 누른 다음 ‘홈 화면에 추가’를 선택하세요.</span><button type="button">닫기</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/pages/undeclared_origin.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/pages/undeclared_origin.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/pages/undeclared_origin.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/pages/undeclared_origin.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/pages/undeclared_origin.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/pages/undeclared_origin.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/pages/undeclared_origin.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/pages/undeclared_origin.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/pages/undeclared_origin.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/pages/undeclared_origin.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/pages/undeclared_origin.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/pages/undeclared_origin.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/pages/undeclared_origin.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/pages/undeclared_origin.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+<a href="/ko/pages/undeclared_origin.html" lang="ko" hreflang="ko" dir="auto">한국어</a>
+</nav></noscript><main id="main-content">
+
+    <!-- HERO -->
+
+    <section class="origin-hero">
+
+      <div class="origin-wrap origin-hero-grid">
+
+        <div class="origin-hero-copy">
+
+          <h1 id="title">표시되지 않은 원료의 기원</h1>
+
+          <p class="subtitle" id="subtitle">표지는 말하지 않는다. 침묵이 그 발견이다.</p>
+
+          <p class="description" id="description">대부분의 재료들은 숨겨져 있지 않습니다. 그것들은 단순히 설명조차 되지 않습니다.</p>
+
+        </div>
+
+
+        <div class="origin-icon-stage">
+
+          <img class="origin-main-icon hero-logo" src="/botia_jar_512.png" alt="BOTIA — Undeclared origin" fetchpriority="high" onerror="this.src='/botia_jar_512.png'; this.onerror=null;">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 72% -->
+
+    <section class="origin-stats">
+
+      <div class="origin-wrap">
+
+        <div class="origin-stats-box">
+
+          <div class="stats-number" id="stats_number">72%</div>
+
+
+          <p class="stats-text" id="stats_text">실제 슈퍼마켓 제품에 대한 첫 번째 분석에서 결과의 72 %는 성분이 금지 되었기 때문에가 아니라 라벨이 어디에서 왔는지 선언하지 않았기 때문에 확인할 수 없었습니다.</p>
+
+
+          <p class="stats-note" id="stats_note">BOTIA가 2026년 3월부터 4월 사이에 제작한 슈퍼마켓 제품 스캔을 기반으로 한 것으로, 대부분 네덜란드와 벨기에에서 무슬림 층만을 사용했다. 동일한 제품의 반복 스캔은 한 번 계산되었습니다.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY -->
+
+    <section class="origin-why origin-section-alt">
+
+      <div class="origin-wrap">
+
+        <div class="origin-why-box">
+
+          <h2 id="why_title">왜 매쉬부가 가장 중요한 국가인가?</h2>
+
+          <p id="why_body">성분을 매쉬부로 분류하는 것은 비난이 아니라 불확실성의 신호입니다. 식품 라벨은 사람이 설명하기 전에 법적 문서입니다. 라벨에 식품첨가물의 출처 또는 도축 방법이 생략된 경우 BOTIA는 그 간격을 표시하여 사용자가 결정할 수 있도록 합니다.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- HIGHLIGHT -->
+
+    <section class="origin-highlight origin-section-alt">
+
+      <div class="origin-wrap">
+
+        <div class="origin-highlight-box">
+
+          <p id="highlight_text">과학적 증거는 선언 된 것과 일치합니다. 개인적인 선택은 그것이 어디에서 왔는지 알아야합니다. 그것이 그 차이입니다 - 그리고 그것이 라벨이 침묵하는 곳입니다.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY DO DOUBTS ARISE -->
+
+    <section class="origin-section">
+
+      <div class="origin-wrap">
+
+        <div class="origin-section-head">
+
+          <h2 id="doubts_title">왜 이런 의문이 생기나요?</h2>
+
+        </div>
+
+
+        <div class="origin-table-shell">
+
+          <table class="comparison-table">
+
+            <thead>
+
+              <tr>
+
+                <th id="th_label">라벨에서 확인할 항목</th>
+
+                <th id="th_general">일반 규정</th>
+
+                <th id="th_halal">할랄 기준</th>
+
+                <th id="th_botia">BOTIA가 불확실성을 표시하는 이유</th>
+
+              </tr>
+
+            </thead>
+
+
+            <tbody>
+
+              <tr>
+
+                <td id="row1_aspect">첨가물(E 번호)과 효소</td>
+
+                <td id="row1_general">식물성인지 동물성인지 밝히지 않고 기능별로 묶어 표시할 수 있습니다.</td>
+
+                <td id="row1_halal">모든 첨가물이 허용된 원료에서 유래해야 합니다.</td>
+
+                <td id="row1_botia">동물 유래일 수 있는 첨가물의 출처가 라벨에 없으면 BOTIA는 의심스러운 성분으로 표시합니다.</td>
+
+              </tr>
+
+
+              <tr>
+
+                <td id="row2_aspect">허용된 동물의 고기</td>
+
+                <td id="row2_general">동물의 종을 표시해야 합니다.</td>
+
+                <td id="row2_halal">무슬림이 알라의 이름을 부르고 지정된 혈관을 절단하는 등 규정에 맞게 도축해야 합니다.</td>
+
+                <td id="row2_botia">라벨에 도축 방법을 자세히 표시하는 경우는 드뭅니다. BOTIA는 이를 확인하지 않고 기준 충족을 전제할 수 없습니다.</td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- MASHBOOH INGREDIENTS -->
+
+    <section class="origin-section origin-section-alt">
+
+      <div class="origin-wrap">
+
+        <div class="origin-section-head">
+
+          <h2 id="ingredients_title">매쉬부에 해당할 수 있는 원재료</h2>
+
+          <p id="ingredients_body">이것들은 BOTIA가 가장 자주 발견되지 않는 성분입니다. 그들 중 누구도 완벽하게 합법적 일 수 있습니다 - 라벨은 단순히 그것을 확인하지 않습니다.</p>
+
+        </div>
+
+
+        <div class="origin-related-grid">
+
+          <a class="origin-related-card" href="/ko/ingredients/e471.html" data-profile-slug="e471">지방산의 모노·디글리세라이드</a>
+
+
+          <a class="origin-related-card" href="/ko/ingredients/e472.html" data-profile-slug="e472">Esters of mono- and diglycerides of fatty acids</a>
+
+
+          <a class="origin-related-card" href="/ko/ingredients/lecithins.html" data-profile-slug="lecithins">레시틴</a>
+
+
+          <a class="origin-related-card" href="/ko/ingredients/natural_flavourings.html" data-profile-slug="natural_flavourings">천연향료</a>
+
+
+          <a class="origin-related-card" href="/ko/ingredients/enzymes.html" data-profile-slug="enzymes">효소제</a>
+
+
+          <a class="origin-related-card" href="/ko/ingredients/gelatine.html" data-profile-slug="gelatine">젤라틴</a>
+
+
+          <a class="origin-related-card" href="/ko/ingredients/glycerol.html" data-profile-slug="glycerol">글리세린</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CLOSING -->
+
+    <section class="origin-closing">
+
+      <div class="origin-wrap">
+
+        <div class="origin-closing-box">
+
+          <p class="closing-claim" id="closing">라벨에 표시된 것뿐 아니라 빠진 내용도 알 권리가 있습니다. BOTIA는 정보를 설명하며 인증을 제공하지 않습니다.</p>
+
+
+          <p class="source-links">
+
+            <span id="sources-label">출처</span>
+
+            <a href="https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&amp;url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXG%2B24-1997%252FCXG_024e.pdf" rel="noopener" target="_blank">
+              Codex CAC/GL 24-1997
+            </a>
+
+            ·
+
+            <a href="https://smiic.org/en/project/24" rel="noopener" target="_blank">
+              OIC/SMIIC 1:2019
+            </a>
+
+          </p>
+
+
+          <a class="cta-button" href="/ko/pages/muslim.html" id="back-link">← KWANGSIK CHOICE(으)로 돌아가기</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  <p class="botia-app-invite">BOTIA는 식품 라벨을 읽습니다. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=ko">Google Play에서 Android 앱을 다운로드하세요.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">회사</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">문의</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/ko/help.html">도움말 및 자주 묻는 질문</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">법적 고지</h4>
+      <p class="footer-text"><a href="/ko/privacy.html">개인정보 처리방침</a></p>
+      <p class="footer-text"><a href="/ko/legal.html">법적 고지</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">BOTIA 체험하기</h4>
+      <p class="footer-text"><a href="/ko/try.html">BOTIA 체험하기</a></p>
+      <p class="footer-text">라벨을 촬영하고 라벨만으로 알기 어려운 점을 살펴보세요.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA는 WHO, EFSA, 유럽위원회, FDA 등 보건·식품 당국이나 과학 연구를 대신하지 않습니다. 복잡한 식품 관련 근거를 라벨을 읽을 때 활용할 수 있도록 쉽게 풀어 설명합니다.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+
+  <script defer src="/botia/assets/js/i18n-loader.js"></script>
+
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

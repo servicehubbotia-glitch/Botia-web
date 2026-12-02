@@ -1,0 +1,42 @@
+{
+  "name": "젤라틴",
+  "e_code": null,
+  "aliases": "Gelatine, gelatin, gelatina, gélatine, animal gelatine, pork gelatine, beef gelatine, fish gelatine, E441, 젤라틴",
+  "module_icon": "botia_jar_512.png",
+  "layers": [
+    "animal",
+    "muslim",
+    "texture"
+  ],
+  "what_is": "동물성 피부, 뼈 및 다른 결합 조직에서 콜라겐의 부분적인 가수분해에 의해 생성되는 단백질과 gelling 성분.",
+  "why_botia": "젤라틴은 콜라겐 처리되어 젤과 젤이 용해되어 검미, 요구르트, 무스 및 약용 캡슐에서 발견됩니다. 항상 동물성 원료로 만들어지며, 라벨에는 어떤 종류의 동물을 사용했는지에 대해 거의 언급하지 않습니다. 몸은 다른 단백질들과 마찬가지로 이를 소화합니다.",
+  "can_1": "젤라틴 및 돼지고기, 쇠고기, 소, 물고기 또는 동물 젤라틴과 같은 명시적인 소스 용어를 선언할 때 감지합니다.",
+  "can_2": "젤라틴은 항상 동물에서 유래하며 라벨이 제공할 때 선언된 종을 표시한다고 설명하십시오; 그렇지 않을 경우 BOTIA는 누락된 소스 추적성을 식별할 수 있습니다.",
+  "cannot_1": "‘젤라틴’이라고만 표시된 경우 동물의 종을 알 수 없습니다.",
+  "cannot_2": "제조사가 공개하지 않은 도축 방법이나 기타 원료의 출처를 확인할 수 없습니다.",
+  "sources": [
+    {
+      "label": "JECFA — 식용 젤라틴: 동물 콜라겐의 부분적인 가수분해에 의해 생성되는 단백질",
+      "url": "https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-171.pdf"
+    },
+    {
+      "label": "EFSA 2024 - 전세계 젤라틴 원료 : 약 46 % 돼지 피부",
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8883"
+    },
+    {
+      "label": "EU 규정 853/2004 — 식품용 동물 원료 허용 젤라틴",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/853/2026-05-07/eng"
+    },
+    {
+      "label": "콜라겐 유래 아미노산 및 펩티드의 인간 흡수 - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39149544/"
+    }
+  ],
+  "title": "젤라틴",
+  "description": "젤라틴은 부분적으로 가수분해된 동물성 콜라겐입니다. 돼지 피부는 전 세계적으로 가장 널리 사용되는 원료로 약 46 %이지만 일반 라벨은이 종을 식별하지 못할 수 있습니다.",
+  "halal_context_text": "할랄이란?",
+  "robot_answers": [
+    "목록이 젤라틴을 선언하면 채식주의 자 또는 채식주의 자의 주장과 모순됩니다 : 젤라틴은 동물 조직에서 콜라겐에서 얻습니다. 제품의 외관 또는 포장 전방 메시지는 원본을 변경하지 않습니다.",
+    "아니. \"젤라틴\"은 동물 콜라겐에서 얻은 단백질을 의미합니다. 한천 또는 펙틴과 같은 식물 겔화제는 다른 성분이며 자신의 이름으로 식별해야합니다."
+  ]
+}

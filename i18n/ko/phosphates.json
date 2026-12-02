@@ -1,0 +1,32 @@
+{
+  "name": "Phosphates",
+  "e_code": "E338–E343, E451–E452",
+  "aliases": "E338, E339, E340, E341, E342, E343, E451, E452, phosphoric acid, phosphates, sodium phosphates, potassium phosphates, calcium phosphates, ammonium phosphates, magnesium phosphates, triphosphates, polyphosphates, 인산",
+  "module_icon": "texture.png",
+  "layers": [
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "Phosphates은 인산에서 파생된 식품첨가물 계열이다. 그들은 산도 제어, 식품 안정화, 수분 유지 및 제어 질감을 돕는 등 다양한 기술적 인 목적으로 사용됩니다. 이 그룹에는 phosphates, 삼인산 및 폴리 포스페이트가 포함되지만 BOTIA가 별도로 취급하는 E450 diphosphates는 포함되지 않습니다.",
+  "why_botia": "BOTIA는 몇몇 E 번호 및 다른 이름의 밑에 상표에 나타나기 수 있기 때문에 이 인산염 식품첨가물을 분류합니다. 그들은 다른 기술적인 기능을 위해 사용됩니다, 그래서 BOTIA는 상표에 선언된 특정한 인산염 및 그것의 E 번호 문맥을 보여줍니다.",
+  "can_1": "나열된 E 번호 및 공통 인산염, 삼인산 및 폴리 포스페이트 선언을 감지합니다.",
+  "can_2": "텍스처/E 번호 컨텍스트를 표시하고 성분 선언을 노출 평가와 구별합니다.",
+  "cannot_1": "원재료명만으로 인이나 인산염의 총섭취량을 계산할 수 없습니다.",
+  "cannot_2": "허가된 인산염이 들어 있다는 이유만으로 모든 식품의 노출량이나 위험이 같다고 볼 수 없습니다.",
+  "sources": [
+    {
+      "label": "JECFA — Phosphates (다양한 INS 번호)",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1532"
+    },
+    {
+      "label": "EU 규칙 231/2012 — Phosphates (E338-E343, E451-E452)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2012/231/2026-08-18/eng"
+    }
+  ],
+  "title": "Phosphates",
+  "description": "Phosphates은 인산에서 파생된 식품첨가물 계열이다. 그들은 산도 제어, 식품 안정화, 수분 유지 및 제어 질감을 돕는 등 다양한 기술적 인 목적으로 사용됩니다. 이 그룹에는 phosphates, 삼인산 및 폴리 포스페이트가 포함되지만 BOTIA가 별도로 취급하는 E450 diphosphates는 포함되지 않습니다.",
+  "robot_answers": [
+    "여러 다른 E 번호는 phosphates를 제공 할 수 있기 때문입니다. 라벨에 하나만 있으면 나머지 식단에서 phosphates 또는 인에 대한 총 노출을 알 수 없습니다.",
+    "phosphates은 산도 제어, 수분 유지, 안정화, leavning 및 질감 관리를 포함한 여러 기술 기능을 수행 할 수 있기 때문입니다. 따라서 동일한 가족은 매우 다른 공식에 유용 할 수 있습니다."
+  ]
+}

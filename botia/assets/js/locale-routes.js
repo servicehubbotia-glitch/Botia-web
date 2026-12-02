@@ -3,7 +3,7 @@
 (() => {
   const root = document.documentElement;
   const published = root.hasAttribute("data-botia-lang");
-  const languages = new Set("en es ar de fr nl it pt pl ro ru tr zh id".split(" "));
+  const languages = new Set("en es ar de fr nl it pt pl ro ru tr zh id ko".split(" "));
   const nativePanels = new Set([
     "/ingredients/traceability.html",
     "/ingredients/nutrition_facts.html"
@@ -61,12 +61,51 @@
   function change(code) {
     if (languages.has(code)) location.assign(href(location.href, code));
   }
-  window.BotiaRoutes = {language, href, change, basePath, published, queryPanel};
+  function applyTemplateLabels(labels) {
+    for (const [attribute, target] of [
+      ["data-botia-copy", null], ["data-botia-aria-label", "aria-label"], ["data-botia-alt", "alt"]
+    ]) {
+      for (const node of document.querySelectorAll("[" + attribute + "]")) {
+        const value = labels[node.getAttribute(attribute)];
+        if (!value) continue;
+        if (target) node.setAttribute(target, value);
+        else node.textContent = value;
+      }
+    }
+  }
+
+  window.BotiaRoutes = {language, href, change, basePath, published, queryPanel, applyTemplateLabels};
   window.cambiarIdioma = change;
 
   if (queryPanel) {
     root.lang = language === "zh" ? "zh-Hans" : language;
     root.dir = language === "ar" ? "rtl" : "ltr";
+  }
+
+  if (!published || queryPanel) {
+    async function completeLanguageSelector() {
+      if (document.querySelector("[data-botia-copy], [data-botia-aria-label], [data-botia-alt]")) {
+        fetch("/i18n/template-labels.json").then(response => response.json())
+          .then(labels => applyTemplateLabels(labels[language] || {})).catch(() => {});
+      }
+      const select = document.getElementById("lang-select");
+      if (!select || published) return;
+      try {
+        const response = await fetch("/i18n/static-locales.json");
+        if (!response.ok) return;
+        const locales = await response.json();
+        const existing = new Set(Array.from(select.options, option => option.value));
+        for (const [code, locale] of Object.entries(locales)) {
+          if (!existing.has(code)) select.add(new Option(locale.name, code));
+        }
+        select.value = language;
+      } catch (_) { /* The options in the HTML remain available offline. */ }
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", completeLanguageSelector, {once: true});
+    } else {
+      completeLanguageSelector();
+    }
   }
 
   function reconcile(afterGrace = false) {

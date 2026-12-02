@@ -1,0 +1,48 @@
+{
+  "name": "향료",
+  "e_code": null,
+  "aliases": "flavourings, flavorings, flavouring, flavoring, natural flavourings, natural flavorings, artificial flavour, artificial flavor, aroma, aromas, flavour, flavor, flavours, flavors, 향료, 천연향료",
+  "module_icon": "flavors.png",
+  "layers": [
+    "flavour",
+    "muslim"
+  ],
+  "what_is": "맛이나 냄새를 부여하거나 변경하기 위해 사용되는 물질 및 조제물에 대한 집합적인 라벨링 범주입니다. 완성된 제품의 경우, 각각의 향료를 개별적으로 명시하는 대신 “향료”라고만 표기할 수 있습니다.",
+  "why_botia": "\"향료\"은 유럽의 2,500 개 이상의 목록에있는 물질을 하나씩 선언 할 필요없이 포함 할 수있는 단어입니다. 그 뒤에는 하나 또는 여러 가지 물질과 알코올 또는 프로필렌글리콜을 포함 할 수있는 용매 및 운반체가있을 수 있으며 반드시 별도로 나타날 필요는 없습니다. 개별 향료 물질은 자체적으로 평가되지만 라벨은 어떤 물질이 있는지 또는 어디에서 왔는지 알려주지 않을 수 있습니다.",
+  "can_1": "라벨에 표시될 때 향료, 향료, 아로마 또는 천연향료와 같은 일반적인 용어를 감지합니다.",
+  "can_2": "집단적인 향료 선언은 에탄올 또는 프로필렌글리콜과 같은 정확한 물질과 그 공급원 및 운반체를 숨기고 풍미 및 무슬림 추적성 층을 활성화시킬 수 있다고 설명하십시오.",
+  "cannot_1": "제조사가 ‘향료’나 ‘aroma’ 같은 일반 명칭만 쓰면 개별 향료 물질이나 담체를 알 수 없습니다.",
+  "cannot_2": "향료라는 포괄적인 명칭만으로 공개되지 않은 혼합 향료의 유래나 조성을 알 수 없습니다.",
+  "sources": [
+    {
+      "label": "유럽 위원회 — EU 향료 및 식품 향료 데이터베이스 목록",
+      "url": "https://food.ec.europa.eu/food-safety/food-improvement-agents/flavourings/eu-lists-flavourings_en"
+    },
+    {
+      "label": "EFSA — EU 향료 목록: 2,500개 이상의 향료 물질",
+      "url": "https://www.efsa.europa.eu/en/press/news/121001b"
+    },
+    {
+      "label": "규정(EC) No 1334/2008 - 향료 및 향료 성분",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/1334/2026-02-16/eng"
+    },
+    {
+      "label": "규정(EU) No 1169/2011 - 향료 지정 및 성분 목록 면제",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "규정(EC) No 1333/2008: 식품 향료에 대한 승인을 받은 운송업체",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-08-18/eng"
+    },
+    {
+      "label": "JECFA — 에탄올, 운반용 솔벤트 및 향료 에이전트, 화학 기록 2404",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2404"
+    },
+    {
+      "label": "Codex CXG 66-2008 - 향료 사용 지침",
+      "url": "https://www.fao.org/input/download/standards/11020/cxg_066e.pdf"
+    }
+  ],
+  "title": "향료",
+  "description": "집합적인 향료 라벨은 많은 개별 물질들을 포함할 수 있으며, 운반체나 용매도 포함될 수 있습니다. 유럽 목록에는 2,500 가지 이상의 향료 물질이 포함되어 있지만 라벨에 정확한 성분이나 출처가 표시되지 않을 수 있습니다."
+}
