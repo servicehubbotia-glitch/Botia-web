@@ -28,33 +28,7 @@
     // IDIOMA
     // ============================================================
 
-    function getCurrentLanguage() {
-        const params = new URLSearchParams(window.location.search).get('lang');
-
-        const supported = [
-            'en','es','fr','de','it','pt','nl',
-            'ru','zh','ar','tr','ro','pl','id'
-        ];
-
-        if (params && supported.includes(params)) {
-            return params;
-        }
-
-        const saved = localStorage.getItem('botia-lang');
-
-        if (saved && supported.includes(saved)) {
-            return saved;
-        }
-
-        const lang =
-            (navigator.language || 'en')
-                .split('-')[0]
-                .toLowerCase();
-
-        return supported.includes(lang)
-            ? lang
-            : 'en';
-    }
+    function getCurrentLanguage() { return BotiaRoutes.language; }
 
     function t(key) {
         return chatTranslations[key] || key;
@@ -66,7 +40,7 @@
 
     function getPageContext() {
         const params = new URLSearchParams(window.location.search);
-        const pathname = window.location.pathname;
+        const pathname = BotiaRoutes.basePath(location.pathname);
 
         const moduleName =
             document.body?.dataset?.botiaModule || '';
@@ -251,27 +225,10 @@
 
             robotFaq =
                 await response.json();
-        } catch (error) {
-            if (lang === 'en') {
-                robotFaq = {};
-                return;
-            }
-
-            try {
-                const fallback = await fetch(
-                    '/botia/data/robot-faq/en.json',
-                    { cache: 'no-store' }
-                );
-
-                if (!fallback.ok) {
-                    throw new Error('English robot FAQ not found');
-                }
-
-                robotFaq =
-                    await fallback.json();
-            } catch (_) {
-                robotFaq = {};
-            }
+        } catch (_) {
+            // Suggestions use the current language only. A missing catalogue
+            // leaves the chat available without presenting English answers.
+            robotFaq = {};
         }
     }
 

@@ -6,32 +6,11 @@
   if (window[RUNTIME_KEY]?.bootstrapped) return;
   const runtime = window[RUNTIME_KEY] = { bootstrapped: true };
 
-  const SUPPORTED_LANGUAGES = new Set([
-    "en", "es", "ar", "de", "fr", "nl", "it", "pt",
-    "pl", "ro", "ru", "tr", "zh", "id"
-  ]);
 
   let menuRequest;
   let labelRequest;
 
-  const normaliseLanguage = value => {
-    const language = String(value || "").toLowerCase().split("-")[0];
-    return SUPPORTED_LANGUAGES.has(language) ? language : "en";
-  };
-
-  const currentLanguage = () => {
-    const queryLanguage = new URLSearchParams(window.location.search).get("lang");
-    if (queryLanguage) return normaliseLanguage(queryLanguage);
-
-    try {
-      const storedLanguage = localStorage.getItem("botia-lang");
-      if (storedLanguage) return normaliseLanguage(storedLanguage);
-    } catch (_) {
-      // localStorage can be unavailable in some WebViews.
-    }
-
-    return normaliseLanguage(document.documentElement.lang || navigator.language);
-  };
+  const currentLanguage = () => BotiaRoutes.language;
 
   const loadMenu = () => {
     if (!menuRequest) {
@@ -60,11 +39,7 @@
 
   const translated = (labels, key) => labels[key] || key;
 
-  const preserveLanguage = (path, language) => {
-    const url = new URL(path, window.location.origin);
-    url.searchParams.set("lang", language);
-    return `${url.pathname}${url.search}${url.hash}`;
-  };
+  const preserveLanguage = BotiaRoutes.href;
 
   const createLink = (item, labels, language, className) => {
     const link = document.createElement("a");
@@ -164,7 +139,7 @@
         oldBrand.innerHTML = "";
         oldBrand.textContent = "BOTIA";
         oldBrand.className = "botia-wordmark";
-        oldBrand.href = "/";
+        oldBrand.href = BotiaRoutes.href("/");
       }
     }
 

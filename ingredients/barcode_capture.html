@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
+<script src="/botia/assets/js/locale-routes.js"></script>
 <!-- Apply the saved/system theme before styles or body content can paint. -->
 <script>
 (function () {
@@ -65,13 +66,12 @@
 </main>
 <script>
 (() => {
-  const p = new URLSearchParams(location.search);
-  const lang = String(p.get('lang') || document.documentElement.lang || 'en').trim().toLowerCase();
+  const lang = BotiaRoutes.language;
   const ids = ['eyebrow','title','lead','camera_state','photo_btn','cancel_btn','detected_label','manual_title','manual_help','manual_btn','privacy_note'];
   const apply = data => {
     if (!data || typeof data !== 'object') return;
     ids.forEach(id => { const node=document.getElementById(id); if(node && data[id]) node.textContent=data[id]; });
-    document.documentElement.lang = lang;
+    if (!BotiaRoutes.published) document.documentElement.lang = lang;
     if (lang === 'ar') document.documentElement.dir = 'rtl';
   };
   const load = async code => {

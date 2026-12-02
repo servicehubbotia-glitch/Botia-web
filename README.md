@@ -288,4 +288,149 @@ Changes to E500, E440 and E450 must keep the English HTML body, meta description
 og:description, twitter:description and JSON-LD in agreement with the English
 JSON. Each of the 14 JSON descriptions is also applied to those metadata fields
 by the shared i18n loader for the requested language. There are no separate
-per-language HTML copies for these profiles.
+per-language HTML copies for these profiles in main; the generator creates them
+in gh-pages (see "How the website is published" below).
+
+## How the website is published (since 2026-12-02)
+
+Read this before you push anything. It changed on 2026-12-02.
+
+### Two branches, two jobs
+
+| Branch | What it is | Who edits it |
+|---|---|---|
+| `main` | The source. Pages, i18n JSON, scripts, icons, this README. | People and AI assistants. |
+| `gh-pages` | The published website. It is generated from `main`. | Only the generator. Never by hand. |
+
+GitHub Pages is set to **Deploy from a branch → `gh-pages` → `/ (root)`**.
+Custom domain: `www.botia-safefood.com`. Enforce HTTPS is on.
+
+Consequences:
+
+- A push to `main` does **not** change the live website.
+- The live website changes only when `gh-pages` is regenerated and pushed.
+- A change made by hand in `gh-pages` is lost the next time it is regenerated.
+  If something must stay, change it in `main` or in the generator.
+
+### How `gh-pages` is generated
+
+The generator is `scripts/build_static.py`. The first `gh-pages` commit
+(2026-12-02) was generated from `main` commit `e728df7` plus the files that
+are now committed in `main` (generator, `i18n/static-locales.json`,
+`botia/assets/js/locale-routes.js`, `botia/assets/js/ios-install.js` and the
+updated pages).
+
+It needs Python 3.10+, the packages below and a Chrome/Chromium. The output
+folder must be **outside** the repository.
+
+From the root of a local checkout of `main` (Windows: use `py` instead of `python3`):
+
+```
+python3 -m pip install "lxml>=5" "Pillow>=9.1" "playwright>=1.50,<2"
+python3 -m playwright install chromium      # or pass --chromium /path/to/chrome
+python3 scripts/build_static.py --output ../BOTIA-salida
+python3 scripts/check_webview.py ../BOTIA-salida/web   # Flutter app URLs (add --chromium PATH if needed)
+python3 scripts/check_pwa.py ../BOTIA-salida/web       # PWA checks (add --executable PATH if needed)
+```
+
+`../BOTIA-salida/web/` is the complete website. `../BOTIA-salida/informes/`
+holds the reports (missing translations, pages, INS). Running the generator
+twice on the same `main` gives identical files.
+
+Publish it to `gh-pages` (Git Bash on Windows, or any shell):
+
+```
+git fetch origin gh-pages
+git worktree add ../botia-gh-pages gh-pages
+cd ../botia-gh-pages
+git rm -r -q --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+cp -a ../BOTIA-salida/web/. .
+git add -A
+git commit -m "Regenerate site from main <commit>"
+git push origin gh-pages
+cd - && git worktree remove ../botia-gh-pages
+```
+
+What the generator adds on top of `main`:
+
+- One folder per language: `ar de es fr id it nl pl pt ro ru tr zh`
+  (English stays at the root). Each one has static pages in that language,
+  with title, description, H1, Open Graph, canonical and hreflang in the HTML.
+- One `manifest.json` per language folder, plus the root one: 14 in total.
+  They copy the root `manifest.json` of `main` and change only `start_url`,
+  `description`, `lang` and `dir`.
+- `botia/assets/pwa/icon-192.png` (old jar icon, kept so old links work).
+- `sitemap.xml` with every language and its hreflang alternatives, and
+  `sitemap-i18n.xml` pointing to it.
+- The "INS" codes next to the E numbers in additive pages (`scripts/ins_codes.py`,
+  `scripts/codex_ins.json`, Codex CXG 36).
+
+What it leaves out: `README.md`, `AGENTS.md`, `scripts/`, `.git`, `.github`.
+
+Both branches must keep the `CNAME` file (`www.botia-safefood.com`) and
+`.nojekyll`. Without `CNAME` the custom domain is lost.
+
+The Flutter app opens `/ingredients/*.html?lang=xx&gtin=...` inside a WebView,
+and needs `/ingredients/traceability.html` and `/ingredients/nutrition_facts.html`
+at those exact paths. Run `scripts/check_webview.py` after any change to
+`locale-routes.js` or to those pages.
+
+### Going back
+
+If a new version breaks the site: **Settings → Pages → Branch → `main` → Save**.
+The site returns to the `main` version in a few minutes. Nothing is deleted.
+Better: revert the last commit of `gh-pages` and push it.
+
+---
+
+## Icons: the jar and the robot
+
+BOTIA has two images. They are used in different places on purpose.
+Do not unify them.
+
+| Where | Image | Files |
+|---|---|---|
+| Inside the website (landing page, browser tab, link previews) | The retro jar | `/botia_jar_512.png`, `/botia/assets/botia_jar_512.png` |
+| Outside the website (home-screen icon after "Install" / "Add to Home Screen") | The robot | see below |
+
+### Install icon files (the robot)
+
+These files are committed in `main`. The generator copies them and checks
+their sizes; it does not create them.
+
+| File | Size | Used by |
+|---|---|---|
+| `botia/assets/pwa/robot-192.png` | 192×192, rounded corners | Android / desktop, `"purpose": "any"` |
+| `botia/assets/pwa/robot-512.png` | 512×512, rounded corners | Android / desktop, install dialog and splash screen, `"purpose": "any"` |
+| `botia/assets/pwa/robot-maskable-192.png` | 192×192, full square, extra margin | Android phones that cut the icon into a circle, `"purpose": "maskable"` |
+| `botia/assets/pwa/robot-maskable-512.png` | 512×512, full square, extra margin | same, large |
+| `apple-touch-icon.png` (root) | 180×180, full square, no transparency | iPhone / iPad |
+
+All 14 `manifest.json` files list the same four `robot-*.png` icons, because
+the generator copies the `"icons"` block of the root `manifest.json` in `main`.
+To change the install icon, change those files and that block in `main`.
+`start_url` is different per language (`/try.html`, `/es/try.html`, …) and is
+set by the generator.
+
+The old files `botia/assets/pwa/icon-192.png` and
+`botia/assets/botia_jar_512.png` are not deleted. Pages still use the jar.
+
+### Where the robot comes from
+
+- Originals: private repository `BOTIA-Creative-Studio`, folder
+  `assets/robots/`. Files ending in `capa.png` are the large ones
+  (1122×1402, transparent background).
+- The install icon uses `robot saludando capa.png`: the whole robot, with legs,
+  on a dark background with a soft golden glow.
+- `botia/assets/robot/*.png` in this repository are small copies (125×156) for
+  use inside pages. They are too small for an icon. Do not enlarge them.
+
+### Rules for icons
+
+- An icon needs a solid background. A transparent one turns black on iPhone
+  and white on many Android phones.
+- Keep the robot whole. Do not crop the legs.
+- The generator stops with an error if the robot files are missing, have the
+  wrong size, or if `manifest.json` does not list exactly the four robot icons.
+- A phone keeps the icon from the day of installation. After changing icons,
+  uninstall the web app and install it again to see the new one.

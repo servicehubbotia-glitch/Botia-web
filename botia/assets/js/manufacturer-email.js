@@ -3,8 +3,7 @@
   "use strict";
 
   const params = new URLSearchParams(location.search);
-  const lang = String(params.get("lang") || document.documentElement.lang || "en")
-    .trim().toLowerCase();
+  const lang = BotiaRoutes.language;
 
   const I18N = {
     en: {

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
 <!-- Apply the saved/system theme before styles or body content can paint. -->
 <script>
 (function () {
@@ -507,7 +508,6 @@
   var currentMode = "ingredients";
   var session = loadSession();
 
-  var LANGS = ["en","es","ar","de","fr","nl","it","pt","pl","ro","ru","tr","zh","id"];
 
   var BARCODE_FALLBACK = {
     title:"Barcode / GTIN",
@@ -524,11 +524,7 @@
   var barcodeDetector = null;
   var barcodeLabelsPromise = null;
 
-  function currentLang() {
-    var q = new URLSearchParams(location.search).get("lang");
-    if (q && LANGS.indexOf(q.toLowerCase().split("-")[0]) > -1) return q.toLowerCase().split("-")[0];
-    return "en";
-  }
+  const currentLang = () => BotiaRoutes.language;
 
   function t(id, fallback) {
     var node = document.getElementById(id);
@@ -856,14 +852,14 @@
 
   function nutritionResultUrl(body) {
     var target = new URL("/ingredients/nutrition_facts.html", location.origin);
-    target.searchParams.set("lang", currentLang());
+    target.href = BotiaRoutes.href(target);
     target.searchParams.set("payload", base64UrlEncodeUtf8(JSON.stringify(nutritionPayload(body))));
     return target.toString();
   }
 
   function traceabilityUrl(barcode) {
     var target = new URL("/ingredients/traceability.html", location.origin);
-    target.searchParams.set("lang", currentLang());
+    target.href = BotiaRoutes.href(target);
     target.searchParams.set("gtin", barcode.gtin);
     if (barcode.gtin14) target.searchParams.set("gtin14", barcode.gtin14);
     target.searchParams.set("source", "try");
@@ -905,7 +901,7 @@
   function resultIcon(href, icon, label) {
     var a = document.createElement("a");
     a.className = "app-result-icon";
-    a.href = href;
+    a.href = BotiaRoutes.href(href);
     var img = document.createElement("img");
     img.src = "/botia/assets/" + icon;
     img.alt = "";
@@ -1122,7 +1118,7 @@
     }
   });
 
-  if (homeLink) homeLink.href = "/?lang=" + encodeURIComponent(currentLang());
+  if (homeLink) homeLink.href = BotiaRoutes.href("/");
 
   paintAcceptedModes();
   readyBtn.textContent = t("ready", "READY");

@@ -8,9 +8,7 @@
   if (document.getElementById("botia-traceability-bridge")) return;
 
   const params = new URLSearchParams(location.search);
-  const lang = String(params.get("lang") || document.documentElement.lang || "en")
-    .trim()
-    .toLowerCase();
+  const lang = BotiaRoutes.language;
   const gtin = String(params.get("gtin") || "").trim();
   const market = String(params.get("market") || "").trim();
   const product = String(params.get("product") || "").trim();
@@ -113,7 +111,7 @@
 
   const buildTraceabilityUrl = () => {
     const url = new URL("/ingredients/traceability.html", location.origin);
-    url.searchParams.set("lang", lang);
+    url.href = BotiaRoutes.href(url, lang);
     url.searchParams.set("gtin", gtin);
     url.searchParams.set("source", module);
     url.searchParams.set("return", returnUrl);
@@ -125,7 +123,7 @@
 
   const buildBarcodeCaptureUrl = () => {
     const url = new URL("/ingredients/barcode_capture.html", location.origin);
-    url.searchParams.set("lang", lang);
+    url.href = BotiaRoutes.href(url, lang);
     url.searchParams.set("source", module);
     url.searchParams.set("return", returnUrl);
     if (market) url.searchParams.set("market", market);

@@ -1,7 +1,6 @@
 (() => {
   "use strict";
 
-  const SUPPORTED_LANGS = ["en","es","ar","de","fr","nl","it","pt","pl","ro","ru","tr","zh","id"];
   const RTL = new Set(["ar"]);
   const $ = selector => document.querySelector(selector);
 
@@ -48,18 +47,7 @@
     "'":"&#039;"
   }[char]));
 
-  function requestedLanguage() {
-    const query = new URLSearchParams(location.search).get("lang");
-    if (SUPPORTED_LANGS.includes(query)) return query;
-
-    try {
-      const stored = localStorage.getItem("botia-lang");
-      if (SUPPORTED_LANGS.includes(stored)) return stored;
-    } catch (_) {}
-
-    const detected = (navigator.language || "en").split("-")[0].toLowerCase();
-    return SUPPORTED_LANGS.includes(detected) ? detected : "en";
-  }
+  const requestedLanguage = () => BotiaRoutes.language;
 
   async function loadData(lang) {
     try {
@@ -141,17 +129,7 @@
     }
   }
 
-  function withLang(url) {
-    try {
-      const parsed = new URL(url, location.origin);
-      if (parsed.hostname === location.hostname || parsed.hostname === "www.botia-safefood.com") {
-        parsed.searchParams.set("lang", currentLang);
-      }
-      return parsed.toString();
-    } catch (_) {
-      return url;
-    }
-  }
+  const withLang = url => BotiaRoutes.href(url, currentLang);
 
   // Devuelve [{ value, label }]:
   //   value → clave inglesa, que es con lo que se filtra
@@ -840,7 +818,7 @@
     // asociado por record_id como clave estable.
     await loadCanonical();
 
-    document.documentElement.lang = currentLang;
+    if (!BotiaRoutes.published) document.documentElement.lang = currentLang;
     document.documentElement.dir = RTL.has(currentLang) ? "rtl" : "ltr";
     document.body.dir = RTL.has(currentLang) ? "rtl" : "ltr";
 

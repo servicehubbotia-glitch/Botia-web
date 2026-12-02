@@ -3,9 +3,7 @@
   "use strict";
 
   const params = new URLSearchParams(location.search);
-  const requestedLang = String(params.get("lang") || document.documentElement.lang || "en")
-    .trim()
-    .toLowerCase();
+  const requestedLang = BotiaRoutes.language;
 
   const fallback = {
     camera_preparing: "Preparing camera…",
@@ -132,7 +130,7 @@
     target.searchParams.set("gtin14", result.gtin14);
     target.searchParams.set("barcode_format", format || result.type);
     target.searchParams.set("barcode_source", source);
-    if (!target.searchParams.get("lang")) target.searchParams.set("lang", requestedLang);
+    target.href = BotiaRoutes.href(target, requestedLang);
 
     // Preserve context when this page was opened directly.
     for (const key of ["market", "product", "theme", "source"]) {
@@ -251,7 +249,7 @@
     const target = safeReturnUrl();
     if (target) location.replace(target.toString());
     else if (history.length > 1) history.back();
-    else location.href = "/";
+    else location.href = BotiaRoutes.href("/");
   };
 
   const init = async () => {
