@@ -1,0 +1,42 @@
+{
+  "name": "Gelatina",
+  "e_code": null,
+  "aliases": "Gelatina, gelatin, gelatina, gélatine, gelatina animal, gelatina de porco, gelatina de vaca, gelatina de peixe, E441",
+  "module_icon": "botia_jar_512.png",
+  "layers": [
+    "animal",
+    "muslim",
+    "texture"
+  ],
+  "what_is": "A gelatina é uma proteína. É usada para fazer os alimentos solidificar ou formar um gel. É feita de colagénio. O colagénio vem da pele, dos ossos e de outros tecidos conjuntivos de animais. O colagénio é parcialmente decomposto para fazer gelatina. Este processo chama-se hidrólise parcial.",
+  "why_botia": "A gelatina é colagénio que foi processado. Isto permite-lhe dissolver-se e formar gel. Encontra-se em gomas, iogurtes, mousses e cápsulas de medicamentos. Vem sempre de animais. O rótulo quase nunca diz qual é a espécie animal. O corpo digere-a como qualquer outra proteína.",
+  "can_1": "Encontrar gelatina quando está escrita no rótulo. Encontrar também termos claros de origem escritos no rótulo, como gelatina de porco, vaca, bovino, peixe ou animal.",
+  "can_2": "Explicar que a gelatina vem sempre de animais. Mostrar a espécie animal quando o rótulo a indica. Quando o rótulo não a indica, a BOTIA pode dizê-lo. Pode assinalar que a origem não é rastreável.",
+  "cannot_1": "Indicar a espécie animal quando a lista diz apenas “gelatina”.",
+  "cannot_2": "Dizer como o animal foi abatido. Ou dar outros detalhes de origem que o fabricante não tornou públicos.",
+  "sources": [
+    {
+      "label": "JECFA — Edible gelatin: protein produced by partial hydrolysis of animal collagen",
+      "url": "https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-171.pdf"
+    },
+    {
+      "label": "EFSA 2024 — worldwide gelatine raw materials: about 46% porcine skin",
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8883"
+    },
+    {
+      "label": "EU Regulation 853/2004 — permitted animal raw materials for food gelatine",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/853/2026-05-07/eng"
+    },
+    {
+      "label": "Human absorption of collagen-derived amino acids and peptides — PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39149544/"
+    }
+  ],
+  "title": "Gelatina",
+  "description": "A gelatina é colagénio animal parcialmente hidrolisado. A nível mundial, a pele de porco é a maior fonte individual de matéria-prima, cerca de 46%, embora o rótulo possa não indicar a espécie.",
+  "halal_context_text": "O que é halal?",
+  "robot_answers": [
+    "Se a lista declara gelatina, isso contradiz uma alegação vegana ou vegetariana: a gelatina é obtida do colagénio de tecidos animais. A aparência do produto ou a mensagem na frente da embalagem não altera a sua origem.",
+    "Não. «Gelatin» significa uma proteína obtida de colagénio animal. Agentes gelificantes vegetais, como ágar ou pectina, são ingredientes diferentes e devem ser identificados pelos seus próprios nomes."
+  ]
+}

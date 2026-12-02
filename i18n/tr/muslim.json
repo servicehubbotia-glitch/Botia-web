@@ -1,0 +1,60 @@
+{
+  "title": "Müslüman",
+  "subtitle": "Etiketi okuyun. Ne söylediğini ve ne söylemediğini anlayın.",
+  "description": "BOTIA etiketteki içerikleri okur. Bunları belgelenmiş ölçütlerle karşılaştırır. Gıdaları sertifikalandırmaz. Etiketi şeffaf hâle getirir.",
+  "states_title": "BOTIA içerikleri nasıl sınıflandırır",
+  "halal": {
+    "name": "Halal",
+    "desc": "Etikette yasaklı bir içerik veya kaynağı şüpheli bir içerik görünmüyor."
+  },
+  "haram": {
+    "name": "Haram",
+    "desc": "Etiket yasaklı içerikleri açıkça belirtiyor. Örneğin: domuz ürünleri, alkol veya kan."
+  },
+  "mashbooh": {
+    "name": "Mashbooh",
+    "desc": "Etiket kaynağı veya üretim sürecini doğrulamıyor. Şüphenin kendisi bir bilgidir."
+  },
+  "doubts": {
+    "title": "Bu şüpheler nereden geliyor?",
+    "th_label": "Etiketin bölümü",
+    "th_general": "Genel gıda mevzuatı",
+    "th_halal": "Helal Standardı",
+    "th_botia": "BOTIA neden şüphe görüyor?",
+    "row1": {
+      "aspect": "Katkı maddeleri (E-numaraları) ve enzimler",
+      "general": "Yalnızca işlevleri belirtilerek listelenebilirler. Etikette bitkisel mi yoksa hayvansal mı olduklarının yazması zorunlu değildir.",
+      "halal": "Tüm katkı maddeleri izin verilen kaynaklardan gelmelidir.",
+      "botia": "Bir katkı maddesi hayvanlardan elde edilmiş olabilir. Etiket bunu söylemiyorsa BOTIA onu şüpheli olarak işaretler."
+    },
+    "row2": {
+      "aspect": "İzin verilen hayvanlardan elde edilen et",
+      "general": "Etikette etin hangi hayvandan geldiği yazmalıdır.",
+      "halal": "Hayvan izin verilen şekilde kesilmelidir. Bunu bir Müslüman yapar, Allah'ın adını söyler ve belirli damarları keser.",
+      "botia": "Etiketlerde kesim yöntemi neredeyse hiç açıklanmaz. Bu yüzden BOTIA kurallara uyulduğunu varsayamaz."
+    }
+  },
+  "cancannot": {
+    "title": "BOTIA neleri söyleyebilir ve söyleyemez"
+  },
+  "can_title": "BOTIA YAPABİLİR",
+  "can1": "Etikette yazılı içerikleri okumak.",
+  "can2": "Belgelenmiş ölçütleri kullanarak açıkça haram olan içerikleri bulmak.",
+  "can3": "Kaynağı belirsiz içerikleri bulmak. Etiketin bu konuda bir şey söylemediği durumları göstermek.",
+  "cannot_title": "BOTIA YAPAMAZ",
+  "cannot1": "Helal sertifikası vermek. BOTIA bir garanti veya onay mührü değildir.",
+  "cannot2": "Fabrikalardaki çapraz bulaşma gibi, etikette yer almayan süreçleri bilmek. Çapraz bulaşma, üretim sırasında başka maddelerle istenmeyen temastır.",
+  "cannot3": "Bir dini otorite veya belgelendirme kuruluşunun yerini alamaz.",
+  "closing": "Şeffaflık sertifikasyon değildir. Etikette ne yazdığını bilme hakkıdır. Ayrıca ne yazmadığını bilme hakkıdır.",
+  "haram_ingredients_title": "BOTIA’nın bu katmanda incelediği bileşenler",
+  "mashbooh_ingredients_title": "Mashbooh olabilecek bileşenler",
+  "ingredient_alcohol": "Alkol",
+  "ingredient_vinegar": "Sirke",
+  "ingredient_e471": "E471",
+  "ingredient_e472": "E472",
+  "ingredient_lecithins": "Lesitinler",
+  "ingredient_natural_flavourings": "Doğal aroma vericiler",
+  "ingredient_enzymes": "Gıda enzimleri",
+  "ingredient_gelatine": "Jelatin",
+  "ingredient_glycerol": "Gliserol"
+}

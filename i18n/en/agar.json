@@ -1,0 +1,32 @@
+{
+  "name": "Agar",
+  "e_code": "E406",
+  "aliases": "E406, INS 406, agar, agar-agar, agar agar",
+  "module_icon": "texture.png",
+  "layers": [
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "A seaweed-derived polysaccharide used as a gelling, thickening and stabilising food additive, identified in the EU as E406.",
+  "why_botia": "Agar gels just like gelatin, but it is obtained from algae — which is why it is a common substitute in vegan products. The body does not digest it: it passes through intact. JECFA did not see a need to set a numerical limit.",
+  "can_1": "Detect E406, agar and agar-agar when declared.",
+  "can_2": "Trigger texture and E-number information for the ingredient.",
+  "cannot_1": "Determine concentration, gel strength or raw-material species from the ingredient list.",
+  "cannot_2": "Treat the presence of an authorised texturiser as a risk signal by itself.",
+  "sources": [
+    {
+      "label": "JECFA — Agar / Gelose (INS 406) — Chemical/2057",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2057"
+    },
+    {
+      "label": "Regulation (EC) No 1333/2008 — E406 in the Union list — consolidated 18 August 2026",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-08-18/eng"
+    }
+  ],
+  "title": "Agar",
+  "description": "A seaweed-derived polysaccharide used as a gelling, thickening and stabilising food additive, identified in the EU as E406.",
+  "robot_answers": [
+    "It is an ingredient from seaweed used to gel, thicken or stabilise food. Its presence does not tell you the concentration or the exact consistency it produces in that product.",
+    "Yes, agar can replace gelatine as a plant-based gelling agent in many foods. It does not behave exactly the same, however: the texture, setting temperature and way the gel melts are different."
+  ]
+}

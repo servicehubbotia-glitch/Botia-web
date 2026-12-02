@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-botia-lang="zh" data-botia-path="/ingredients/energy.html" dir="ltr" data-botia-translation="zh"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+  <title>BOTIA — 能量</title>
+
+  <meta name="description" content="能量是食物所提供的能量总量。营养标签通常以千焦、千卡或两者同时表示。">
+
+  <meta property="og:title" content="BOTIA — 能量">
+  <meta property="og:description" content="能量是食物所提供的能量总量。营养标签通常以千焦、千卡或两者同时表示。">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/zh/ingredients/energy.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — 能量">
+  <meta name="twitter:description" content="能量是食物所提供的能量总量。营养标签通常以千焦、千卡或两者同时表示。">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/zh/ingredients/energy.html">
+
+  <link rel="icon" type="image/png" href="/botia_jar_512.png">
+
+  <link rel="stylesheet" href="/botia-landing.css">
+  <link rel="stylesheet" href="/botia/assets/botia-pages.css">
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <style>
+    .landing {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 8px 16px 20px;
+    }
+
+    .hero {
+      padding: 12px 0 0;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 144px;
+      height: 144px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 1.6rem;
+      color: var(--botia-text);
+      margin-bottom: 4px;
+    }
+
+    .e-code {
+      font-size: 0.9rem;
+      color: var(--botia-accent);
+      margin-bottom: 4px;
+    }
+
+    .aliases {
+      font-size: 0.8rem;
+      color: var(--botia-text-subtle);
+      margin-bottom: 8px;
+    }
+
+    .section {
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+      color: var(--botia-accent);
+      margin-bottom: 8px;
+    }
+
+    .section-intro {
+      font-size: 0.95rem;
+      color: var(--botia-text-muted);
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+
+    .layer-badge {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .layer-muslim { background: var(--botia-layer-muslim); color: #fff; }
+    .layer-animal { background: var(--botia-layer-animal); color: #fff; }
+    .layer-woman { background: var(--botia-layer-woman); color: #fff; }
+    .layer-sugar { background: var(--botia-layer-sugar); color: #fff; }
+    .layer-sweetener { background: var(--botia-layer-sweetener); color: #fff; }
+    .layer-texture { background: var(--botia-layer-texture); color: #fff; }
+    .layer-flavour { background: var(--botia-layer-flavour); color: #fff; }
+    .layer-enumbers { background: var(--botia-layer-enumbers); color: #fff; }
+
+    .can-cannot {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    @media (max-width: 500px) {
+      .can-cannot {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .can-box,
+    .cannot-box {
+      background: rgba(var(--botia-surface-rgb), 0.9);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .can-box {
+      border: 1px solid rgba(100, 180, 100, 0.4);
+    }
+
+    .cannot-box {
+      border: 1px solid rgba(180, 100, 100, 0.4);
+    }
+
+    .can-box h4,
+    .cannot-box h4 {
+      color: var(--botia-text);
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .can-box li,
+    .cannot-box li {
+      font-size: 0.85rem;
+      color: var(--botia-text-muted);
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 4px;
+      list-style: none;
+    }
+
+    .can-box li::before {
+      content: "✅";
+      position: absolute;
+      left: 0;
+    }
+
+    .cannot-box li::before {
+      content: "❌";
+      position: absolute;
+      left: 0;
+    }
+
+    .sources-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sources-list li {
+      margin-bottom: 8px;
+    }
+
+    .sources-list a {
+      color: var(--botia-accent);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .sources-list a:hover {
+      text-decoration: underline;
+    }
+
+    .closing {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: rgba(190, 122, 72, 0.20);
+      color: var(--botia-text-soft);
+      padding: 10px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: 1px solid rgba(190, 122, 72, 0.40);
+      margin-top: 16px;
+    }
+
+    .hero + .section {
+      margin-top: 0 !important;
+    }
+  </style>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — 能量", "description": "能量是食物所提供的能量总量。营养标签通常以千焦、千卡或两者同时表示。", "url": "https://www.botia-safefood.com/zh/ingredients/energy.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA Food Transparency"}, "inLanguage": "zh-Hans"}</script>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="zh_CN"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/ingredients/energy.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/ingredients/energy.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/ingredients/energy.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/ingredients/energy.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/ingredients/energy.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/ingredients/energy.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/ingredients/energy.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/ingredients/energy.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/ingredients/energy.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/ingredients/energy.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/ingredients/energy.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/ingredients/energy.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/ingredients/energy.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/ingredients/energy.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/ingredients/energy.html"><link rel="manifest" href="/zh/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header" data-botia-module="energy" dir="ltr">
+
+  <button id="menuBtn" aria-label="Menu">☰</button>
+
+  <div class="botia-header-bar">
+    <div class="botia-nav-left">
+      <a href="/zh/">
+        <img class="nav-logo" src="/botia_jar_512.png" alt="BOTIA" style="width:28px;height:28px">
+      </a>
+    </div>
+
+    <div class="lang-switcher">
+      <label for="lang-select" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">选择语言</label>
+
+      <select id="lang-select" onchange="cambiarIdioma(this.value)" aria-label="选择语言">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh" selected>中文</option>
+      </select>
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">跳到主要内容</a>
+
+  <aside class="botia-ios-install" hidden="hidden"><span>安装 BOTIA：轻点“共享”，然后轻点“添加到主屏幕”。</span><button type="button">关闭</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/ingredients/energy.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/ingredients/energy.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/ingredients/energy.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/ingredients/energy.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/ingredients/energy.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/ingredients/energy.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/ingredients/energy.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/ingredients/energy.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/ingredients/energy.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/ingredients/energy.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/ingredients/energy.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/ingredients/energy.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/ingredients/energy.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/ingredients/energy.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main class="landing" id="main-content">
+
+    <section class="hero">
+
+      <img id="module_icon" data-botia-asset-slot="energy" src="/botia/assets/energy.png" alt="BOTIA — 能量 ingredient icon">
+
+      <h1 id="name">能量</h1>
+
+      <p class="e-code" id="e_code"></p>
+
+      <p class="aliases" id="aliases">千焦、千卡、卡路里</p>
+
+      <div id="layers_container"></div>
+
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="what_is_title">这是什么</h2>
+
+      <p class="section-intro" id="what_is">能量是食物提供的能量有多少。营养标签通常以千焦、千卡或两者表示。</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="why_botia_title">BOTIA 为何标记它</h2>
+
+      <p class="section-intro" id="why_botia">能量数值告诉你标签上的总量，但不会说明这些能量如何分配。能量可能来自脂肪、碳水化合物、蛋白质或其他提供能量的部分。BOTIA将标签数值与两类信息分开：计算能量所用的官方规则，以及用于解释该数值的证据。</p><div id="botia-regulatory-container" style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px;"><button id="botia-evidence-link" class="cta-button botia-evidence-button" type="button" aria-label="证据 — 能量" style="font-family: inherit; font-size: inherit; font-weight: 400; line-height: inherit; letter-spacing: inherit; appearance: none;">证据</button><a id="botia-regulatory-link" class="cta-button" href="/zh/regulatory/?ingredient=energy&amp;nutrition=1" aria-label="法规 — 能量" style="font-family: inherit; font-size: inherit; font-weight: 400; line-height: inherit; letter-spacing: inherit;">法规</a></div>
+    </section>
+
+    <section class="section">
+
+      <div class="can-cannot">
+
+        <div class="can-box">
+
+          <h4 id="can_title">BOTIA 可以</h4>
+
+          <ul>
+            <li id="can_1">读取营养标签上写出的能量数值，保留单位和基准(它所对应的数量，例如100克或一份)。</li>
+
+            <li id="can_2">当标签同时显示千焦和千卡时，将两者分开。</li>
+
+            <li id="can_3">将标签数值与适用的官方信息关联，也在相关时与有文件记录的证据关联。</li>
+          </ul>
+
+        </div>
+
+        <div class="cannot-box">
+
+          <h4 id="cannot_title">BOTIA 不能</h4>
+
+          <ul>
+            <li id="cannot_1">算出食物中的所有营养成分。仅凭能量数值无法知道。</li>
+
+            <li id="cannot_2">告诉你一个人需要多少能量。营养标签无法说明。</li>
+
+            <li id="cannot_3">当标签没有给出能量数值时，将能量视为零。</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <h2 class="section-title" id="sources_title">来源</h2>
+
+      <ul class="sources-list" id="sources_container"><li><a href="https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng" target="_blank" rel="noopener">European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)</a></li><li><a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9" target="_blank" rel="noopener">US eCFR — 21 CFR 101.9 Nutrition labeling of food</a></li><li><a href="https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html" target="_blank" rel="noopener">Health Canada — Nutrition Labelling: Table of Daily Values</a></li><li><a href="https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml" target="_blank" rel="noopener">China NHC — GB 28050-2025 nutrition labelling</a></li></ul>
+
+    </section>
+
+    <section class="closing">
+
+      <a href="/zh/" class="cta-button" id="back-button">← 返回</a>
+
+    </section>
+
+  <p class="botia-app-invite">BOTIA 读取食品标签。 <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=zh-CN">在 Google Play 下载 Android 应用。</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">公司</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">联系</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/zh/help.html">帮助与常见问题</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">法律信息</h4>
+      <p class="footer-text"><a href="/zh/privacy.html">隐私政策</a></p>
+      <p class="footer-text"><a href="/zh/legal.html">法律声明</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">试用 BOTIA</h4>
+      <p class="footer-text"><a href="/zh/try.html">试用 BOTIA</a></p>
+      <p class="footer-text">拍摄标签。发现它没有说出的内容。</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA 不能取代官方卫生和食品管理机构。例如 WHO、EFSA、欧盟委员会和 FDA。它也不能取代科学研究。BOTIA 把复杂的食品科学证据讲得更简单。你阅读标签时可以使用这些信息。</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+  <script src="/botia/assets/js/i18n-loader.js" defer></script>
+
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="ar" data-botia-lang="ar" data-botia-path="/pages/woman.html" dir="rtl" data-botia-translation="ar"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>BOTIA — المرأة</title>
+
+  <meta name="description" content="تهم بعض الأدلة النساء بشكل خاص. مثل: الحمل، ونمو الجنين قبل الولادة، والإنجاب، أو فرق معروف بين الرجال والنساء. يعرض BOTIA هذه الأدلة. ولا يعتبر أن جميع النساء يواجهن الدرجة نفسها من المخاطر.">
+
+  <meta property="og:title" content="BOTIA — المرأة">
+  <meta property="og:description" content="تهم بعض الأدلة النساء بشكل خاص. مثل: الحمل، ونمو الجنين قبل الولادة، والإنجاب، أو فرق معروف بين الرجال والنساء. يعرض BOTIA هذه الأدلة. ولا يعتبر أن جميع النساء يواجهن الدرجة نفسها من المخاطر.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/ar/pages/woman.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — المرأة">
+  <meta name="twitter:description" content="تهم بعض الأدلة النساء بشكل خاص. مثل: الحمل، ونمو الجنين قبل الولادة، والإنجاب، أو فرق معروف بين الرجال والنساء. يعرض BOTIA هذه الأدلة. ولا يعتبر أن جميع النساء يواجهن الدرجة نفسها من المخاطر.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/ar/pages/woman.html">
+
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <!-- hreflang -->
+  <!-- ÚNICOS CSS EXTERNOS NECESARIOS PARA LA ESTRUCTURA COMÚN -->
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — المرأة", "description": "تهم بعض الأدلة النساء بشكل خاص. مثل: الحمل، ونمو الجنين قبل الولادة، والإنجاب، أو فرق معروف بين الرجال والنساء. يعرض BOTIA هذه الأدلة. ولا يعتبر أن جميع النساء يواجهن الدرجة نفسها من المخاطر.", "url": "https://www.botia-safefood.com/ar/pages/woman.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA Food Transparency"}, "inLanguage": "ar"}</script>
+
+  <style>
+    :root {
+      --woman-bg: var(--botia-bg);
+      --woman-panel: var(--botia-surface);
+      --woman-panel2: var(--botia-surface-2);
+
+      --woman-text: var(--botia-text);
+      --woman-muted: var(--botia-text-muted);
+      --woman-soft: var(--botia-text-subtle);
+
+      --woman-accent: var(--botia-accent);
+      --woman-accent2: var(--botia-text-soft);
+
+      --woman-line: rgba(190,122,72,.28);
+      --woman-shadow: 0 18px 60px rgba(0,0,0,.38);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+
+      color: var(--woman-text);
+
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 20% 5%,
+          rgba(100,28,35,.15),
+          transparent 34rem
+        ),
+        radial-gradient(
+          circle at 80% 20%,
+          rgba(138,74,37,.10),
+          transparent 30rem
+        ),
+        linear-gradient(
+          180deg,
+          var(--botia-bg-2),
+          var(--botia-bg) 50%,
+          var(--botia-bg)
+        );
+
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .woman-wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+
+    /* =====================================================
+       HERO — MISMO SISTEMA QUE INDEX
+       ===================================================== */
+
+    .hero {
+      padding: 46px 0 36px;
+    }
+
+    .woman-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .woman-hero-copy {
+      min-width: 0;
+    }
+
+    .hero h1 {
+      max-width: 900px;
+
+      margin: 0 0 14px;
+
+      color: var(--woman-text);
+
+      font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+      line-height: .95;
+
+      letter-spacing: -.055em;
+
+      font-weight: 900;
+    }
+
+    .hero .subtitle {
+      margin: 0 0 8px;
+
+      color: var(--woman-accent);
+
+      font-size: 1.05rem;
+      line-height: 1.55;
+
+      font-weight: 800;
+    }
+
+    .hero .description {
+      max-width: 720px;
+
+      margin: 0;
+
+      color: var(--woman-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* =====================================================
+       ICONO WOMAN
+       ===================================================== */
+
+    .woman-icon-stage {
+      min-height: 250px;
+      width: 310px;
+
+      display: grid;
+      place-items: center;
+      justify-self: end;
+
+      overflow: visible;
+    }
+
+    .woman-icon-stage .hero-logo {
+      width: 310px;
+      max-width: 310px;
+      height: auto;
+      max-height: 250px;
+
+      position: relative;
+      z-index: 2;
+
+      object-fit: contain;
+      margin: 0;
+
+      animation: none !important;
+      transform: scale(1.32) !important;
+
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .22));
+    }
+
+
+    /* =====================================================
+       SECCIONES
+       ===================================================== */
+
+    .woman-section {
+      padding: 48px 0;
+    }
+
+    .woman-section-alt {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-bg-rgb), .45),
+          rgba(var(--botia-surface-2-rgb), .22)
+        );
+    }
+
+    .woman-section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+
+      gap: 30px;
+
+      margin-bottom: 22px;
+    }
+
+    .woman-section-head h2 {
+      max-width: 720px;
+
+      margin: 0;
+
+      color: var(--woman-text);
+
+      font-size: clamp(1.75rem, 3vw, 2.6rem);
+      line-height: 1.05;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .woman-section-head p {
+      max-width: 560px;
+
+      margin: 0;
+
+      color: var(--woman-muted);
+
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+
+    /* =====================================================
+       WHY — BLOQUE DE IMPACTO
+       ===================================================== */
+
+    .woman-why {
+      padding: 52px 0;
+    }
+
+    .woman-why-box {
+      padding: 26px;
+
+      border: 1px solid var(--woman-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at 15% 25%,
+          rgba(148,61,50,.11),
+          transparent 22rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .90)
+        );
+
+      box-shadow: var(--woman-shadow);
+    }
+
+    .woman-why-box h2 {
+      max-width: 850px;
+
+      margin: 0 0 18px;
+
+      color: var(--woman-text);
+
+      font-size: clamp(1.8rem, 3.1vw, 2.7rem);
+      line-height: 1.04;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .woman-why-box p {
+      max-width: 850px;
+
+      margin: 0;
+
+      color: var(--woman-muted);
+
+      font-size: 1.02rem;
+      line-height: 1.7;
+    }
+
+
+    /* =====================================================
+       DOS CONCEPTOS CENTRALES
+       ===================================================== */
+
+    .woman-two-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0,1fr));
+
+      gap: 18px;
+    }
+
+    .woman-concept-card {
+      min-height: 310px;
+
+      padding: 26px;
+
+      border: 1px solid var(--woman-line);
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .woman-concept-card h2 {
+      margin: 0 0 18px;
+
+      color: var(--woman-accent2);
+
+      font-size: clamp(1.7rem, 2.7vw, 2.25rem);
+      line-height: 1.12;
+
+      letter-spacing: -.03em;
+
+      font-weight: 900;
+    }
+
+    .woman-concept-card p {
+      margin: 0;
+
+      color: var(--woman-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* =====================================================
+       INGREDIENTES — TODOS SIGUEN SIENDO ENLACES
+       ===================================================== */
+
+    .woman-ingredient-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, minmax(0,1fr));
+
+      gap: 16px;
+    }
+
+    .woman-ingredient-card {
+      min-height: 158px;
+
+      display: flex;
+      align-items: flex-end;
+
+      padding: 24px;
+
+      text-decoration: none;
+
+      border: 1px solid var(--woman-line);
+      border-radius: 20px;
+
+      background:
+        radial-gradient(
+          circle at 88% 12%,
+          rgba(230,160,107,.10),
+          transparent 10rem
+        ),
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+
+      transition:
+        transform .18s ease,
+        border-color .18s ease,
+        background .18s ease;
+    }
+
+    .woman-ingredient-card:hover,
+    .woman-ingredient-card:focus-visible {
+      transform: translateY(-3px);
+
+      border-color: rgba(230,160,107,.56);
+
+      background: rgba(var(--botia-surface-2-rgb), .90);
+
+      outline: none;
+    }
+
+    .woman-ingredient-card span {
+      color: var(--woman-text);
+
+      font-size: 1.06rem;
+      line-height: 1.32;
+
+      font-weight: 850;
+    }
+
+
+    /* =====================================================
+       CONTEXTO — 3 TARJETAS, TODAS ENLACES
+       ===================================================== */
+
+    .woman-context-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, minmax(0,1fr));
+
+      gap: 18px;
+    }
+
+    .woman-context-card {
+      min-height: 320px;
+
+      display: block;
+
+      padding: 24px;
+
+      text-decoration: none;
+
+      border: 1px solid var(--woman-line);
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+
+      transition:
+        transform .18s ease,
+        border-color .18s ease,
+        background .18s ease;
+    }
+
+    .woman-context-card:hover,
+    .woman-context-card:focus-visible {
+      transform: translateY(-3px);
+
+      border-color: rgba(230,160,107,.56);
+
+      background: rgba(var(--botia-surface-2-rgb), .90);
+
+      outline: none;
+    }
+
+    .woman-context-number {
+      margin-bottom: 26px;
+
+      color: var(--woman-accent);
+
+      font-size: .78rem;
+      font-weight: 900;
+
+      letter-spacing: .15em;
+    }
+
+    .woman-context-card h3 {
+      margin: 0 0 14px;
+
+      color: var(--woman-accent2);
+
+      font-size: 1.35rem;
+      line-height: 1.2;
+
+      font-weight: 850;
+    }
+
+    .woman-context-card p {
+      margin: 0;
+
+      color: var(--woman-muted);
+
+      font-size: .96rem;
+      line-height: 1.65;
+    }
+
+
+    /* =====================================================
+       CAN / CANNOT
+       ===================================================== */
+
+    .woman-can-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0,1fr));
+
+      gap: 18px;
+    }
+
+    .woman-can-card {
+      padding: 26px;
+
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .woman-can-card.can {
+      border: 1px solid rgba(100,180,100,.38);
+    }
+
+    .woman-can-card.cannot {
+      border: 1px solid rgba(180,100,100,.38);
+    }
+
+    .woman-can-card h2 {
+      margin: 0 0 24px;
+
+      color: var(--woman-text);
+
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      line-height: 1.1;
+
+      font-weight: 900;
+    }
+
+    .woman-can-card ul {
+      margin: 0;
+      padding: 0;
+
+      list-style: none;
+    }
+
+    .woman-can-card li {
+      position: relative;
+
+      margin-bottom: 14px;
+      padding-left: 28px;
+
+      color: var(--woman-muted);
+
+      font-size: .96rem;
+      line-height: 1.6;
+    }
+
+    .woman-can-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .woman-can-card.can li::before {
+      content: "✓";
+
+      position: absolute;
+      left: 0;
+
+      color: var(--botia-can);
+
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .woman-can-card.cannot li::before {
+      content: "×";
+
+      position: absolute;
+      left: 1px;
+
+      color: var(--botia-cannot);
+
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+
+    /* =====================================================
+       CIERRE Y FUENTES
+       ===================================================== */
+
+    .woman-closing {
+      padding: 54px 0 62px;
+    }
+
+    .woman-closing-box {
+      padding: 26px;
+
+      text-align: center;
+
+      border: 1px solid var(--woman-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at center,
+          rgba(148,61,50,.11),
+          transparent 28rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .92)
+        );
+
+      box-shadow: var(--woman-shadow);
+    }
+
+    .closing-claim {
+      max-width: 850px;
+
+      margin: 0 auto 30px;
+
+      color: var(--woman-accent2);
+
+      font-size: clamp(1.7rem, 3.5vw, 3rem);
+      line-height: 1.25;
+
+      letter-spacing: -.03em;
+
+      font-weight: 900;
+    }
+
+    .source-links {
+      max-width: 940px;
+
+      margin: 0 auto 28px;
+
+      color: var(--woman-soft);
+
+      font-size: .86rem;
+      line-height: 1.8;
+    }
+
+    .source-links a {
+      color: var(--woman-accent);
+
+      text-decoration: none;
+    }
+
+    .source-links a:hover,
+    .source-links a:focus-visible {
+      color: var(--woman-accent2);
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 46px;
+
+      padding: 0 20px;
+
+      border: 1px solid rgba(230,160,107,.55);
+      border-radius: 999px;
+
+      background: rgba(190,122,72,.12);
+
+      color: var(--woman-accent2);
+
+      font-weight: 800;
+
+      text-decoration: none;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background: rgba(190,122,72,.24);
+      outline: none;
+    }
+
+
+    /* =====================================================
+       FOOTER — NO ESTÁ ENCAJONADO
+       ===================================================== */
+
+    #botia-footer {
+      width: 100%;
+    }
+
+
+    /* =====================================================
+       RTL
+       ===================================================== */
+
+    body[dir="rtl"] .woman-hero-grid {
+      direction: rtl;
+    }
+
+    body[dir="rtl"] .woman-why-box,
+    body[dir="rtl"] .woman-concept-card,
+    body[dir="rtl"] .woman-ingredient-card,
+    body[dir="rtl"] .woman-context-card,
+    body[dir="rtl"] .woman-can-card {
+      text-align: right;
+    }
+
+    body[dir="rtl"] .woman-can-card li {
+      padding-left: 0;
+      padding-right: 28px;
+    }
+
+    body[dir="rtl"] .woman-can-card li::before {
+      left: auto;
+      right: 0;
+    }
+
+
+    /* =====================================================
+       RESPONSIVE
+       ===================================================== */
+
+    @media (max-width: 1000px) {
+
+      .woman-ingredient-grid {
+        grid-template-columns:
+          repeat(2, minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 900px) {
+
+      .woman-hero-grid {
+        grid-template-columns:
+          minmax(0, 1fr)
+          180px;
+
+        gap: 35px;
+      }
+
+      .woman-icon-stage {
+        min-height: 145px;
+        width: 170px;
+      }
+
+      .woman-section-head {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .woman-context-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .woman-wrap {
+        width: min(100% - 30px, 1180px);
+      }
+
+      .hero {
+        padding: 48px 0 44px;
+      }
+
+      .woman-hero-grid {
+        grid-template-columns: minmax(0, 1fr) 112px;
+        gap: 18px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.7rem, 13vw, 4.4rem);
+      }
+
+      .woman-icon-stage {
+        min-height: 104px;
+        width: 112px;
+      }
+
+      .woman-icon-stage .hero-logo {
+        width: 108px;
+        max-width: 108px;
+      }
+
+      .woman-two-grid,
+      .woman-ingredient-grid,
+      .woman-can-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .woman-section {
+        padding: 54px 0;
+      }
+
+      .woman-why {
+        padding: 58px 0;
+      }
+
+      .woman-why-box,
+      .woman-closing-box {
+        padding: 30px 26px;
+      }
+
+      .woman-concept-card,
+      .woman-context-card {
+        min-height: 0;
+      }
+    }
+  </style>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<style id="botia-skip-link-fix">
+.skip-link {
+  position: absolute;
+  left: auto;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  z-index: 9999;
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="ar_SA"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/woman.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/woman.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/woman.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/woman.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/woman.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/woman.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/woman.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/woman.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/woman.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/woman.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/woman.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/woman.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/woman.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/woman.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/woman.html"><link rel="manifest" href="/ar/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header botia-info-page" data-botia-module="woman" dir="rtl">
+
+  <!-- MENÚ / CABECERA EXISTENTE -->
+
+  <button aria-label="Menu" id="menuBtn">
+    ☰
+  </button>
+
+  <div class="botia-header-bar">
+
+    <div class="botia-nav-left">
+
+      <a href="/ar/">
+        <img alt="BOTIA" class="nav-logo" src="/botia_jar_512.png" style="width:28px;height:28px;">
+      </a>
+
+    </div>
+
+    <div class="lang-switcher">
+
+      <label class="sr-only" for="lang-select" style="
+          position:absolute;
+          width:1px;
+          height:1px;
+          overflow:hidden;
+          clip:rect(0,0,0,0);
+        ">اختر اللغة</label>
+
+      <select id="lang-select" aria-label="اختر اللغة" onchange="cambiarIdioma(this.value)">
+        <option value="en">English</option>
+        <option value="ar" selected>العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      </select>
+
+    </div>
+
+  </div>
+
+
+  <a class="skip-link" href="#main-content">الانتقال إلى المحتوى الرئيسي</a>
+
+
+  <aside class="botia-ios-install" hidden="hidden"><span>لتثبيت BOTIA، اضغط على «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية».</span><button type="button">إغلاق</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/pages/woman.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/pages/woman.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/pages/woman.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/pages/woman.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/pages/woman.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/pages/woman.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/pages/woman.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/pages/woman.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/pages/woman.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/pages/woman.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/pages/woman.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/pages/woman.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/pages/woman.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/pages/woman.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main id="main-content">
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+      <div class="woman-wrap woman-hero-grid">
+
+        <div class="woman-hero-copy">
+
+          <h1 id="title">المرأة</h1>
+
+          <p class="subtitle" id="subtitle">قد تختلف النتائج العلمية بالنسبة للنساء. ولا تذكر ملصقات الطعام ذلك.</p>
+
+          <p class="description" id="description">تهم بعض الأدلة النساء بشكل خاص. مثل: الحمل، ونمو الجنين قبل الولادة، والإنجاب، أو فرق معروف بين الرجال والنساء. يعرض BOTIA هذه الأدلة. ولا يعتبر أن جميع النساء يواجهن الدرجة نفسها من المخاطر.</p>
+
+        </div>
+
+
+        <div class="woman-icon-stage">
+
+          <img class="hero-logo" src="/botia/assets/mujer.png" alt="BOTIA Woman module — scientific evidence specific to women's biology" fetchpriority="high" onerror="this.src='/botia/assets/mujer.png'; this.onerror=null;">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY -->
+
+    <section class="woman-why">
+
+      <div class="woman-wrap">
+
+        <div class="woman-why-box">
+
+          <h2 id="why_title">لماذا توجد المرأة في BOTIA</h2>
+
+          <p id="why_body">لعقود، ركزت الأبحاث حول الطعام والمواد السامة على 'عامة السكان'. وكان ذلك يعني عمليًا الرجال البالغين. ولم تحظَ المخاطر الخاصة بالنساء بالاهتمام نفسه. تعتمد وحدة المرأة على الأدلة الموجودة فعلًا. وتشمل دراسات راجعها علماء آخرون، وآراء الهيئة الأوروبية لسلامة الأغذية (EFSA)، وتقارير منظمة الصحة العالمية، وتصنيفات الوكالة الدولية لبحوث السرطان (IARC). توثق هذه المصادر مخاطر مختلفة للنساء.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- DOS CONCEPTOS -->
+
+    <section class="woman-section woman-section-alt">
+
+      <div class="woman-wrap woman-two-grid">
+
+        <article class="woman-concept-card">
+
+          <h2 id="not_pregnancy_title">لا يتعلق بالحمل فقط</h2>
+
+          <p id="not_pregnancy_body">لا تتعلق هذه الوحدة بالحمل أو الأمومة فقط. إنها تفصل بين نوعين من الأدلة. الأول عن الحمل والجنين قبل الولادة. والثاني عن مادة محددة أو تأثير محدد أو مجموعة معينة من النساء. لا تنطبق كل التحذيرات على كل امرأة في كل عمر.</p>
+
+        </article>
+
+
+        <article class="woman-concept-card">
+
+          <h2 id="two_types_title">نوعان من المعلومات</h2>
+
+          <p id="two_types_body">تعمل وحدة المرأة بطريقتين. أحيانًا يحتوي الملصق على مكوّن له خطر موثق على النساء. عندها يضع BOTIA علامة عليه مباشرة. وأحيانًا لا يجد مثل هذا المكوّن. ومع ذلك يعرض BOTIA معلومات عن المخاطر لتوضيح السياق. مثل: العبوات، والتعرض الكلي للمواد التي تؤثر في الهرمونات، أو المواد الذائبة في الدهون. هذه المخاطر موجودة مهما قال الملصق.</p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- INGREDIENTES -->
+
+    <section class="woman-section">
+
+      <div class="woman-wrap">
+
+        <div class="woman-section-head">
+
+          <h2 id="ingredients_title">المكونات التي يضع BOTIA علامة عليها للنساء</h2>
+
+          <p id="ingredients_body">تتضمن هذه المواد أدلة تهم النساء لسبب واضح. قد يكون السبب الحمل، أو نمو الجنين قبل الولادة، أو تأثيرًا في الإنجاب، أو فرقًا معروفًا بين الرجال والنساء. توضح كل مادة السبب:</p>
+
+        </div>
+
+
+        <div class="woman-ingredient-grid">
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/bpa.html">
+            <span id="ingredient_bpa">بيسفينول أ</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/phthalates.html">
+            <span id="ingredient_phthalates">الفثالات</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/parabens.html">
+            <span id="ingredient_parabens">البارابين</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/bha.html">
+            <span id="ingredient_bha">هيدروكسي أنيسول بوتيلات</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/bht.html">
+            <span id="ingredient_bht">هيدروكسي تولوين البوتيل</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/e171.html">
+            <span id="ingredient_e171">E171</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/alcohol.html">
+            <span id="ingredient_alcohol">كحول</span>
+          </a>
+
+
+          <a class="woman-ingredient-card" href="/ar/ingredients/trans_fats.html">
+            <span id="ingredient_trans_fats">الأحماض الدهنية المتحولة</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTEXTO SIEMPRE PRESENTE -->
+
+    <section class="woman-section woman-section-alt">
+
+      <div class="woman-wrap">
+
+        <div class="woman-section-head">
+
+          <h2 id="cards_title">معلومات المخاطر التي تظهر دائمًا</h2>
+
+          <p id="cards_body">تظهر هذه التنبيهات الثلاثة مهما قالت قائمة المكونات. لا تعتمد المخاطر التي تصفها على مكوّن واحد:</p>
+
+        </div>
+
+
+        <div class="woman-context-grid">
+
+          <a class="woman-context-card" href="/ar/ingredients/endocrine-disruptors.html">
+
+            <div class="woman-context-number">
+              01
+            </div>
+
+            <h3 id="card_endocrine_title">مُعطلات الغدد الصماء</h3>
+
+            <p id="card_endocrine_body">التأثير في الهرمونات ليس هو نفسه اضطراب عملها. لا تُعد المادة معطّلة للهرمونات إلا عندما يسبب هذا التأثير ضررًا. يجب إثبات الضرر، لا افتراضه. ويعتمد الخطر أيضًا على مقدار تعرضك للمادة. ولا يعتمد على كونك امرأة.</p>
+
+          </a>
+
+
+          <a class="woman-context-card" href="/ar/ingredients/packaging-migrants.html">
+
+            <div class="woman-context-number">
+              02
+            </div>
+
+            <h3 id="card_packaging_title">مهاجرات التغليف</h3>
+
+            <p id="card_packaging_body">مواد كيميائية تنتقل من العبوة إلى الطعام. مثل: BPA، والفثالات، وPFAS. لا تظهر في قائمة المكونات. لكنها تدخل الجسم مع الطعام.</p>
+
+          </a>
+
+
+          <a class="woman-context-card" href="/ar/ingredients/fat-accumulation.html">
+
+            <div class="woman-context-number">
+              03
+            </div>
+
+            <h3 id="card_fat_title">التراكم القابل للذوبان في الدهون</h3>
+
+            <p id="card_fat_body">تذوب بعض الملوثات في الدهون وتبقى في الجسم مدة طويلة. مثل: الديوكسينات ومركبات ثنائي الفينيل متعدد الكلور المشابهة للديوكسين (PCBs). قد تتراكم في دهون الجسم لدى الرجال والنساء. الحمل والرضاعة الطبيعية مهمان هنا. فقد تصل بعض هذه المواد إلى الطفل قبل الولادة أو بعدها.</p>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CAN / CANNOT -->
+
+    <section class="woman-section">
+
+      <div class="woman-wrap woman-can-grid">
+
+        <article class="woman-can-card can">
+
+          <h2 id="can_title">يمكن لـ BOTIA</h2>
+
+          <ul>
+
+            <li id="can_1">العثور على المكونات الموجودة على الملصق التي لديها تقييم رسمي يتعلق بالحمل أو النمو أو الإنجاب. يجب أن تتعلق الأدلة بهذه المادة نفسها بالضبط.</li>
+
+            <li id="can_2">عرض معلومات عن المخاطر لتوضيح السياق، حتى عندما لا تظهر على الملصق.</li>
+
+            <li id="can_3">ربط مكونات الملصق بأدلة EFSA وWHO وIARC الخاصة بالنساء.</li>
+
+          </ul>
+
+        </article>
+
+
+        <article class="woman-can-card cannot">
+
+          <h2 id="cannot_title">لا يمكن لـ BOTIA</h2>
+
+          <ul>
+
+            <li id="cannot_1">تشخيص، تقييم المخاطر الشخصية، أو استبدال النصيحة الطبية.</li>
+
+            <li id="cannot_2">العثور على ملوثات أو مواد من العبوات لا تظهر على الملصق.</li>
+
+            <li id="cannot_3">إخبارك بما يجب أكله أو تجنبه. هذا القرار لك دائمًا.</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CIERRE, FUENTES Y BACK -->
+
+    <section class="woman-closing">
+
+      <div class="woman-wrap">
+
+        <div class="woman-closing-box">
+
+          <p class="closing-claim" id="closing">العلم موجود. BOTIA تجعله مرئيًا.</p>
+
+
+          <p class="source-links">
+
+            <span id="sources-label">المصادر:</span>
+
+            <a href="https://www.who.int/publications/i/item/9789241505031" target="_blank" rel="noopener">
+              WHO/UNEP Endocrine Disruptors
+            </a>
+
+            ·
+
+            <a href="https://www.efsa.europa.eu/en/efsajournal/pub/6857" target="_blank" rel="noopener">
+              EFSA BPA (2023)
+            </a>
+
+            ·
+
+            <a href="https://monographs.iarc.who.int/" target="_blank" rel="noopener">
+              IARC Classifications
+            </a>
+
+            ·
+
+            <a href="https://www.efsa.europa.eu/en/efsajournal/pub/5838" target="_blank" rel="noopener">
+              EFSA Phthalates (2019)
+            </a>
+
+          </p>
+
+
+          <a class="cta-button" href="/ar/" id="back-to-botia">العودة إلى BOTIA →</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  <p class="botia-app-invite">تقرأ BOTIA ملصقات الأغذية. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=ar">نزّل تطبيق أندرويد من Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">الشركة</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">الاتصال</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/ar/help.html">المساعدة والأسئلة الشائعة</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">قانوني</h4>
+      <p class="footer-text"><a href="/ar/privacy.html">سياسة الخصوصية</a></p>
+      <p class="footer-text"><a href="/ar/legal.html">إشعار قانوني</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">جرّب BOTIA</h4>
+      <p class="footer-text"><a href="/ar/try.html">جرّب BOTIA</a></p>
+      <p class="footer-text">صوّر الملصق. اكتشف ما لا يقوله.</p>
+    </div></div><div class="footer-bottom">
+      <p>لا تحل BOTIA محل الجهات الرسمية للصحة والغذاء. مثل WHO وEFSA والمفوضية الأوروبية وFDA. ولا تحل محل الدراسات العلمية. تحول BOTIA الأدلة العلمية المعقدة عن الغذاء إلى معلومات بسيطة. يمكنك استخدامها عند قراءة الملصق.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+
+  <!-- SISTEMAS COMUNES QUE YA EXISTEN EN BOTIA -->
+
+  <script defer src="/botia/assets/js/i18n-loader.js?v=20260817-1444"></script>
+
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

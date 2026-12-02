@@ -1,0 +1,37 @@
+{
+  "name": "Edible Bone Phosphate",
+  "e_code": "INS 542",
+  "aliases": "INS 542, edible bone phosphate, bone phosphate, bone meal phosphate, tribasic calcium phosphate from bone",
+  "module_icon": "animal.png",
+  "layers": [
+    "animal",
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "A mineral mixture of calcium phosphates obtained by grinding animal bones previously treated with hot water and steam under pressure. JECFA identifies it as INS 542.",
+  "why_botia": "Edible bone phosphate is obtained from animal bones and provides calcium and phosphorus. If the label says only “bone phosphate”, it does not identify which animal species it came from. Its phosphorus also counts in the same total as other phosphates: JECFA applies a group MTDI of 70 mg of phosphorus per kg body weight per day for phosphorus from all sources, rather than a separate limit for each additive. In 2026 JECFA retained the group approach for phosphates based on nephrocalcinosis and nephropathy observed in rats at high exposures.",
+  "can_1": "Detect INS 542, edible bone phosphate, bone phosphate and related declared names.",
+  "can_2": "Explain its animal-bone origin and that its phosphorus contributes to JECFA's group phosphorus intake limit.",
+  "cannot_1": "Identify the animal species when the label says only “bone phosphate”.",
+  "cannot_2": "Determine from the ingredient list how much phosphorus INS 542 contributes or calculate the person's total daily phosphorus intake.",
+  "sources": [
+    {
+      "label": "JECFA — Bone Phosphate, INS 542, Chemical 1044 — group MTDI 70 mg/kg bw as phosphorus from all sources",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1044"
+    },
+    {
+      "label": "FAO/JECFA — Bone Phosphate specification: animal bones, calcium and phosphorus composition",
+      "url": "https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-057.pdf"
+    },
+    {
+      "label": "JECFA 102 (2026) — phosphate group MTDI and renal endpoints",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/4023"
+    }
+  ],
+  "title": "Edible Bone Phosphate",
+  "description": "Edible bone phosphate INS 542 is a mixture of calcium phosphates obtained from animal bones. Its phosphorus is included in JECFA's group intake limit for phosphorus from all sources.",
+  "robot_answers": [
+    "Because its phosphorus adds to that from other phosphates and foods: the limit is for the total, not a new one for each ingredient. The label cannot calculate how much bone phosphate contributes or the full daily intake.",
+    "The name describes the phosphate ingredient, not necessarily its biological source. Edible bone phosphate is obtained from animal bones, so the origin can matter even though the ingredient name mainly describes its chemical composition."
+  ]
+}

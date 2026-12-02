@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="nl" data-botia-lang="nl" data-botia-path="/404.html" dir="ltr" data-botia-translation="nl"><head>
+<meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>BOTIA — Pagina niet gevonden</title>
+<meta name="description" content="Deze pagina bestaat niet. Het ingrediënt dat je zocht is mogelijk verplaatst.">
+<meta name="robots" content="noindex, follow">
+
+<link rel="canonical" href="https://www.botia-safefood.com/nl/404.html">
+<link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+<link rel="stylesheet" href="/botia/assets/menu.css">
+<link rel="stylesheet" href="/botia/assets/footer.css">
+
+<script src="/botia/assets/js/menu.js"></script>
+
+<style>
+:root{
+  --bg:var(--botia-bg);
+  --text:var(--botia-text);
+  --muted:var(--botia-text-muted);
+  --soft:var(--botia-text-subtle);
+  --accent:var(--botia-accent);
+  --accent-light:var(--botia-text-soft);
+  --line:rgba(190,122,72,.28);
+  --shadow:0 18px 60px rgba(0,0,0,.38);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  background:
+    radial-gradient(circle at 20% 5%,rgba(100,28,35,.15),transparent 34rem),
+    radial-gradient(circle at 80% 20%,rgba(138,74,37,.10),transparent 30rem),
+    linear-gradient(180deg,var(--botia-bg-2),var(--botia-bg) 50%,var(--botia-bg));
+}
+
+a{color:inherit}
+
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(var(--botia-bg-rgb), .90);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(190,122,72,.16);
+}
+
+.topbar-inner,
+.wrap{
+  width:min(1180px,calc(100% - 40px));
+  margin:0 auto;
+}
+
+.topbar-inner{
+  min-height:68px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+#menuBtn{
+  position:static;
+  flex:0 0 42px;
+}
+
+.wordmark{
+  color:var(--accent);
+  font-weight:900;
+  letter-spacing:.14em;
+  text-decoration:none;
+}
+
+.spacer{flex:1}
+
+.lang-switcher{position:static}
+
+.lang-pill{
+  display:flex;
+  align-items:center;
+  padding:5px 10px 5px 12px;
+  border:1px solid rgba(190,122,72,.38);
+  border-radius:999px;
+  background:rgba(var(--botia-surface-rgb), .92);
+}
+
+.lang-pill select{
+  color:var(--text);
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:5px 2px;
+  cursor:pointer;
+}
+
+.lang-pill option{
+  background:var(--botia-surface);
+  color:var(--botia-text);
+}
+
+main{
+  flex:1;
+  display:flex;
+  align-items:center;
+}
+
+.hero{
+  padding:88px 0;
+  width:100%;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:60px;
+  align-items:center;
+}
+
+.kicker{
+  color:var(--accent);
+  font-size:.78rem;
+  font-weight:800;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+
+h1{
+  margin:0 0 18px;
+  font-size:clamp(3rem,7vw,6rem);
+  line-height:.92;
+  letter-spacing:-.055em;
+  font-weight:900;
+}
+
+h1 .code{
+  display:block;
+  color:var(--accent-light);
+}
+
+.subtitle{
+  margin:0 0 32px;
+  color:var(--muted);
+  font-size:1.08rem;
+  line-height:1.75;
+  max-width:560px;
+}
+
+.actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:0 22px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:800;
+  font-size:.95rem;
+  border:1px solid rgba(230,160,107,.55);
+  transition:opacity .15s ease;
+}
+
+.btn:hover{opacity:.82}
+
+.btn-primary{
+  background:var(--accent);
+  color: var(--botia-on-accent);
+}
+
+.btn-secondary{
+  background:rgba(190,122,72,.12);
+  color:var(--accent-light);
+}
+
+.icon-stage{
+  min-height:380px;
+  border:1px solid var(--line);
+  border-radius:30px;
+  background:linear-gradient(145deg,rgba(var(--botia-surface-2-rgb), .94),rgba(var(--botia-bg-rgb), .82));
+  display:grid;
+  place-items:center;
+  position:relative;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+
+.icon-stage::before,
+.icon-stage::after{
+  content:"";
+  position:absolute;
+  width:240px;
+  height:240px;
+  border:1px solid rgba(230,160,107,.10);
+  border-radius:50%;
+}
+
+.icon-stage::before{left:-80px;top:-80px}
+.icon-stage::after{right:-100px;bottom:-110px}
+
+.icon-stage img{
+  width:min(260px,68%);
+  height:auto;
+  position:relative;
+  z-index:2;
+  filter:drop-shadow(0 18px 28px rgba(0,0,0,.35));
+  opacity:.7;
+}
+
+body[dir="rtl"] .hero-grid{direction:rtl}
+body[dir="rtl"] .subtitle{text-align:right}
+body[dir="rtl"] .kicker{text-align:right}
+
+@media(max-width:900px){
+  .hero-grid{
+    grid-template-columns:1fr;
+    gap:36px;
+  }
+  .icon-stage{
+    min-height:280px;
+    order:-1;
+  }
+  .icon-stage img{width:min(200px,55%)}
+}
+
+@media(max-width:620px){
+  .topbar-inner,.wrap{width:min(100% - 28px,1180px)}
+  .hero{padding:56px 0}
+  h1{font-size:clamp(3rem,14vw,5rem)}
+}
+</style>
+<style id="botia-skip-link-fix">
+.skip-link {
+  position: absolute;
+  left: auto;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  z-index: 9999;
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:title" content="BOTIA — Pagina niet gevonden"><meta property="og:description" content="Deze pagina bestaat niet. Het ingrediënt dat je zocht is mogelijk verplaatst."><meta property="og:locale" content="nl_NL"><meta property="og:url" content="https://www.botia-safefood.com/nl/404.html"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/404.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/404.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/404.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/404.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/404.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/404.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/404.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/404.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/404.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/404.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/404.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/404.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/404.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/404.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/404.html"><link rel="manifest" href="/nl/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="404" dir="ltr">
+
+<a class="skip-link" href="#main-content">Ga naar hoofdinhoud</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button id="menuBtn" aria-label="Menu">☰</button>
+    <a class="wordmark" href="/nl/">BOTIA</a>
+    <div class="spacer"></div>
+    <div class="lang-switcher lang-pill">
+      <label for="lang-select" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Taal selecteren</label>
+      <select id="lang-select" aria-label="Taal selecteren" onchange="cambiarIdioma(this.value)">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl" selected>Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<aside class="botia-ios-install" hidden="hidden"><span>Installeer BOTIA: tik op ‘Deel’ en daarna op ‘Zet op beginscherm’.</span><button type="button">Sluiten</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/404.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/404.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/404.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/404.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/404.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/404.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/404.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/404.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/404.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/404.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/404.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/404.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/404.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/404.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main id="main-content">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" id="f404_kicker">404</div>
+        <h1>
+          <span id="f404_title">Pagina niet gevonden.</span>
+          <span class="code" id="f404_subtitle">Het etiket was leeg.</span>
+        </h1>
+        <p class="subtitle" id="f404_body">Deze URL bestaat niet. Het ingrediënt dat je zocht is mogelijk verplaatst of de link is misschien onjuist.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/nl/" id="f404_home_link">Terug naar BOTIA</a>
+          <a class="btn btn-secondary" href="/nl/ingredients/index.html" id="f404_index_link">Ingrediëntenindex</a>
+        </div>
+      </div>
+
+      <div class="icon-stage" aria-hidden="true">
+        <img src="/botia_jar_512.png" alt="">
+      </div>
+    </div>
+  </section>
+<p class="botia-app-invite">BOTIA leest voedseletiketten. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=nl">Download de Android-app op Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">Bedrijf</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/nl/help.html">Hulp en veelgestelde vragen</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Juridisch</h4>
+      <p class="footer-text"><a href="/nl/privacy.html">Privacybeleid</a></p>
+      <p class="footer-text"><a href="/nl/legal.html">Juridische kennisgeving</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Probeer BOTIA</h4>
+      <p class="footer-text"><a href="/nl/try.html">Probeer BOTIA</a></p>
+      <p class="footer-text">Fotografeer het etiket. Ontdek wat het niet zegt.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA vervangt officiële gezondheids- en voedselautoriteiten niet. Bijvoorbeeld WHO, EFSA, de Europese Commissie en FDA. Het vervangt ook geen wetenschappelijke onderzoeken. BOTIA maakt ingewikkelde wetenschappelijke informatie over voedsel eenvoudig. Je kunt die gebruiken tijdens het lezen van een etiket.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+<script defer src="/botia/assets/js/i18n-loader.js"></script>
+<script src="/botia/assets/js/botia-chat.js"></script>
+<script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

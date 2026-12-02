@@ -1,0 +1,40 @@
+{
+  "name": "Total gula",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "gula",
+  "what_is_title": "Apa itu",
+  "what_is": "Gula total adalah seluruh gula dalam makanan secara bersama. Ini mencakup gula yang secara alami ada dalam bahan. Ini juga mencakup gula yang ditambahkan saat makanan dibuat.",
+  "why_botia_title": "Mengapa BOTIA menandainya",
+  "why_botia": "Angka ini tidak menunjukkan dari mana gula itu berasal. BOTIA memisahkan total pada label dari tiga hal lain. Yang pertama adalah gula tambahan. Yang kedua adalah gula bebas. Yang ketiga adalah bahan yang dapat menambah gula.",
+  "can_title": "BOTIA DAPAT",
+  "can_1": "Membaca nilai gula total yang tertulis pada label gizi. Mempertahankan satuan dan dasarnya.",
+  "can_2": "Memisahkan gula total dari gula tambahan. Melakukan hal yang sama untuk nilai gula lain pada label.",
+  "can_3": "Menghubungkan nilai pada label dengan dua hal. Yang pertama adalah informasi tentang aturan yang berlaku. Yang kedua adalah bukti yang terdokumentasi.",
+  "cannot_title": "BOTIA TIDAK DAPAT",
+  "cannot_1": "Memberi tahu berapa banyak gula yang ditambahkan saat makanan dibuat. Label harus menyatakannya secara terpisah.",
+  "cannot_2": "Menghitung gula bebas dari nilai total gula.",
+  "cannot_3": "Memberi tahu berapa banyak gula yang berasal dari setiap bahan.",
+  "cannot_4": "Menganggap nilai gula total yang tidak ada sebagai nol.",
+  "sources_title": "Sumber",
+  "back-button": "← Kembali",
+  "title": "Total gula",
+  "description": "Total gula adalah jumlah gabungan gula yang ada dalam makanan, termasuk gula yang secara alami ada dalam bahan dan gula yang ditambahkan selama pengolahan.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "添加糖",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "添加糖",
+  "what_is_title": "这是什么",
+  "what_is": "添加糖是加到食物中的糖。它们在制作或准备食物时加入，不是配料中天然存在的糖。",
+  "why_botia_title": "BOTIA 为何标记它",
+  "why_botia": "添加糖和总糖不是一回事。有些标签将添加糖单独列出。并非每个国家或地区都有此要求。BOTIA把标签上的添加糖数值单独列出，不将它与总糖或游离糖混在一起。它还将可能增加糖分的成分分开显示。",
+  "can_title": "BOTIA 可以",
+  "can_1": "读取营养标签上写出的添加糖数值，保留它的单位和基准，例如每100克或每份。",
+  "can_2": "将添加糖与总糖分开，也与其他糖的数值分开。",
+  "can_3": "查找标签上可能增加糖分的成分。",
+  "can_4": "将标签上的数值与适用的食品法规关联，也与有文件记录的证据关联。",
+  "cannot_title": "BOTIA 不能",
+  "cannot_1": "根据总糖数值算出添加糖。标签必须单独列出添加糖。",
+  "cannot_2": "说明每种成分加入了多少糖的确切数量。",
+  "cannot_3": "将添加糖和游离糖视为同一回事。",
+  "cannot_4": "当标签没有显示添加糖时，将其视为零。",
+  "sources_title": "来源",
+  "back-button": "← 返回",
+  "title": "添加糖",
+  "description": "添加糖是在加工或制备过程中引入食品的糖，而不是其配料中天然存在的糖。",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "FDA — Added Sugars on the Nutrition Facts Label",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+    },
+    {
+      "label": "Brazil ANVISA — Nutrition labelling",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem/rotulagem-nutricional"
+    },
+    {
+      "label": "India FSSAI — Labelling and Display Regulations, 2020 (Compendium)",
+      "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Comp_Labelling%20Display_Version%20VII_03042025.pdf"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

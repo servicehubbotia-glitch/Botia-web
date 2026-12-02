@@ -1,0 +1,38 @@
+{
+  "name": "膳食纤维",
+  "e_code": "",
+  "module_icon": "fibre.png",
+  "aliases": "膳食纤维, 食物纤维",
+  "what_is_title": "这是什么",
+  "what_is": "膳食纤维是一种碳水化合物，小肠不会消化或吸收它。纤维有不同种类，每种在肠道中的表现不同。",
+  "why_botia_title": "BOTIA 为何标记它",
+  "why_botia": "每个市场对膳食纤维的定义不同，也有自己的标签规则，因此膳食纤维数值取决于市场。BOTIA将标签数值与两类信息分开：膳食纤维的官方定义，以及用于理解该数值的证据。",
+  "can_title": "BOTIA 可以",
+  "can_1": "如果营养标签显示膳食纤维数值，就读取它。原样保留单位和基准。",
+  "can_2": "当市场的标签规则将膳食纤维和碳水化合物分开时，也将两者分开。",
+  "can_3": "将标签数值与适用的官方信息关联，也与有文件记录的证据关联。",
+  "cannot_title": "BOTIA 不能",
+  "cannot_1": "说明有多少是可溶性纤维，有多少是不溶性纤维。只有标签将两者分开时才能做到。",
+  "cannot_2": "假定不同市场的膳食纤维数值可以直接比较。首先必须核查适用的定义。",
+  "cannot_3": "告诉你一个人需要多少膳食纤维。营养标签无法说明。",
+  "cannot_4": "当标签没有显示膳食纤维时，将其视为零。",
+  "sources_title": "来源",
+  "back-button": "← 返回",
+  "title": "膳食纤维",
+  "description": "膳食纤维是不会在小肠中被消化或吸收的碳水化合物。不同类型的膳食纤维在消化系统中的表现不同。",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "FDA — Questions and Answers on Dietary Fiber",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-dietary-fiber"
+    },
+    {
+      "label": "WHO — Carbohydrate intake for adults and children (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073593"
+    }
+  ]
+}

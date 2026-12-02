@@ -1,0 +1,38 @@
+{
+  "name": "Glycerol",
+  "e_code": "E422",
+  "aliases": "E422, glycerol, glycerine, glycerin, glicerina, glicerol",
+  "module_icon": "botia_jar_512.png",
+  "layers": [
+    "animal",
+    "muslim",
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "A clear, viscous polyol liquid used as a humectant and sweetener.",
+  "why_botia": "Glycerol attracts and retains water, which is why it keeps baked goods and gummies moist. In the European Union, since 2023, food E422 must be obtained only from vegetable oils and fats. In other markets, other authorised production routes exist and the label does not state which one was used, so outside the EU the source may still remain unresolved.",
+  "can_1": "Detect E422 or Glycerol/Glycerine on scanned labels.",
+  "can_2": "Explain that in the European Union food E422 must come from vegetable oils and fats, and keep the Animal and Muslim layers only for markets where the source may still be undeclared.",
+  "cannot_1": "Determine the production route or source outside the European Union when the label does not state it.",
+  "cannot_2": "Detect 3-MCPD contaminants above the 0.1 mg/kg limit.",
+  "sources": [
+    {
+      "label": "JECFA — Glycerol (INS 422) — Chemical/1565",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1565"
+    },
+    {
+      "label": "Commission Regulation (EU) 2023/1329 — E422 glycerol definition: vegetable oils and fats",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1329/oj/eng"
+    },
+    {
+      "label": "FDA — Substances Added to Food — Glycerin, Synthetic",
+      "url": "https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?id=GLYCERINSYNTHETIC&set=FoodSubstances"
+    }
+  ],
+  "title": "Glycerol",
+  "description": "Glycerol (E422) is a humectant and sweetener. In the European Union, since 2023, food E422 must come from vegetable oils and fats; outside the EU the source may still be undeclared.",
+  "robot_answers": [
+    "In the European Union, since 2023, food-grade E422 can only be obtained from vegetable oils and fats. Other markets authorise other production methods, and the label does not say which was used, so there only the manufacturer can confirm the origin.",
+    "Outside the European Union, yes: \"dairy free\" means without dairy ingredients, not necessarily without animal-derived ingredients. In the EU, since 2023, food-grade E422 must come from vegetable oils and fats."
+  ]
+}

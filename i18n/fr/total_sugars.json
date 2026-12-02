@@ -1,0 +1,40 @@
+{
+  "name": "Sucres totaux",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "sucres",
+  "what_is_title": "Ce que c'est",
+  "what_is": "Les sucres totaux désignent tous les sucres d'un aliment réunis. Cela comprend les sucres naturellement présents dans les ingrédients. Cela comprend aussi les sucres ajoutés pendant la fabrication de l'aliment.",
+  "why_botia_title": "Pourquoi BOTIA le signale",
+  "why_botia": "Ce chiffre ne montre pas d'où viennent ces sucres. BOTIA garde le total de l'étiquette séparé de trois autres choses. La première est les sucres ajoutés. La deuxième est les sucres libres. La troisième est les ingrédients qui peuvent ajouter du sucre.",
+  "can_title": "BOTIA PEUT",
+  "can_1": "Lire la valeur des sucres totaux indiquée sur l'étiquette nutritionnelle. Garder son unité et sa base.",
+  "can_2": "Garder les sucres totaux séparés des sucres ajoutés. Faire de même pour les autres valeurs de sucre sur l'étiquette.",
+  "can_3": "Relier la valeur de l'étiquette à deux choses. L'une est l'information sur les règles applicables. L'autre est les données scientifiques documentées.",
+  "cannot_title": "BOTIA NE PEUT PAS",
+  "cannot_1": "Dire quelle quantité de sucre a été ajoutée lors de la fabrication de l'aliment. L'étiquette doit l'indiquer séparément.",
+  "cannot_2": "Calculer les sucres libres à partir de la valeur des sucres totaux.",
+  "cannot_3": "Dire quelle quantité de sucre vient de chaque ingrédient.",
+  "cannot_4": "Considérer une valeur de sucres totaux manquante comme zéro.",
+  "sources_title": "Sources",
+  "back-button": "← Retour",
+  "title": "Sucres totaux",
+  "description": "Les sucres totaux correspondent à la quantité combinée de sucres présents dans un aliment, y compris les sucres naturellement présents dans les ingrédients et ceux ajoutés lors de la transformation.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

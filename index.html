@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en" data-botia-lang="en" data-botia-path="/" dir="ltr" data-botia-translation="en"><head>
+<meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BOTIA — Food Transparency</title>
+<meta name="description" content="BOTIA reads food ingredient lists and explains them in simple words. See what the label says, what it does not say, and the sources. You decide.">
+
+<meta property="og:title" content="BOTIA — Food Transparency">
+<meta property="og:description" content="BOTIA reads food ingredient lists and explains them in simple words. See what the label says, what it does not say, and the sources. You decide.">
+<meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+<meta property="og:url" content="https://www.botia-safefood.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BOTIA Food Transparency">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BOTIA — Food Transparency">
+<meta name="twitter:description" content="BOTIA reads food ingredient lists and explains them in simple words. See what the label says, what it does not say, and the sources. You decide.">
+<meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+<meta name="google-play-app" content="app-id=com.botia.safefood">
+
+<link rel="canonical" href="https://www.botia-safefood.com/">
+<link rel="manifest" href="/manifest.json">
+
+<link href="/botia_jar_512.png" rel="icon" type="image/png">
+<link href="/botia-landing.css" rel="stylesheet">
+<link href="/botia/assets/botia-pages.css" rel="stylesheet">
+<link href="/botia/assets/menu.css" rel="stylesheet">
+<link href="/botia/assets/footer.css" rel="stylesheet">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "BOTIA: Food Label Scanner", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication", "url": "https://www.botia-safefood.com", "installUrl": "https://play.google.com/store/apps/details?id=com.botia.safefood&hl=en", "sameAs": "https://play.google.com/store/apps/details?id=com.botia.safefood", "author": {"@type": "Organization", "name": "BOTIA", "url": "https://www.botia-safefood.com"}}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BOTIA", "url": "https://www.botia-safefood.com/", "description": "BOTIA reads food ingredient lists and explains them in simple words. See what the label says, what it does not say, and the sources. You decide.", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "BOTIA", "url": "https://www.botia-safefood.com"}}</script>
+
+<script src="/botia/assets/js/menu.js"></script>
+
+<style>
+:root{
+  --home-bg:var(--botia-bg);
+  --home-bg2:var(--botia-bg-2);
+  --home-panel:var(--botia-surface);
+  --home-panel2:var(--botia-surface-2);
+  --home-text:var(--botia-text);
+  --home-muted:var(--botia-text-muted);
+  --home-soft:var(--botia-text-subtle);
+  --home-accent:var(--botia-accent);
+  --home-accent2:var(--botia-text-soft);
+  --home-line:rgba(190,122,72,.28);
+  --home-shadow:0 18px 60px rgba(0,0,0,.38);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  color:var(--home-text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  background:
+    radial-gradient(circle at 20% 5%,rgba(100,28,35,.15),transparent 34rem),
+    radial-gradient(circle at 80% 20%,rgba(138,74,37,.10),transparent 30rem),
+    linear-gradient(180deg,var(--botia-bg-2),var(--botia-bg) 50%,var(--botia-bg));
+}
+
+.home-wrap{
+  width:min(1180px,calc(100% - 40px));
+  margin:0 auto;
+}
+
+.home-kicker{
+  color:var(--home-accent);
+  font-size:.78rem;
+  font-weight:800;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+
+.home-topbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(var(--botia-bg-rgb), .90);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(190,122,72,.16);
+}
+
+.home-topbar-inner{
+  min-height:68px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+#menuBtn{
+  position:static;
+  flex:0 0 42px;
+}
+
+.home-wordmark{
+  color:var(--home-accent);
+  font-weight:900;
+  letter-spacing:.14em;
+  text-decoration:none;
+}
+
+.home-anchor-nav{
+  display:flex;
+  gap:20px;
+  margin-left:18px;
+}
+
+.home-anchor-nav a{
+  color:var(--home-muted);
+  font-size:.88rem;
+  text-decoration:none;
+}
+
+.home-anchor-nav a:hover,
+.home-anchor-nav a:focus-visible{
+  color:var(--home-accent2);
+}
+
+.home-spacer{flex:1}
+
+.lang-switcher{
+  position:static;
+  z-index:auto;
+}
+
+.home-lang-pill{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:5px 10px 5px 12px;
+  border:1px solid rgba(190,122,72,.38);
+  border-radius:999px;
+  background:rgba(var(--botia-surface-rgb), .92);
+}
+
+.home-lang-pill select{
+  color:var(--home-text);
+  background:transparent;
+  border:0;
+  outline:0;
+  cursor:pointer;
+  padding:5px 2px;
+}
+
+.home-lang-pill select option{
+  background:var(--botia-surface);
+  color:var(--botia-text);
+}
+
+.home-hero{
+  padding:38px 0 20px;
+}
+
+.home-hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 260px;
+  gap:36px;
+  align-items:center;
+}
+
+.home-hero h1{
+  font-size:clamp(2.25rem,4.2vw,3.8rem);
+  line-height:.95;
+  letter-spacing:-.055em;
+  margin:10px 0 14px;
+  max-width:900px;
+}
+
+.home-hero h1 span{
+  display:block;
+  color:var(--home-accent2);
+}
+
+.home-hero-copy{
+  font-size:1rem;
+  line-height:1.62;
+  color:var(--home-muted);
+  max-width:720px;
+}
+
+.home-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:22px;
+}
+
+.home-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:0 20px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:800;
+  border:1px solid rgba(230,160,107,.55);
+}
+
+.home-btn-primary{
+  background:var(--home-accent);
+  color: var(--botia-on-accent);
+}
+
+.home-btn-secondary{
+  background:rgba(190,122,72,.12);
+  color:var(--home-accent2);
+}
+.home-btn-primary:visited{color: var(--botia-on-accent)}
+.home-btn-secondary:visited{color:var(--home-accent2)}
+
+.home-jar-stage{
+  width:250px;
+  min-height:200px;
+  justify-self:end;
+  display:grid;
+  place-items:center;
+  position:relative;
+  overflow:visible;
+}
+
+.home-jar-stage::before,
+.home-jar-stage::after{
+  display:none;
+}
+
+.home-jar-stage img{
+  width:230px;
+  max-width:230px;
+  max-height:200px;
+  height:auto;
+  object-fit:contain;
+  position:relative;
+  z-index:2;
+  filter:drop-shadow(0 8px 16px rgba(0,0,0,.28));
+}
+
+.home-section{
+  padding:36px 0;
+}
+
+.home-section-head{
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:24px;
+  margin-bottom:18px;
+}
+
+.home-section-head h2{
+  font-size:clamp(1.7rem,2.8vw,2.5rem);
+  line-height:1.05;
+  letter-spacing:-.04em;
+  margin:8px 0;
+}
+
+.home-how-title .home-how-subtitle{
+  display:block;
+  margin-top:5px;
+  color:var(--home-muted);
+  font-size:.56em;
+  line-height:1.25;
+  letter-spacing:-.015em;
+  font-weight:650;
+}
+
+.home-section-head p{
+  max-width:560px;
+  color:var(--home-muted);
+  line-height:1.65;
+}
+
+.home-how-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.home-step{
+  background:linear-gradient(180deg,rgba(var(--botia-surface-rgb), .96),rgba(var(--botia-bg-rgb), .95));
+  border:1px solid var(--home-line);
+  border-radius:20px;
+  padding:26px;
+  min-height:255px;
+}
+
+.home-step-number{
+  font-size:.78rem;
+  color:var(--home-accent);
+  font-weight:900;
+  letter-spacing:.15em;
+}
+
+.home-step-icon{
+  width:84px;
+  height:84px;
+  object-fit:contain;
+  margin:22px 0 10px;
+}
+
+.home-step h3{
+  margin:8px 0;
+  font-size:1.22rem;
+}
+
+.home-step p{
+  margin:0;
+  color:var(--home-muted);
+  line-height:1.6;
+  font-size:.94rem;
+}
+
+#how .home-section-head{
+  align-items:flex-start;
+}
+#how .home-section-head > p{
+  margin-top:8px;
+}
+
+.home-you-decide{
+  margin-top:18px;
+  border:1px solid rgba(230,160,107,.38);
+  border-radius:16px;
+  padding:18px 22px;
+  text-align:center;
+  color:var(--home-accent2);
+  font-weight:800;
+  background:rgba(190,122,72,.09);
+}
+
+.home-layers{
+  background:linear-gradient(180deg,rgba(var(--botia-bg-rgb), .45),rgba(var(--botia-surface-2-rgb), .22));
+}
+
+.home-layers-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.home-layer-card{
+  display:flex;
+  gap:16px;
+  align-items:center;
+  padding:18px;
+  border:1px solid var(--home-line);
+  border-radius:18px;
+  text-decoration:none;
+  color:var(--home-text);
+  background:rgba(var(--botia-surface-rgb), .86);
+  min-height:132px;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease;
+}
+
+.home-layer-card:visited{color:var(--home-text)}
+
+.home-layer-card:hover,
+.home-layer-card:focus-visible{
+  transform:translateY(-2px);
+  border-color:rgba(230,160,107,.56);
+  background:rgba(var(--botia-surface-2-rgb), .90);
+}
+
+.home-layer-card img{
+  width:76px;
+  height:76px;
+  object-fit:contain;
+  flex:0 0 76px;
+}
+
+.home-layer-card h3{
+  font-size:1rem;
+  margin:0 0 5px;
+}
+
+.home-layer-card p{
+  font-size:.82rem;
+  line-height:1.45;
+  color:var(--home-soft);
+  margin:0;
+}
+
+.home-statement{
+  padding:28px 0;
+}
+
+.home-statement-box{
+  padding:30px 34px;
+  border:1px solid var(--home-line);
+  border-radius:28px;
+  background:
+    radial-gradient(circle at 15% 25%,rgba(148,61,50,.11),transparent 22rem),
+    linear-gradient(135deg,rgba(var(--botia-surface-2-rgb), .88),rgba(var(--botia-bg-rgb), .90));
+  box-shadow:var(--home-shadow);
+}
+
+.home-statement-box h2{
+  font-size:clamp(1.6rem,2.4vw,2.25rem);
+  line-height:1.08;
+  margin:6px 0 12px;
+  letter-spacing:-.025em;
+  max-width:none;
+  white-space:nowrap;
+}
+
+.home-statement-box p{
+  color:var(--home-muted);
+  line-height:1.7;
+  font-size:1.02rem;
+  max-width:780px;
+}
+
+.home-source-band{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+.home-source-panel{
+  padding:26px;
+  border:1px solid var(--home-line);
+  border-radius:22px;
+  background:rgba(var(--botia-surface-rgb), .80);
+}
+
+.home-source-panel h3{
+  font-size:1.35rem;
+  margin:8px 0 10px;
+}
+
+.home-source-panel p{
+  color:var(--home-muted);
+  line-height:1.65;
+}
+
+.home-source-chips{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:18px;
+}
+
+.home-source-chips span,
+.home-source-chips a{
+  border:1px solid rgba(190,122,72,.30);
+  padding:7px 10px;
+  border-radius:999px;
+  color:var(--home-accent2);
+  font-size:.78rem;
+  text-decoration:none;
+}
+
+.home-source-chips a:hover,
+.home-source-chips a:focus-visible{
+  border-color:rgba(230,160,107,.56);
+}
+
+.home-index-link{
+  margin-top:14px;
+  display:inline-block;
+  color:var(--home-accent);
+  text-underline-offset:4px;
+}
+
+.home-scope-note{
+  margin-top:18px;
+  padding:26px 30px;
+  border:1px solid rgba(190,122,72,.24);
+  background:rgba(var(--botia-surface-rgb), .76);
+  border-radius:18px;
+}
+
+.home-scope-note h3{
+  font-size:1.3rem;
+  margin:0 0 8px;
+}
+
+.home-scope-note p{
+  color:var(--home-muted);
+  line-height:1.65;
+  margin:0;
+}
+
+.home-final{
+  text-align:center;
+  padding:40px 0;
+}
+
+.home-final h2{
+  font-size:clamp(1.8rem,3.2vw,2.9rem);
+  line-height:1.08;
+  margin:8px auto 16px;
+  max-width:900px;
+  letter-spacing:-.045em;
+}
+
+.home-final p{
+  color:var(--home-muted);
+  max-width:650px;
+  margin:0 auto;
+  line-height:1.6;
+}
+
+/* The shared footer stays the real BOTIA footer; only widen it on the home page. */
+.botia-footer{
+  max-width:1180px !important;
+  width:min(1180px,calc(100% - 40px));
+}
+
+/* Arabic / RTL */
+body[dir="rtl"] .home-anchor-nav{margin-left:0;margin-right:18px}
+body[dir="rtl"] .home-layer-card{text-align:right}
+body[dir="rtl"] .home-section-head{text-align:right}
+body[dir="rtl"] .home-wordmark{letter-spacing:.08em}
+
+@media(max-width:900px){
+  .home-anchor-nav{display:none}
+  .home-hero-grid{grid-template-columns:minmax(0,1fr) 180px;gap:24px}
+  .home-source-band{grid-template-columns:1fr}
+  .home-how-grid,
+  .home-layers-grid{grid-template-columns:1fr 1fr}
+  .home-jar-stage{width:170px;min-height:145px}
+  .home-jar-stage img{width:158px;max-width:158px;max-height:145px}
+}
+
+@media(max-width:620px){
+  .home-wrap{width:min(100% - 28px,1180px)}
+  .home-topbar-inner{min-height:62px}
+  .home-wordmark{font-size:.9rem}
+  .home-hero{padding:34px 0 20px}
+  .home-hero-grid{
+    grid-template-columns:minmax(0,1fr) 112px;
+    gap:18px;
+    align-items:start;
+  }
+  .home-hero h1{font-size:clamp(2.15rem,10.2vw,3.2rem)}
+  .home-jar-stage{
+    width:112px;
+    min-height:104px;
+    justify-self:end;
+    align-self:start;
+    overflow:visible;
+    margin-top:8px;
+  }
+  .home-jar-stage img{
+    width:108px;
+    max-width:108px;
+    max-height:104px;
+  }
+  .home-section{padding:30px 0}
+  .home-how-grid,
+  .home-layers-grid{grid-template-columns:1fr}
+  .home-section-head{display:block}
+  .home-statement-box{padding:24px}
+  .home-statement-box h2{white-space:normal}
+  .botia-footer{width:min(100% - 28px,1180px)}
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="en_US"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="landing" dir="ltr">
+
+<a class="skip-link" href="#main-content" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+
+<header class="home-topbar">
+  <div class="home-wrap home-topbar-inner">
+    <button aria-label="Menu" id="menuBtn">☰</button>
+
+    <a class="home-wordmark" href="/">BOTIA</a>
+
+    <nav class="home-anchor-nav" aria-label="Home sections">
+      <a href="#how" id="home_nav_how">How it works</a>
+      <a href="#explore" id="home_nav_explore">Explore</a>
+      <a href="#evidence" id="home_nav_evidence">Evidence</a>
+      <a href="/ingredients/index.html" id="home_nav_index">Ingredient Index</a>
+    </nav>
+
+    <div class="home-spacer"></div>
+
+    <div class="lang-switcher">
+      <div class="home-lang-pill">
+        <label class="sr-only" for="lang-select" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Select language</label>
+        <select aria-label="Select language" id="lang-select" onchange="cambiarIdioma(this.value)">
+          <option value="en" selected>English</option>
+          <option value="ar">العربية</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="it">Italiano</option>
+          <option value="nl">Nederlands</option>
+          <option value="pl">Polski</option>
+          <option value="pt">Português</option>
+          <option value="ro">Română</option>
+          <option value="ru">Русский</option>
+          <option value="tr">Türkçe</option>
+          <option value="zh">中文</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</header>
+
+<aside class="botia-ios-install" hidden="hidden"><span>Install BOTIA: tap Share, then “Add to Home Screen”.</span><button type="button">Close</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main id="main-content">
+
+<section class="home-hero">
+  <div class="home-wrap home-hero-grid">
+    <div>
+      <div class="home-kicker" id="home_kicker">Understand food labels</div>
+      <h1>
+        <span style="color:inherit" id="home_title_line1">You've read the label a hundred times.</span>
+        <span id="home_title_line2">You still don't know what's in it.</span>
+      </h1>
+      <p class="home-hero-copy" id="home_description">BOTIA reads the ingredient list for you. It explains what is in the food, in simple words. The explanations are based on scientific evidence. BOTIA does not give the food a score. It does not decide for you.</p>
+
+    </div>
+
+    <div class="home-jar-stage">
+      <img src="/botia_jar_512.png" alt="BOTIA Food Transparency">
+    </div>
+  </div>
+</section>
+
+<section class="home-section" id="how">
+  <div class="home-wrap">
+    <div class="home-section-head">
+      <div>
+        <div class="home-kicker" id="home_how_kicker">How it works</div>
+        <h2 class="home-how-title">
+          <span id="home_how_title_main">Start with the ingredients.</span>
+          <span class="home-how-subtitle" id="home_how_title_sub">Not the barcode.</span>
+        </h2>
+      </div>
+      <p id="home_how_intro">BOTIA uses the ingredient list printed on the package. First it reads the label. Then it explains what it found.</p>
+    </div>
+
+    <div class="home-how-grid">
+      <article class="home-step">
+        <div class="home-step-number" id="home_step1_label">01 · PHOTOGRAPH</div>
+        <img class="home-step-icon" src="/botia/assets/camera.png" alt="">
+        <h3 id="home_step1_title">Photograph the ingredient list</h3>
+        <p id="home_step1_body">Take a photo of the label on the product. BOTIA reads the ingredients written on it.</p>
+      </article>
+
+      <article class="home-step">
+        <div class="home-step-number" id="home_step2_label">02 · READ</div>
+        <img class="home-step-icon" src="/botia/assets/robot/ingredients.png" alt="">
+        <h3 id="home_step2_title">BOTIA reads the label</h3>
+        <p id="home_step2_body">It finds the ingredients and additives on the label. Then it connects them to the BOTIA layers. Each layer looks at a different question about the food.</p>
+      </article>
+
+      <article class="home-step">
+        <div class="home-step-number" id="home_step3_label">03 · EXPLORE</div>
+        <img class="home-step-icon" src="/botia/assets/evidence.png" alt="">
+        <h3 id="home_step3_title">Explore what matters to you</h3>
+        <p id="home_step3_body">Read the explanation. See what the label can tell you. See what is still uncertain. See the sources behind the information.</p>
+      </article>
+    </div>
+
+    <div class="home-you-decide" id="home_you_decide">BOTIA shows you what is there. You decide what matters.</div>
+  </div>
+</section>
+
+<section class="home-section home-layers" id="explore">
+  <div class="home-wrap">
+    <div class="home-section-head">
+      <div>
+        <div class="home-kicker" id="home_explore_kicker">Explore BOTIA</div>
+        <h2 id="home_explore_title">One label. Different questions.</h2>
+      </div>
+      <p id="home_explore_intro">People read the same label for different reasons. BOTIA keeps each question separate. It does not mix them into one single answer.</p>
+    </div>
+
+    <div class="home-layers-grid">
+
+      <a class="home-layer-card" href="/pages/woman.html">
+        <img src="/botia/assets/mujer.png" alt="">
+        <div><h3 id="home_woman_name">Woman</h3><p id="home_woman_desc">Evidence about women, when it exists.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/animal.html">
+        <img src="/botia/assets/animal.png" alt="">
+        <div><h3 id="home_animal_name">Animal</h3><p id="home_animal_desc">Ingredients that may come from animals, according to the label.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/hidden_sugars.html">
+        <img src="/botia/assets/Sugar.png" alt="">
+        <div><h3 id="home_sugar_name">Hidden Sugars</h3><p id="home_sugar_desc">Different names and forms of sugars that are easy to miss.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/not_sugar.html">
+        <img src="/botia/assets/sweeteners.png" alt="">
+        <div><h3 id="home_sweeteners_name">Sweeteners</h3><p id="home_sweeteners_desc">Which sweeteners are present and what they are.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/tasting_like_itself.html">
+        <img src="/botia/assets/flavors.png" alt="">
+        <div><h3 id="home_flavours_name">Flavours</h3><p id="home_flavours_desc">What “flavouring” can mean — and what the label may not tell you.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/what_holds_it.html">
+        <img src="/botia/assets/texture.png" alt="">
+        <div><h3 id="home_texture_name">Texture</h3><p id="home_texture_desc">Ingredients that give food its texture. For example: emulsifiers, thickeners and stabilisers.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/the_code_system.html">
+        <img src="/botia/assets/enumbers.png" alt="">
+        <div><h3 id="home_enumbers_name">E-numbers</h3><p id="home_enumbers_desc">See which ingredient is behind each E-number code.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/muslim.html">
+        <img src="/botia/assets/muslim.png" alt="">
+        <div><h3 id="home_muslim_name">Muslim Choice</h3><p id="home_muslim_desc">Halal, haram and doubtful ingredients. The rules used are documented.</p></div>
+      </a>
+
+      <a class="home-layer-card" href="/pages/nutrition.html">
+        <img src="/botia/assets/energy.png" alt="">
+        <div><h3 id="home_nutrition_name">Nutritional facts</h3><p id="home_nutrition_desc">Nutrition values from the label, plus official reference values.</p></div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="home-statement">
+  <div class="home-wrap">
+    <div class="home-statement-box">
+      <div class="home-kicker" id="home_statement_kicker">No score. No verdict.</div>
+      <h2 id="home_statement_title">BOTIA doesn't tell you what to eat.</h2>
+      <p id="home_statement_body">It shows what the label says. It shows what can be known from that. It shows what is still uncertain. It shows the evidence behind the information. The choice is yours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home-section" id="evidence">
+  <div class="home-wrap">
+    <div class="home-section-head">
+      <div>
+        <div class="home-kicker" id="home_evidence_kicker">Evidence</div>
+        <h2 id="home_evidence_title">What's in your food — and who says so.</h2>
+      </div>
+      <p id="home_evidence_intro">BOTIA links each piece of information to its source. You do not have to trust BOTIA. You can check the source yourself.</p>
+    </div>
+
+    <div class="home-source-band">
+      <div class="home-source-panel">
+        <h3 id="home_sources_title">Follow the information back to its source</h3>
+        <p id="home_sources_body">Each ingredient page shows where its information comes from. Sources include scientific studies, food authority rules and transparency sources. BOTIA does not hide its reasons behind a score.</p>
+        <div class="home-actions">
+          <a class="home-btn home-btn-secondary" href="/regulatory/" id="home_explore_regulatory">Explore Regulatory</a>
+        </div>
+      </div>
+
+      <div class="home-source-panel">
+        <h3 id="home_label_limit_title">BOTIA reads the label — not the company behind it.</h3>
+        <p id="home_label_limit_body">BOTIA can read what is written on the label. It can explain the ingredients it finds there. It cannot know what the company does. For example, it cannot know about animal testing. It cannot know anything that is not on the label.</p>
+        <div class="home-actions">
+          <a class="home-btn home-btn-secondary" href="/ingredients/index.html" id="home_explore_index">Explore Ingredient Index</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-final">
+  <div class="home-wrap">
+    <div class="home-kicker" id="home_final_kicker">Try it in our app</div>
+    <h2 id="home_final_title">Understand the label. Check the sources. You decide.</h2>
+    <p id="home_final_body">You do not have to believe us. Photograph an ingredient list. See what BOTIA finds.</p>
+
+    <div class="home-actions" style="justify-content:center">
+      <a class="home-btn home-btn-primary" href="/try.html" id="home_final_try">Try BOTIA</a>
+    </div>
+  </div>
+</section>
+
+<p class="botia-app-invite">BOTIA reads food labels. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=en">Download the Android app on Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">Company</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/help.html">Help &amp; FAQ</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <p class="footer-text"><a href="/privacy.html">Privacy Policy</a></p>
+      <p class="footer-text"><a href="/legal.html">Legal Notice</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Try BOTIA</h4>
+      <p class="footer-text"><a href="/try.html">Try BOTIA</a></p>
+      <p class="footer-text">Photograph the label. Discover what it doesn't say.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA does not replace the official health and food authorities. For example: WHO, EFSA, the European Commission and the FDA. It does not replace scientific studies either. BOTIA turns complex food evidence into simple information. You can use it while you read a label.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+<!-- Real BOTIA assistant -->
+<script src="/botia/assets/js/botia-chat.js"></script>
+
+<!-- Real BOTIA internationalisation. The home module is landing.json -->
+<script defer src="/botia/assets/js/i18n-loader.js"></script>
+
+<!-- Real BOTIA shared footer -->
+<script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

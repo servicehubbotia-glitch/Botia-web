@@ -1,0 +1,475 @@
+/* BOTIA shared drawer */
+:root {
+  --botia-brand-accent: var(--botia-accent);
+  --botia-menu-text: var(--botia-text);
+  --botia-menu-accent: var(--botia-brand-accent);
+  --botia-menu-subtext: var(--botia-text-muted);
+  --botia-menu-border: var(--botia-border);
+  --botia-menu-divider: rgba(190, 122, 72, 0.15);
+}
+
+#menuBtn,
+.botia-drawer,
+.botia-drawer button,
+.botia-drawer a {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#menuBtn {
+  position: fixed;
+  top: 12px;
+  left: 16px;
+  z-index: 1202;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(190, 122, 72, 0.4);
+  border-radius: 10px;
+  background: rgba(var(--botia-bg-rgb), 0.88);
+  color: var(--botia-accent);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, opacity 180ms ease;
+}
+
+#menuBtn:hover,
+#menuBtn:focus-visible {
+  background: rgba(var(--botia-surface-2-rgb), 0.96);
+  border-color: rgba(230, 160, 107, 0.72);
+}
+
+body[dir="rtl"] #menuBtn {
+  right: 16px;
+  left: auto;
+}
+
+.botia-menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1198;
+  background: rgba(0, 0, 0, 0.6);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.botia-menu-overlay[hidden] {
+  display: none;
+}
+
+.botia-drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 1201;
+  width: 82vw;
+  max-width: 360px;
+  min-height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+  padding: 18px 16px 28px;
+  background: linear-gradient(135deg, var(--botia-bg-2) 0%, var(--botia-surface-2) 48%, var(--botia-bg) 100%);
+  border-right: 1px solid rgba(190, 122, 72, 0.3);
+  border-radius: 0 18px 18px 0;
+  color: var(--botia-menu-text);
+  transform: translateX(-102%);
+  transition: transform 220ms ease;
+  box-shadow: 18px 0 50px rgba(0, 0, 0, 0.34);
+}
+
+body[dir="rtl"] .botia-drawer {
+  right: 0;
+  left: auto;
+  border-right: 0;
+  border-left: 1px solid rgba(190, 122, 72, 0.3);
+  border-radius: 18px 0 0 18px;
+  transform: translateX(102%);
+}
+
+body.botia-menu-open {
+  overflow: hidden;
+}
+
+body.botia-menu-open .botia-menu-overlay {
+  opacity: 1;
+}
+
+body.botia-menu-open .botia-drawer,
+body[dir="rtl"].botia-menu-open .botia-drawer {
+  transform: translateX(0);
+}
+
+body.botia-menu-open #menuBtn {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.botia-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 2px 2px 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--botia-menu-divider);
+}
+
+.botia-drawer-brand {
+  color: var(--botia-menu-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.botia-menu-close {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid rgba(190, 122, 72, 0.4);
+  border-radius: 10px;
+  background: rgba(var(--botia-bg-rgb), 0.56);
+  color: var(--botia-menu-accent);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.botia-menu-close:hover,
+.botia-menu-close:focus-visible,
+.botia-menu-link:hover,
+.botia-menu-link:focus-visible {
+  border-color: rgba(230, 160, 107, 0.68);
+  background: rgba(190, 122, 72, 0.1);
+}
+
+.botia-drawer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.botia-menu-group {
+  padding: 4px 0;
+  border-bottom: 1px solid var(--botia-menu-divider);
+}
+
+.botia-menu-section-title,
+.botia-menu-main-link {
+  width: 100%;
+  box-sizing: border-box;
+  display: block;
+  padding: 13px 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--botia-menu-accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.35;
+  text-align: start;
+  text-transform: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botia-submenu {
+  padding: 2px 0 8px 10px;
+}
+
+body[dir="rtl"] .botia-submenu {
+  padding-right: 10px;
+  padding-left: 0;
+}
+
+.botia-submenu-link {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: var(--botia-menu-subtext);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.botia-menu-link[aria-current="page"] {
+  color: var(--botia-menu-text);
+  background: rgba(190, 122, 72, 0.12);
+  border-color: rgba(190, 122, 72, 0.26);
+}
+
+/* Keep the existing BOTIA home control visible beside the fixed menu button. */
+body.has-botia-header .botia-header-bar {
+  padding-inline-start: 70px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #menuBtn,
+  .botia-menu-overlay,
+  .botia-drawer {
+    transition: none;
+  }
+}
+
+/* ============================================
+   BOTIA — CABECERA GLOBAL
+   ============================================ */
+
+.botia-header-bar {
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 0 20px 0 70px;
+  background: rgba(var(--botia-bg-rgb), 0.94);
+  border-bottom: 1px solid rgba(190, 122, 72, 0.20);
+}
+
+.botia-wordmark {
+  text-decoration: none;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  font-size: 0.95rem;
+  color: var(--botia-brand-accent);
+}
+
+.botia-wordmark:hover,
+.botia-wordmark:focus-visible {
+  opacity: 0.86;
+}
+
+/* Selector global: SOLO se ve el idioma */
+.botia-header-bar .lang-switcher,
+.home-topbar .lang-switcher {
+  position: static;
+}
+
+.botia-header-bar .lang-switcher select {
+  min-width: 142px;
+  height: 38px;
+  padding: 0 34px 0 14px;
+  border: 1px solid var(--botia-border-control);
+  border-radius: 999px;
+  background: rgba(var(--botia-surface-rgb), 0.96);
+  color: var(--botia-text);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.botia-header-bar .lang-switcher select:focus-visible {
+  outline: var(--botia-focus-width) solid var(--botia-focus);
+  outline-offset: 2px;
+}
+
+body[dir="rtl"] .botia-header-bar {
+  padding-left: 20px;
+  padding-right: 70px;
+}
+
+
+/* ============================================
+   BOTIA — ALINEACIÓN GLOBAL DE CABECERAS
+   Misma caja horizontal que la landing
+   ============================================ */
+
+.home-topbar-inner,
+.about-topbar-inner,
+.try-topbar-inner,
+.animal-topbar-inner,
+.evidence-topbar-inner,
+.topbar-inner {
+  width: min(1180px, calc(100% - 40px)) !important;
+  max-width: 1180px !important;
+  margin-inline: auto !important;
+}
+
+/* En las cabeceras con contenedor propio, el menú forma parte de la caja centrada. */
+.home-topbar-inner #menuBtn,
+.about-topbar-inner #menuBtn,
+.try-topbar-inner #menuBtn,
+.animal-topbar-inner #menuBtn,
+.evidence-topbar-inner #menuBtn,
+.topbar-inner #menuBtn {
+  position: static !important;
+  flex: 0 0 42px;
+}
+
+/* Páginas que usan .botia-header-bar sin wrapper interior:
+   alinear sus extremos con la misma caja de 1180 px de la landing. */
+body.has-botia-header > #menuBtn {
+  left: max(20px, calc((100vw - 1180px) / 2)) !important;
+}
+
+body.has-botia-header .botia-header-bar {
+  padding-inline-start: max(70px, calc((100vw - 1180px) / 2 + 60px)) !important;
+  padding-inline-end: max(20px, calc((100vw - 1180px) / 2)) !important;
+}
+
+body[dir="rtl"].has-botia-header > #menuBtn {
+  right: max(20px, calc((100vw - 1180px) / 2)) !important;
+  left: auto !important;
+}
+
+body[dir="rtl"].has-botia-header .botia-header-bar {
+  padding-inline-start: max(70px, calc((100vw - 1180px) / 2 + 60px)) !important;
+  padding-inline-end: max(20px, calc((100vw - 1180px) / 2)) !important;
+}
+
+@media (max-width: 620px) {
+  .home-topbar-inner,
+  .about-topbar-inner,
+  .try-topbar-inner,
+  .animal-topbar-inner,
+  .evidence-topbar-inner,
+  .topbar-inner {
+    width: min(1180px, calc(100% - 28px)) !important;
+  }
+
+  body.has-botia-header > #menuBtn {
+    left: 14px !important;
+  }
+
+  body[dir="rtl"].has-botia-header > #menuBtn {
+    right: 14px !important;
+    left: auto !important;
+  }
+
+  body.has-botia-header .botia-header-bar {
+    padding-inline-start: 66px !important;
+    padding-inline-end: 14px !important;
+  }
+}
+
+
+/* BOTIA drawer scrollbar */
+.botia-drawer {
+  scrollbar-width: thin;
+  scrollbar-color: #a85f38 var(--botia-bg-2);
+}
+
+.botia-drawer::-webkit-scrollbar {
+  width: 10px;
+}
+
+.botia-drawer::-webkit-scrollbar-track {
+  background: var(--botia-bg-2);
+}
+
+.botia-drawer::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c77a49, #7b2f2f);
+  border: 2px solid var(--botia-bg-2);
+  border-radius: 999px;
+}
+
+.botia-drawer::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--botia-accent), #91413a);
+}
+
+
+/* BOTIA translucent global headers — let the page background continue behind the bar */
+.botia-header-bar,
+.home-topbar,
+.try-topbar,
+.animal-topbar,
+.evidence-topbar,
+.top {
+  background: linear-gradient(
+    180deg,
+    rgba(var(--botia-bg-rgb), 0.68),
+    rgba(var(--botia-bg-rgb), 0.50)
+  ) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  backdrop-filter: blur(14px) saturate(120%);
+}
+
+/* Keyboard-only safeguard while embedded outline resets remain until phase 2.3.
+   !important is deliberately limited to the focus indicator. */
+:focus-visible {
+  outline: var(--botia-focus-width) solid var(--botia-focus) !important;
+  outline-offset: var(--botia-focus-offset) !important;
+}
+
+.botia-wordmark:focus-visible {
+  opacity: 1;
+}
+
+/* Keep language controls inside narrow headers; do not change page layout. */
+@media (max-width: 380px) {
+  .botia-header-bar {
+    gap: 8px;
+    box-sizing: border-box;
+  }
+
+  .botia-header-bar .lang-switcher,
+  body [class$="-lang-pill"],
+  body .lang-pill,
+  body .topin .lang {
+    min-width: 0;
+    flex-shrink: 1;
+    max-width: 42vw;
+    box-sizing: border-box;
+  }
+
+  body .botia-header-bar .lang-switcher select,
+  body [class$="-lang-pill"] select,
+  body .lang-pill select,
+  body .topin .lang select {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --botia-text-muted: #e6d0c4;
+    --botia-text-subtle: #c4c4c4;
+    --botia-border: #b07852;
+    --botia-border-control: #b07852;
+    --botia-surface-card: var(--botia-surface);
+    --botia-focus-width: 3px;
+  }
+}
+
+@media (forced-colors: active) {
+  :root {
+    --botia-focus: CanvasText;
+    --botia-border-control: CanvasText;
+  }
+
+  .layer-badge,
+  .badge,
+  .botia-trigger-link,
+  select,
+  input {
+    border: 1px solid CanvasText !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* More specific than the robot's injected !important animation shorthand. */
+  body #botia-toggle-btn:not(.is-open) {
+    animation: none !important;
+    transition: none !important;
+  }
+}

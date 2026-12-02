@@ -1,0 +1,38 @@
+{
+  "name": "Sól",
+  "e_code": "",
+  "module_icon": "salt_sodium.png",
+  "aliases": "ekwiwalent soli",
+  "what_is_title": "Co to jest",
+  "what_is": "Sól to chlorek sodu. Etykieta wartości odżywczej pokazuje wartość soli. Czasami jest to \"ekwiwalent soli\". To ilość soli odpowiadająca sodowi w żywności. Zależy to od systemu etykietowania.",
+  "why_botia_title": "Dlaczego BOTIA to oznacza",
+  "why_botia": "Sól i sód są ze sobą ściśle związane. Ale nie są tym samym polem na etykiecie. BOTIA zachowuje wartość dokładnie tak, jak pokazuje etykieta. Następnie łączy ją z oficjalną definicją dla danego rynku. Łączy ją też z dowodami dla tego rynku.",
+  "can_title": "BOTIA MOŻE",
+  "can_1": "Odczytywać wartość soli zapisaną na etykiecie wartości odżywczej. Zachować jej jednostkę i podstawę.",
+  "can_2": "Oddzielać wartość soli z etykiety od wartości sodu.",
+  "can_3": "Łączyć wartość z etykiety z odpowiednimi oficjalnymi informacjami. Łączyć ją też z udokumentowanymi dowodami.",
+  "cannot_title": "BOTIA NIE MOŻE",
+  "cannot_1": "Podawać, jaka część sodu pochodzi z dodanej soli.",
+  "cannot_2": "Traktować sól i sód jako to samo. Aby je przeliczyć, musi zastosować właściwy przelicznik. Musi też podać, którego przelicznika użyła.",
+  "cannot_3": "Mówić, ile sodu lub soli potrzebuje jedna osoba. Etykieta wartości odżywczej tego nie pokazuje.",
+  "cannot_4": "Uznawać sól za zero, gdy etykieta jej nie pokazuje.",
+  "sources_title": "Źródła",
+  "back-button": "← Wstecz",
+  "title": "Sól",
+  "description": "Sól to chlorek sodu. Na etykiecie wartości odżywczej zadeklarowana wartość soli może również reprezentować ekwiwalent soli dla sodu obecnego w żywności, w zależności od systemu etykietowania.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "WHO — Sodium reduction",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+    },
+    {
+      "label": "FDA — Daily Value on the Nutrition and Supplement Facts Labels",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+    }
+  ]
+}

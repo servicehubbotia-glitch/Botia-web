@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" data-botia-lang="en" data-botia-path="/pages/nutrition.html" dir="ltr" data-botia-translation="en"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>BOTIA — Nutrition &amp; Reference Values</title>
+  <meta property="og:title" content="BOTIA — Nutrition &amp; Reference Values">
+  <meta property="og:description" content="BOTIA does not score the food. It shows what the label declares and, only when methodologically valid, places that value next to an applicable official reference.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/pages/nutrition.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — Nutrition &amp; Reference Values">
+  <meta name="twitter:description" content="BOTIA does not score the food. It shows what the label declares and, only when methodologically valid, places that value next to an applicable official reference.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta name="description" content="BOTIA does not score the food. It shows what the label declares and, only when methodologically valid, places that value next to an applicable official reference.">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/pages/nutrition.html">
+
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — Nutrition & Reference Values", "description": "BOTIA does not score the food. It shows what the label declares and, only when methodologically valid, places that value next to an applicable official reference.", "url": "https://www.botia-safefood.com/pages/nutrition.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA", "url": "https://www.botia-safefood.com"}, "inLanguage": "en"}</script>
+
+  <style>
+    :root {
+      --bg:var(--botia-bg);
+      --panel:var(--botia-surface);
+      --text:var(--botia-text);
+      --muted:var(--botia-text-muted);
+      --accent:var(--botia-accent);
+      --accent2:var(--botia-text-soft);
+      --line:rgba(190,122,72,.30);
+    }
+
+    * {
+      box-sizing:border-box;
+    }
+
+    html {
+      scroll-behavior:smooth;
+    }
+
+    body {
+      margin:0;
+      color:var(--text);
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+      background:
+        radial-gradient(
+          circle at 20% 5%,
+          rgba(100,28,35,.15),
+          transparent 34rem
+        ),
+        linear-gradient(
+          180deg,
+          var(--botia-bg-2),
+          var(--bg) 55%,
+          var(--botia-bg)
+        );
+      overflow-x:hidden;
+    }
+
+    .top {
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(var(--botia-bg-rgb), .90);
+      backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(190,122,72,.16);
+    }
+
+    .topin {
+      width:min(1120px,calc(100% - 40px));
+      min-height:68px;
+      margin:0 auto;
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    #menuBtn {
+      position:static;
+      flex:0 0 42px;
+    }
+
+    .word {
+      color:var(--accent);
+      font-weight:900;
+      letter-spacing:.14em;
+      text-decoration:none;
+    }
+
+    .spacer {
+      flex:1;
+    }
+
+    .lang {
+      display:flex;
+      align-items:center;
+      padding:5px 10px;
+      border:1px solid rgba(190,122,72,.38);
+      border-radius:999px;
+      background:rgba(var(--botia-surface-rgb), .92);
+    }
+
+    .lang select {
+      color:var(--text);
+      background:transparent;
+      border:0;
+      outline:0;
+      padding:5px 2px;
+    }
+
+    .lang option {
+      background:var(--botia-surface);
+      color:var(--botia-text);
+    }
+
+    .wrap {
+      width:min(1040px,calc(100% - 40px));
+      margin:0 auto;
+    }
+
+    .hero {
+      padding:72px 0 34px;
+    }
+
+    .eyebrow {
+      color:var(--accent);
+      font-size:.78rem;
+      font-weight:800;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+    }
+
+    h1 {
+      max-width:900px;
+      margin:14px 0 20px;
+      font-size:clamp(2.7rem,6vw,5.3rem);
+      line-height:.96;
+      letter-spacing:-.055em;
+    }
+
+    .lead {
+      max-width:760px;
+      margin:0;
+      color:var(--muted);
+      font-size:1.08rem;
+      line-height:1.75;
+    }
+
+    .principles {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+      margin:26px 0;
+    }
+
+    .panel {
+      padding:24px;
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:rgba(var(--botia-surface-rgb), .88);
+    }
+
+    .panel h2 {
+      margin:0 0 10px;
+      color:var(--accent2);
+      font-size:1.15rem;
+    }
+
+    .panel p {
+      margin:0;
+      color:var(--muted);
+      line-height:1.65;
+    }
+
+    .method {
+      margin:0 0 34px;
+      padding:18px 22px;
+      border-left:3px solid var(--accent);
+      background:rgba(230,160,107,.06);
+      color:var(--muted);
+      line-height:1.7;
+    }
+
+    .nutrition-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:12px;
+      margin:26px 0 42px;
+    }
+
+    .nutrition-card {
+      display:flex;
+      min-height:78px;
+      align-items:center;
+      padding:16px 18px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      background:rgba(255,255,255,.03);
+      color:var(--accent2);
+      text-decoration:none;
+      font-weight:750;
+      line-height:1.35;
+    }
+
+    .nutrition-card:hover,
+    .nutrition-card:focus-visible {
+      background:rgba(190,122,72,.12);
+      border-color:rgba(230,160,107,.55);
+    }
+
+    .closing {
+      padding:18px 0 70px;
+      text-align:center;
+    }
+
+    .disclaimer {
+      max-width:760px;
+      margin:0 auto 24px;
+      color:var(--muted);
+      line-height:1.65;
+    }
+
+    .back {
+      display:inline-block;
+      padding:10px 18px;
+      border:1px solid rgba(230,160,107,.44);
+      border-radius:999px;
+      color:var(--accent2);
+      text-decoration:none;
+    }
+
+    @media(max-width:760px) {
+      .principles,
+      .nutrition-grid {
+        grid-template-columns:1fr;
+      }
+
+      .hero {
+        padding-top:48px;
+      }
+    }
+  </style>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="en_US"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/nutrition.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/nutrition.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/nutrition.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/nutrition.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/nutrition.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/nutrition.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/nutrition.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/nutrition.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/nutrition.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/nutrition.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/nutrition.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/nutrition.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/nutrition.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/nutrition.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/nutrition.html"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header botia-info-page" data-botia-module="nutrition_overview" dir="ltr">
+
+<header class="top">
+  <div class="topin">
+    <button id="menuBtn" aria-label="Menu">☰</button>
+
+    <a class="word" href="/">BOTIA</a>
+
+    <div class="spacer"></div>
+
+    <div class="lang">
+      <select id="lang-select" aria-label="Select language" onchange="cambiarIdioma(this.value)">
+        <option value="en" selected>English</option>
+        <option value="es">Español</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="fr">Français</option>
+        <option value="nl">Nederlands</option>
+        <option value="it">Italiano</option>
+        <option value="pt">Português</option>
+        <option value="pl">Polski</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+        <option value="id">Bahasa Indonesia</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<aside class="botia-ios-install" hidden="hidden"><span>Install BOTIA: tap Share, then “Add to Home Screen”.</span><button type="button">Close</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/pages/nutrition.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/pages/nutrition.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/pages/nutrition.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/pages/nutrition.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/pages/nutrition.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/pages/nutrition.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/pages/nutrition.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/pages/nutrition.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/pages/nutrition.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/pages/nutrition.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/pages/nutrition.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/pages/nutrition.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/pages/nutrition.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/pages/nutrition.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main class="wrap" id="main-content">
+
+  <section class="hero">
+    <div class="eyebrow" id="eyebrow">Declared data + official references</div>
+
+    <h1 id="title">Nutrition &amp; Reference Values</h1>
+
+    <p class="lead" id="lead">BOTIA does not score the food. It shows what the label declares and, only when methodologically valid, places that value next to an applicable official reference.</p>
+  </section>
+
+  <section class="principles">
+
+    <article class="panel">
+      <h2 id="declared_title">What the label declares</h2>
+
+      <p id="declared_note">Pure label data. No rating.</p>
+    </article>
+
+    <article class="panel">
+      <h2 id="references_title">Official references applicable to these values</h2>
+
+      <p id="references_note">A comparison appears only when the definition, basis and reference are compatible.</p>
+    </article>
+
+  </section>
+
+  <p class="method" id="method_note">Declared value and official reference are kept visually separate. If the comparison is not methodologically valid, BOTIA does not invent a percentage or a bar.</p>
+
+  <section class="nutrition-grid" id="nutrition-grid" aria-label="Nutrition profiles"><a class="nutrition-card" href="/ingredients/protein.html">Protein</a><a class="nutrition-card" href="/ingredients/carbohydrate.html">Carbohydrate</a><a class="nutrition-card" href="/ingredients/starch.html">Starch</a><a class="nutrition-card" href="/ingredients/polyols.html">Polyols</a><a class="nutrition-card" href="/ingredients/salt.html">Salt</a><a class="nutrition-card" href="/ingredients/sodium.html">Sodium</a><a class="nutrition-card" href="/ingredients/energy.html">Energy</a><a class="nutrition-card" href="/ingredients/total_fat.html">Total fat</a><a class="nutrition-card" href="/ingredients/monounsaturated_fat.html">Monounsaturated fat</a><a class="nutrition-card" href="/ingredients/polyunsaturated_fat.html">Polyunsaturated fat</a><a class="nutrition-card" href="/ingredients/cholesterol.html">Cholesterol</a><a class="nutrition-card" href="/ingredients/fibre.html">Fibre</a><a class="nutrition-card" href="/ingredients/total_sugars.html">Total sugars</a><a class="nutrition-card" href="/ingredients/saturated_fat.html">Saturated fat</a><a class="nutrition-card" href="/ingredients/added_sugars.html">Added sugars</a></section>
+
+  <section class="closing">
+
+    <p class="disclaimer" id="disclaimer">Nutrition Facts contextualizes declared data. It does not classify the food as healthy or unhealthy.</p>
+
+    <a class="back" href="/ingredients/index.html" id="back_library">BOTIA Library</a>
+
+  </section>
+
+<p class="botia-app-invite">BOTIA reads food labels. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=en">Download the Android app on Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">Company</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/help.html">Help &amp; FAQ</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <p class="footer-text"><a href="/privacy.html">Privacy Policy</a></p>
+      <p class="footer-text"><a href="/legal.html">Legal Notice</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Try BOTIA</h4>
+      <p class="footer-text"><a href="/try.html">Try BOTIA</a></p>
+      <p class="footer-text">Photograph the label. Discover what it doesn't say.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA does not replace the official health and food authorities. For example: WHO, EFSA, the European Commission and the FDA. It does not replace scientific studies either. BOTIA turns complex food evidence into simple information. You can use it while you read a label.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+<script src="/botia/assets/js/i18n-loader.js"></script>
+
+<script>
+(() => {
+  "use strict";
+
+  const SLUGS = ["protein", "carbohydrate", "starch", "polyols", "salt", "sodium", "energy", "total_fat", "monounsaturated_fat", "polyunsaturated_fat", "cholesterol", "fibre", "total_sugars", "saturated_fat", "added_sugars"];
+
+  const render = async () => {
+    await window.BOTIA?.init?.();
+
+    const lang =
+      window.BOTIA?.language?.() || "en";
+
+    const response = await fetch(
+      `/i18n/${lang}/ingredient_index.json`,
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error(
+        `Nutrition index HTTP ${response.status}`
+      );
+    }
+
+    const data = await response.json();
+
+    const bySlug = new Map(
+      (data.ingredients || []).map(
+        item => [item.slug, item]
+      )
+    );
+
+    const grid = document.getElementById(
+      "nutrition-grid"
+    );
+
+    grid.replaceChildren(
+      ...SLUGS.map(slug => {
+        const item = bySlug.get(slug);
+
+        if (!item) {
+          throw new Error(
+            `Missing nutrition slug: ${slug}`
+          );
+        }
+
+        const link =
+          document.createElement("a");
+
+        link.className =
+          "nutrition-card";
+
+        link.href = BotiaRoutes.href(`/ingredients/${slug}.html`, lang);
+
+        link.textContent =
+          item.name || slug;
+
+        return link;
+      })
+    );
+  };
+
+  if (
+    document.readyState === "loading"
+  ) {
+    document.addEventListener(
+      "DOMContentLoaded",
+      () => {
+        render().catch(error => {
+          console.error(
+            "BOTIA nutrition overview:",
+            error
+          );
+        });
+      },
+      { once: true }
+    );
+  } else {
+    render().catch(error => {
+      console.error(
+        "BOTIA nutrition overview:",
+        error
+      );
+    });
+  }
+})();
+</script>
+
+<script src="/botia/assets/js/botia-chat.js"></script>
+<script src="/botia/assets/js/footer.js"></script>
+
+
+
+</body></html>

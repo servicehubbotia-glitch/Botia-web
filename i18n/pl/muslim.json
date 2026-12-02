@@ -1,0 +1,60 @@
+{
+  "title": "Muzułmanin",
+  "subtitle": "Przeczytaj etykietę. Zrozum, co mówi i czego nie mówi.",
+  "description": "BOTIA odczytuje składniki z etykiety. Porównuje je z udokumentowanymi kryteriami. Nie certyfikuje żywności. Pokazuje, co jest na etykiecie.",
+  "states_title": "Jak BOTIA klasyfikuje składniki",
+  "halal": {
+    "name": "Halal",
+    "desc": "Na etykiecie nie ma zakazanych składników ani składników o wątpliwym pochodzeniu."
+  },
+  "haram": {
+    "name": "Haram",
+    "desc": "Na etykiecie są wyraźnie wymienione zakazane składniki. Na przykład: produkty wieprzowe, alkohol lub krew."
+  },
+  "mashbooh": {
+    "name": "Mashbooh",
+    "desc": "Etykieta nie potwierdza pochodzenia ani sposobu produkcji. Sama wątpliwość jest informacją."
+  },
+  "doubts": {
+    "title": "Skąd biorą się te wątpliwości?",
+    "th_label": "Część etykiety",
+    "th_general": "Ogólne prawo żywnościowe",
+    "th_halal": "Standard Halal",
+    "th_botia": "Dlaczego BOTIA widzi wątpliwość",
+    "row1": {
+      "aspect": "Dodatki (numery E) i enzymy",
+      "general": "Mogą być wymienione tylko według swojej funkcji. Etykieta nie musi podawać, czy pochodzą z roślin czy ze zwierząt.",
+      "halal": "Wszystkie dodatki muszą pochodzić z dozwolonych źródeł.",
+      "botia": "Dodatek może pochodzić od zwierząt. Jeśli etykieta tego nie podaje, BOTIA oznacza go jako wątpliwy."
+    },
+    "row2": {
+      "aspect": "Mięso z dozwolonych zwierząt",
+      "general": "Etykieta musi podawać, od jakiego zwierzęcia pochodzi mięso.",
+      "halal": "Zwierzę musi być ubite w dozwolony sposób. Muzułmanin dokonuje uboju, wypowiada imię Allaha i przecina określone żyły.",
+      "botia": "Etykiety prawie nigdy nie opisują metody uboju. Dlatego BOTIA nie może zakładać, że przestrzegano zasad."
+    }
+  },
+  "cancannot": {
+    "title": "Co BOTIA może, a czego nie może powiedzieć"
+  },
+  "can_title": "BOTIA MOŻE",
+  "can1": "Odczytywać składniki zapisane na etykiecie.",
+  "can2": "Znajdować składniki, które są wyraźnie Haram, na podstawie udokumentowanych kryteriów.",
+  "can3": "Znajdować składniki o niejasnym pochodzeniu. Pokazywać, kiedy etykieta nic o nim nie mówi.",
+  "cannot_title": "BOTIA NIE MOŻE",
+  "cannot1": "Certyfikować Halal. BOTIA nie jest gwarancją ani znakiem potwierdzającym.",
+  "cannot2": "Wiedzieć o procesach, których nie ma na etykiecie, takich jak zanieczyszczenie krzyżowe w fabrykach. Zanieczyszczenie krzyżowe to niepożądany kontakt z innymi substancjami podczas produkcji.",
+  "cannot3": "Zastąpić autorytetu religijnego lub jednostki certyfikującej.",
+  "closing": "Przejrzystość nie jest certyfikacją. To prawo do wiedzy o tym, co mówi etykieta. I prawo do wiedzy o tym, czego nie mówi.",
+  "haram_ingredients_title": "Składniki analizowane przez BOTIA w tej warstwie",
+  "mashbooh_ingredients_title": "Składniki, które mogą być mashbooh",
+  "ingredient_alcohol": "Alkohol",
+  "ingredient_vinegar": "Ocet",
+  "ingredient_e471": "E471",
+  "ingredient_e472": "E472",
+  "ingredient_lecithins": "Lekcytyny",
+  "ingredient_natural_flavourings": "Naturalne aromaty",
+  "ingredient_enzymes": "Enzymy spożywcze",
+  "ingredient_gelatine": "Żelatyna",
+  "ingredient_glycerol": "Glicerol"
+}

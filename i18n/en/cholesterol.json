@@ -1,0 +1,41 @@
+{
+  "name": "Cholesterol",
+  "e_code": "",
+  "module_icon": "fat.png",
+  "aliases": "dietary cholesterol",
+  "what_is_title": "What it is",
+  "what_is": "Cholesterol is a lipid made by the body and also present in foods of animal origin. Dietary cholesterol and blood cholesterol are related concepts, but they are not the same thing.",
+  "why_botia_title": "Why BOTIA flags it",
+  "why_botia": "Cholesterol is declared on nutrition labels in some markets and absent from the standard panel in others. BOTIA keeps the declared value separate from the regulatory rules and evidence used to interpret it.",
+  "can_title": "BOTIA CAN",
+  "can_1": "Read the cholesterol value when it is declared on the nutrition label and preserve its unit and basis.",
+  "can_2": "Keep dietary cholesterol distinct from blood cholesterol.",
+  "can_3": "Connect the declared value with the applicable regulatory information and documented evidence where relevant.",
+  "cannot_title": "BOTIA CANNOT",
+  "cannot_1": "Predict a person's blood cholesterol response from the dietary cholesterol value on a food label.",
+  "cannot_2": "Determine an individual's appropriate cholesterol intake from the nutrition label.",
+  "cannot_3": "Treat an undeclared cholesterol value as zero.",
+  "sources_title": "Sources",
+  "back-button": "← Back",
+  "title": "Cholesterol",
+  "description": "Cholesterol is a lipid made by the body and also present in foods of animal origin. Dietary cholesterol and blood cholesterol are related concepts, but they are not the same thing.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "FDA — Daily Value on the Nutrition and Supplement Facts Labels",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+    },
+    {
+      "label": "Health Canada — Nutrition Labelling: Table of Daily Values",
+      "url": "https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html"
+    },
+    {
+      "label": "Dietary Guidelines for Americans 2015–2020",
+      "url": "https://health.gov/dietaryguidelines/2015/resources/2015-2020_Dietary_Guidelines.pdf"
+    }
+  ],
+  "robot_answers": [
+    "No. A cholesterol value of 0 mg describes the declared nutrition information, not the origin of each additive. E471 or E481 can come from different raw materials, and that origin cannot be deduced from the cholesterol figure.",
+    "Because each labelling system decides which nutrients are mandatory. In some markets cholesterol must be declared; in others it is not part of the standard nutrition panel."
+  ]
+}

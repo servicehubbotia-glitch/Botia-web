@@ -1,0 +1,45 @@
+{
+  "name": "Added sugars",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "added sugar",
+  "what_is_title": "What it is",
+  "what_is": "Added sugars are sugars introduced into a food during processing or preparation rather than sugars naturally present in its ingredients.",
+  "why_botia_title": "Why BOTIA flags it",
+  "why_botia": "Added sugars are not the same as total sugars, and not every market requires them to be declared separately. BOTIA keeps a declared added-sugars value distinct from total sugars, free sugars and the ingredients that may contribute to it.",
+  "can_title": "BOTIA CAN",
+  "can_1": "Read the added sugars value when it is declared on the nutrition label and preserve its unit and basis.",
+  "can_2": "Keep added sugars separate from total sugars and other sugar-related fields.",
+  "can_3": "Identify declared ingredients that may contribute added sugars.",
+  "can_4": "Connect the declared value with the applicable regulatory information and documented evidence.",
+  "cannot_title": "BOTIA CANNOT",
+  "cannot_1": "Calculate added sugars from total sugars when the label does not declare them separately.",
+  "cannot_2": "Determine the exact amount contributed by each added-sugar ingredient.",
+  "cannot_3": "Treat added sugars and free sugars as the same concept.",
+  "cannot_4": "Treat an undeclared added sugars value as zero.",
+  "sources_title": "Sources",
+  "back-button": "← Back",
+  "title": "Added sugars",
+  "description": "Added sugars are sugars introduced into a food during processing or preparation rather than sugars naturally present in its ingredients.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "FDA — Added Sugars on the Nutrition Facts Label",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+    },
+    {
+      "label": "Brazil ANVISA — Nutrition labelling",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem/rotulagem-nutricional"
+    },
+    {
+      "label": "India FSSAI — Labelling and Display Regulations, 2020 (Compendium)",
+      "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Comp_Labelling%20Display_Version%20VII_03042025.pdf"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

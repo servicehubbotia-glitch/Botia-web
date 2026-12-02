@@ -1,0 +1,29 @@
+{
+  "name": "猪肉及猪源性产品",
+  "e_code": null,
+  "aliases": "pork, porcine, pig, swine, lard, pork fat, porcine fat, pork gelatine, pork gelatin, porcine gelatine, porcine gelatin, pork collagen, porcine collagen, pork broth, pork stock, pork extract, pork protein, porcine protein, pork rind, pork skin",
+  "module_icon": "botia_jar_512.png",
+  "layers": [
+    "muslim",
+    "animal"
+  ],
+  "what_is": "这指猪肉和明确来自猪的成分。猪源表示来自猪，包括猪油、猪源明胶或胶原蛋白、脂肪、蛋白质、高汤、提取物、猪皮和皮肤。",
+  "why_botia": "标签可能明确写出猪肉或猪源成分，这时来源已经知道，没有疑问需要消除。但有些名称容易被忽略，并不是每个人都能立刻知道它们来自猪，例如猪油、猪源明胶、猪源胶原蛋白或猪源蛋白。通用名称则不同，例如明胶、胶原蛋白、动物脂肪或E471。它们可能来自动物，但名称没有显示来源是猪。食品法典委员会(Codex)是国际食品标准机构。它明确将猪和野猪列为排除的来源，它们的产品和衍生物也被排除。这适用于带有清真声明的食品。",
+  "can_1": "当标签上写有猪肉、猪源、猪、猪油及其他明确表示猪的用语时，找出它们。",
+  "can_2": "区分已确认的猪肉用语和通用动物用语。通用是指不知道动物种类。",
+  "cannot_1": "从明胶、胶原蛋白、动物脂肪或E471等通用成分推定含猪。标签必须先说明动物种类或猪源。",
+  "cannot_2": "替个人作宗教决定。BOTIA可以显示标签上写出的猪源信息，也可以显示所引用的Codex标准的内容。",
+  "sources": [
+    {
+      "label": "Codex Alimentarius — General Guidelines for Use of the Term Halal (CXG 24-1997): pigs, boars and their derivatives",
+      "url": "https://www.fao.org/4/y2770e/y2770e08.htm"
+    },
+    {
+      "label": "Regulation (EC) No 853/2004 — specific hygiene rules for food of animal origin",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/853/2026-05-07/eng"
+    }
+  ],
+  "title": "猪肉及猪源性产品",
+  "description": "明确的猪来源成分可能写成猪油、猪明胶、猪胶原蛋白或猪蛋白。一般性的动物来源成分本身不能证明来自猪。",
+  "halal_context_text": "什么是哈拉姆（Haram）？"
+}

@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="nl" data-botia-lang="nl" data-botia-path="/pages/ultra_processed.html" dir="ltr" data-botia-translation="nl"><head>
+  <meta charset="UTF-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>BOTIA — Ultra-bewerkt</title>
+
+  <meta name="description" content="BOTIA gebruikt deze term op de hele site. Deze pagina legt uit wat de term betekent. Ze legt ook uit wat BOTIA er wel en niet over kan zeggen.">
+
+  <meta property="og:title" content="BOTIA — Ultra-bewerkt">
+  <meta property="og:description" content="BOTIA gebruikt deze term op de hele site. Deze pagina legt uit wat de term betekent. Ze legt ook uit wat BOTIA er wel en niet over kan zeggen.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/nl/pages/ultra_processed.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — Ultra-bewerkt">
+  <meta name="twitter:description" content="BOTIA gebruikt deze term op de hele site. Deze pagina legt uit wat de term betekent. Ze legt ook uit wat BOTIA er wel en niet over kan zeggen.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/nl/pages/ultra_processed.html">
+
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <!-- hreflang -->
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — Ultra-bewerkt", "description": "BOTIA gebruikt deze term op de hele site. Deze pagina legt uit wat de term betekent. Ze legt ook uit wat BOTIA er wel en niet over kan zeggen.", "url": "https://www.botia-safefood.com/nl/pages/ultra_processed.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA Food Transparency"}, "inLanguage": "nl"}</script>
+
+  <style>
+    :root {
+      --page-bg: var(--botia-bg);
+      --page-panel: var(--botia-surface);
+      --page-panel2: var(--botia-surface-2);
+
+      --page-text: var(--botia-text);
+      --page-muted: var(--botia-text-muted);
+      --page-soft: var(--botia-text-subtle);
+
+      --page-accent: var(--botia-accent);
+      --page-accent2: var(--botia-text-soft);
+
+      --page-line: rgba(190, 122, 72, .28);
+      --page-shadow: 0 18px 60px rgba(0, 0, 0, .38);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 20% 5%,
+          rgba(100, 28, 35, .15),
+          transparent 34rem
+        ),
+        radial-gradient(
+          circle at 80% 20%,
+          rgba(138, 74, 37, .10),
+          transparent 30rem
+        ),
+        linear-gradient(
+          180deg,
+          var(--botia-bg-2),
+          var(--botia-bg) 50%,
+          var(--botia-bg)
+        );
+
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .ultra-wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+
+    /* HERO */
+
+    .ultra-hero {
+      padding: 46px 0 36px;
+    }
+
+    .ultra-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 280px;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .ultra-hero-copy {
+      min-width: 0;
+    }
+
+    .ultra-hero h1 {
+      max-width: 900px;
+
+      margin: 0 0 14px;
+
+      color: var(--page-text);
+
+      font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+      line-height: .95;
+
+      letter-spacing: -.055em;
+
+      font-weight: 900;
+    }
+
+    .ultra-hero .subtitle {
+      margin: 0 0 8px;
+
+      color: var(--page-accent);
+
+      font-size: 1.05rem;
+      line-height: 1.55;
+
+      font-weight: 800;
+    }
+
+    .ultra-hero .description {
+      max-width: 720px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* ICONO */
+
+    .ultra-icon-stage {
+      min-height: 230px;
+      width: 270px;
+
+      display: grid;
+      place-items: center;
+      justify-self: end;
+
+      overflow: visible;
+    }
+
+    .ultra-main-icon {
+      width: 240px;
+      max-width: 240px;
+      height: auto;
+      max-height: 230px;
+
+      position: relative;
+      z-index: 2;
+
+      object-fit: contain;
+      margin: 0;
+
+      animation: none !important;
+      transform: none !important;
+
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .22));
+    }
+
+
+    /* SECCIONES */
+
+    .ultra-section {
+      padding: 48px 0;
+    }
+
+    .ultra-section-alt {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-bg-rgb), .45),
+          rgba(var(--botia-surface-2-rgb), .22)
+        );
+    }
+
+    .ultra-section-head {
+      margin-bottom: 22px;
+    }
+
+    .ultra-section-head h2 {
+      max-width: 820px;
+
+      margin: 0;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.75rem, 3vw, 2.6rem);
+      line-height: 1.05;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .ultra-section-head p {
+      max-width: 720px;
+
+      margin: 16px 0 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+
+    /* WHAT */
+
+    .ultra-what {
+      padding: 52px 0;
+    }
+
+    .ultra-what-box {
+      padding: 26px;
+
+      border: 1px solid var(--page-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at 15% 25%,
+          rgba(148, 61, 50, .11),
+          transparent 22rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .90)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .ultra-what-box h2 {
+      max-width: 850px;
+
+      margin: 0 0 18px;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.8rem, 3.1vw, 2.7rem);
+      line-height: 1.04;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .ultra-what-box p {
+      max-width: 900px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1.02rem;
+      line-height: 1.7;
+    }
+
+
+    /* NOVA GROUPS */
+
+    .nova-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+    }
+
+    .nova-card {
+      min-height: 180px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+
+      padding: 24px;
+
+      border: 1px solid var(--page-line);
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .nova-card strong {
+      display: block;
+
+      margin-bottom: 12px;
+
+      color: var(--page-accent2);
+
+      font-size: 1.28rem;
+      line-height: 1.25;
+
+      font-weight: 900;
+    }
+
+    .nova-card span {
+      color: var(--page-muted);
+
+      font-size: .95rem;
+      line-height: 1.6;
+    }
+
+    .nova-card.highlight {
+      border-color: rgba(230, 160, 107, .62);
+
+      background:
+        radial-gradient(
+          circle at 86% 10%,
+          rgba(230, 160, 107, .15),
+          transparent 13rem
+        ),
+        linear-gradient(
+          145deg,
+          rgba(49, 20, 20, .96),
+          rgba(14, 7, 7, .97)
+        );
+
+      box-shadow:
+        0 15px 42px rgba(0, 0, 0, .26);
+    }
+
+    .nova-card.highlight strong {
+      color: var(--botia-text-soft);
+    }
+
+
+    /* HIGHLIGHT */
+
+    .ultra-highlight {
+      padding: 0 0 72px;
+    }
+
+    .ultra-highlight-box {
+      padding: 34px 38px;
+
+      border-left: 4px solid var(--page-accent);
+
+      border-radius: 0 22px 22px 0;
+
+      background:
+        linear-gradient(
+          135deg,
+          rgba(54, 20, 20, .80),
+          rgba(var(--botia-bg-rgb), .94)
+        );
+    }
+
+    .ultra-highlight-box p {
+      max-width: 930px;
+
+      margin: 0;
+
+      color: var(--page-accent2);
+
+      font-size: 1.05rem;
+      line-height: 1.62;
+
+      font-weight: 650;
+    }
+
+
+    /* MARKERS */
+
+    .marker-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+      gap: 14px;
+
+      margin-top: 30px;
+    }
+
+    .marker-card {
+      min-height: 110px;
+
+      display: flex;
+      align-items: flex-end;
+
+      padding: 18px;
+
+      text-decoration: none;
+
+      border: 1px solid var(--page-line);
+      border-radius: 20px;
+
+      background:
+        radial-gradient(
+          circle at 88% 10%,
+          rgba(230, 160, 107, .10),
+          transparent 10rem
+        ),
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+
+      transition:
+        transform .18s ease,
+        border-color .18s ease,
+        background .18s ease;
+    }
+
+    .marker-card:hover,
+    .marker-card:focus-visible {
+      transform: translateY(-3px);
+
+      border-color: rgba(230, 160, 107, .56);
+
+      background: rgba(var(--botia-surface-2-rgb), .90);
+
+      outline: none;
+    }
+
+    .marker-card span {
+      color: var(--page-text);
+
+      font-size: 1rem;
+      line-height: 1.3;
+
+      font-weight: 850;
+    }
+
+
+    /* WHY THIS MATTERS */
+
+    .ultra-why-box {
+      padding: 24px;
+
+      border: 1px solid var(--page-line);
+      border-radius: 26px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(var(--botia-surface-2-rgb), .84),
+          rgba(var(--botia-bg-rgb), .94)
+        );
+    }
+
+    .ultra-why-box h2 {
+      margin: 0 0 18px;
+
+      color: var(--page-accent2);
+
+      font-size: clamp(1.9rem, 3.5vw, 3rem);
+      line-height: 1.08;
+
+      letter-spacing: -.035em;
+
+      font-weight: 900;
+    }
+
+    .ultra-why-box p {
+      max-width: 900px;
+
+      margin: 0;
+
+      color: var(--page-muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+
+    /* CAN / CANNOT */
+
+    .ultra-can-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+    }
+
+    .ultra-can-card {
+      padding: 26px;
+
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .ultra-can-card.can {
+      border: 1px solid rgba(100, 180, 100, .38);
+    }
+
+    .ultra-can-card.cannot {
+      border: 1px solid rgba(180, 100, 100, .38);
+    }
+
+    .ultra-can-card h2 {
+      margin: 0 0 24px;
+
+      color: var(--page-text);
+
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      line-height: 1.1;
+
+      font-weight: 900;
+    }
+
+    .ultra-can-card ul {
+      margin: 0;
+      padding: 0;
+
+      list-style: none;
+    }
+
+    .ultra-can-card li {
+      position: relative;
+
+      margin-bottom: 14px;
+      padding-left: 28px;
+
+      color: var(--page-muted);
+
+      font-size: .96rem;
+      line-height: 1.6;
+    }
+
+    .ultra-can-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .ultra-can-card.can li::before {
+      content: "✓";
+
+      position: absolute;
+      left: 0;
+
+      color: var(--botia-can);
+
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .ultra-can-card.cannot li::before {
+      content: "×";
+
+      position: absolute;
+      left: 1px;
+
+      color: var(--botia-cannot);
+
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+
+    /* CLOSING */
+
+    .ultra-closing {
+      padding: 54px 0 62px;
+    }
+
+    .ultra-closing-box {
+      padding: 26px;
+
+      text-align: center;
+
+      border: 1px solid var(--page-line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at center,
+          rgba(148, 61, 50, .11),
+          transparent 28rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .92)
+        );
+
+      box-shadow: var(--page-shadow);
+    }
+
+    .closing-claim {
+      max-width: 900px;
+
+      margin: 0 auto 30px;
+
+      color: var(--page-accent2);
+
+      font-size: clamp(1.5rem, 3vw, 2.35rem);
+      line-height: 1.4;
+
+      letter-spacing: -.025em;
+
+      font-weight: 850;
+    }
+
+    .source-links {
+      max-width: 940px;
+
+      margin: 0 auto 28px;
+
+      color: var(--page-soft);
+
+      font-size: .86rem;
+      line-height: 1.8;
+    }
+
+    .source-links a {
+      color: var(--page-accent);
+
+      text-decoration: none;
+    }
+
+    .source-links a:hover,
+    .source-links a:focus-visible {
+      color: var(--page-accent2);
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 46px;
+
+      padding: 0 20px;
+
+      border: 1px solid rgba(230, 160, 107, .55);
+      border-radius: 999px;
+
+      background: rgba(190, 122, 72, .12);
+
+      color: var(--page-accent2);
+
+      font-weight: 800;
+
+      text-decoration: none;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background: rgba(190, 122, 72, .24);
+      outline: none;
+    }
+
+
+    /* FOOTER */
+
+    #botia-footer {
+      width: 100%;
+    }
+
+
+    /* RTL */
+
+    body[dir="rtl"] .ultra-hero-grid {
+      direction: rtl;
+    }
+
+    body[dir="rtl"] .ultra-what-box,
+    body[dir="rtl"] .nova-card,
+    body[dir="rtl"] .ultra-highlight-box,
+    body[dir="rtl"] .marker-card,
+    body[dir="rtl"] .ultra-why-box,
+    body[dir="rtl"] .ultra-can-card {
+      text-align: right;
+    }
+
+    body[dir="rtl"] .ultra-highlight-box {
+      border-left: 0;
+      border-right: 4px solid var(--page-accent);
+
+      border-radius: 22px 0 0 22px;
+    }
+
+    body[dir="rtl"] .ultra-can-card li {
+      padding-left: 0;
+      padding-right: 28px;
+    }
+
+    body[dir="rtl"] .ultra-can-card li::before {
+      left: auto;
+      right: 0;
+    }
+
+
+    /* RESPONSIVE */
+
+    @media (max-width: 1100px) {
+
+      .marker-grid {
+        grid-template-columns:
+          repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 900px) {
+
+      .ultra-hero-grid {
+        grid-template-columns:
+          minmax(0, 1fr)
+          180px;
+
+        gap: 35px;
+      }
+
+      .ultra-icon-stage {
+        min-height: 145px;
+        width: 170px;
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .ultra-wrap {
+        width: min(100% - 30px, 1180px);
+      }
+
+      .ultra-hero {
+        padding: 48px 0 44px;
+      }
+
+      .ultra-hero-grid {
+        grid-template-columns: minmax(0, 1fr) 112px;
+        gap: 18px;
+      }
+
+      .ultra-hero h1 {
+        font-size: clamp(2.7rem, 13vw, 4.4rem);
+      }
+
+      .ultra-icon-stage {
+        min-height: 104px;
+        width: 112px;
+      }
+
+      .ultra-main-icon {
+        width: 108px;
+        max-width: 108px;
+      }
+
+      .nova-grid,
+      .marker-grid,
+      .ultra-can-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ultra-section {
+        padding: 54px 0;
+      }
+
+      .ultra-what {
+        padding: 58px 0;
+      }
+
+      .ultra-what-box,
+      .ultra-why-box,
+      .ultra-closing-box {
+        padding: 30px 26px;
+      }
+
+      .ultra-highlight-box {
+        padding: 28px 26px;
+      }
+
+      .nova-card {
+        min-height: 190px;
+      }
+
+      .marker-card {
+        min-height: 125px;
+      }
+    }
+  </style>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<style id="botia-skip-link-fix">
+.skip-link {
+  position: absolute;
+  left: auto;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: normal;
+  z-index: 9999;
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="nl_NL"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/ultra_processed.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/ultra_processed.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/ultra_processed.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/ultra_processed.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/ultra_processed.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/ultra_processed.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/ultra_processed.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/ultra_processed.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/ultra_processed.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/ultra_processed.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/ultra_processed.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/ultra_processed.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/ultra_processed.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/ultra_processed.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/ultra_processed.html"><link rel="manifest" href="/nl/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="ultra_processed" class="has-botia-header botia-info-page" dir="ltr">
+
+  <!-- CABECERA COMÚN -->
+
+  <button id="menuBtn" aria-label="Menu">
+    ☰
+  </button>
+
+  <div class="botia-header-bar">
+
+    <div class="botia-nav-left">
+
+      <a href="/nl/">
+        <img class="nav-logo" src="/botia_jar_512.png" alt="BOTIA" style="width:28px;height:28px;">
+      </a>
+
+    </div>
+
+    <div class="lang-switcher">
+
+      <label for="lang-select" class="sr-only" style="
+          position:absolute;
+          width:1px;
+          height:1px;
+          overflow:hidden;
+          clip:rect(0,0,0,0);
+        ">Taal selecteren</label>
+
+      <select id="lang-select" onchange="cambiarIdioma(this.value)" aria-label="Taal selecteren">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl" selected>Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      </select>
+
+    </div>
+
+  </div>
+
+
+  <a href="#main-content" class="skip-link">Ga naar hoofdinhoud</a>
+
+
+  <aside class="botia-ios-install" hidden="hidden"><span>Installeer BOTIA: tik op ‘Deel’ en daarna op ‘Zet op beginscherm’.</span><button type="button">Sluiten</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/pages/ultra_processed.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/pages/ultra_processed.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/pages/ultra_processed.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/pages/ultra_processed.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/pages/ultra_processed.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/pages/ultra_processed.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/pages/ultra_processed.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/pages/ultra_processed.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/pages/ultra_processed.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/pages/ultra_processed.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/pages/ultra_processed.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/pages/ultra_processed.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/pages/ultra_processed.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/pages/ultra_processed.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main id="main-content">
+
+    <!-- HERO -->
+
+    <section class="ultra-hero">
+
+      <div class="ultra-wrap ultra-hero-grid">
+
+        <div class="ultra-hero-copy">
+
+          <h1 id="title">Ultra-bewerkt</h1>
+
+          <p class="subtitle" id="subtitle">Een woord dat overal wordt gebruikt. Bijna nergens gedefinieerd.</p>
+
+          <p class="description" id="description">BOTIA gebruikt deze term op de hele site. Deze pagina legt uit wat de term betekent. Ze legt ook uit wat BOTIA er wel en niet over kan zeggen.</p>
+
+        </div>
+
+
+        <div class="ultra-icon-stage">
+
+          <img class="ultra-main-icon hero-logo" src="/botia/assets/ultra_processed.png" alt="BOTIA — Ultra-processed food and the NOVA classification" fetchpriority="high" onerror="this.src='/botia/assets/ultra_processed.png'; this.onerror=null;">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHAT -->
+
+    <section class="ultra-what">
+
+      <div class="ultra-wrap">
+
+        <div class="ultra-what-box">
+
+          <h2 id="what_title">Wat ultra-bewerkt eigenlijk betekent</h2>
+
+          <p id="what_body">Ultrabewerkt is geen oordeel of marketingwoord. Het komt van NOVA. NOVA is een indeling die is gemaakt aan de Universiteit van São Paulo. De FAO publiceerde die in 2019. NOVA deelt voedsel niet in op basis van voedingsstoffen, zoals calorieën, vet of suiker. Het deelt voedsel in op basis van de mate van industriële verwerking. Het kijkt ook of het voedsel stoffen bevat die je thuis nooit bij het koken gebruikt.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FOUR NOVA GROUPS -->
+
+    <section class="ultra-section ultra-section-alt">
+
+      <div class="ultra-wrap">
+
+        <div class="ultra-section-head">
+
+          <h2 id="groups_title">De vier NOVA-groepen</h2>
+
+        </div>
+
+
+        <div class="nova-grid">
+
+          <article class="nova-card">
+
+            <strong id="group1_name">Groep 1 — Onbewerkt of minimaal bewerkt</strong>
+
+            <span id="group1_desc">Fruit, groenten, eieren, melk, vlees, granen. Schoongemaakt, gesneden, ingevroren of gepasteuriseerd, maar niets toegevoegd.</span>
+
+          </article>
+
+
+          <article class="nova-card">
+
+            <strong id="group2_name">Groep 2 — Bewerkte culinaire ingrediënten</strong>
+
+            <span id="group2_desc">Olie, boter, suiker, zout. Ze worden uit voedingsmiddelen van groep 1 gehaald. Ze worden gebruikt om mee te koken en niet apart gegeten.</span>
+
+          </article>
+
+
+          <article class="nova-card">
+
+            <strong id="group3_name">Groep 3 — Bewerkte voedingsmiddelen</strong>
+
+            <span id="group3_desc">Brood, kaas, groenten in blik, geconserveerd vlees. Ze combineren groep 1 en groep 2. Ze bevatten weinig ingrediënten en je kunt herkennen waar die vandaan komen.</span>
+
+          </article>
+
+
+          <article class="nova-card highlight">
+
+            <strong id="group4_name">Groep 4 — Sterk bewerkt</strong>
+
+            <span id="group4_desc">Industriële producten gemaakt met stoffen die je nooit in een keuken zou vinden. Bijvoorbeeld: aroma's, emulgatoren, verdikkingsmiddelen, kleurstoffen, zoetstoffen en eiwitisolaten.</span>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- HIGHLIGHT -->
+
+    <section class="ultra-highlight ultra-section-alt">
+
+      <div class="ultra-wrap">
+
+        <div class="ultra-highlight-box">
+
+          <p id="highlight_text">Het verschil tussen groep 3 en groep 4 gaat niet over hoe gezond een voedingsmiddel is. Het gaat over de ingrediëntenlijst. Groep 4 bevat stoffen die alleen bestaan omdat de industrie ze nodig heeft. Ze worden gebruikt om te binden, te bewaren, te kleuren of een verloren smaak terug te geven.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- MARKERS -->
+
+    <section class="ultra-section">
+
+      <div class="ultra-wrap">
+
+        <div class="ultra-section-head">
+
+          <h2 id="markers_title">De tekenen die BOTIA al leest</h2>
+
+          <p id="markers_body">BOTIA gebruikt drie Bewijslagen. Dat zijn dezelfde drie groepen stoffen die NOVA noemt als typisch voor ultrabewerking. Dat is geen toeval. Het is hetzelfde criterium, bekeken vanaf het etiket.</p>
+
+        </div>
+
+
+        <div class="marker-grid">
+
+          <a class="marker-card" href="/nl/pages/the_code_system.html">
+            <span id="marker_additives">Additieven en E-nummers</span>
+          </a>
+
+
+          <a class="marker-card" href="/nl/pages/what_holds_it.html">
+            <span id="marker_texture">Textuurmodifiers</span>
+          </a>
+
+
+          <a class="marker-card" href="/nl/pages/tasting_like_itself.html">
+            <span id="marker_flavour">Aroma's</span>
+          </a>
+
+
+          <a class="marker-card" href="/nl/pages/not_sugar.html">
+            <span id="marker_sweeteners">Niet-suiker zoetstoffen</span>
+          </a>
+
+
+          <a class="marker-card" href="/nl/pages/hidden_sugars.html">
+            <span id="marker_sugars">Verborgen suikers</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WHY -->
+
+    <section class="ultra-section ultra-section-alt">
+
+      <div class="ultra-wrap">
+
+        <div class="ultra-why-box">
+
+          <h2 id="why_title">Waarom dit ertoe doet</h2>
+
+          <p id="why_body">NOVA is belangrijk omdat het naar het hele product kijkt, niet naar de delen. Een product kan weinig suiker, weinig vet en veel eiwit bevatten. Toch kan het een product van groep 4 zijn. De voedingswaardevermelding is niet gemaakt om dat te tonen. Ook de ingrediëntenlijst was nooit bedoeld om als geheel te lezen. BOTIA leest die wel als geheel.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CAN / CANNOT -->
+
+    <section class="ultra-section">
+
+      <div class="ultra-wrap ultra-can-grid">
+
+        <article class="ultra-can-card can">
+
+          <h2 id="can_title">BOTIA KAN</h2>
+
+          <ul>
+
+            <li id="can_1">De ingrediënten vinden die NOVA beschrijft als tekenen van ultrabewerking.</li>
+
+            <li id="can_2">Tonen hoeveel van deze tekenen op één etiket staan.</li>
+
+            <li id="can_3">Uitleggen waarom elk teken daar staat en waar het vandaan komt.</li>
+
+          </ul>
+
+        </article>
+
+
+        <article class="ultra-can-card cannot">
+
+          <h2 id="cannot_title">BOTIA KAN NIET</h2>
+
+          <ul>
+
+            <li id="cannot_1">Een product in een NOVA-groep indelen. BOTIA leest ingrediënten, niet het hele product.</li>
+
+            <li id="cannot_2">Weten welke industriële processen zijn gebruikt. Het etiket zegt dat nooit.</li>
+
+            <li id="cannot_3">Zeggen of een product goed of slecht voor je is. Een indeling kan die vraag niet beantwoorden.</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CLOSING -->
+
+    <section class="ultra-closing">
+
+      <div class="ultra-wrap">
+
+        <div class="ultra-closing-box">
+
+          <p class="closing-claim" id="closing">BOTIA deelt producten niet in. Het leest wat er op het etiket staat en vertelt wat dat betekent. De conclusie is aan jou.</p>
+
+
+          <p class="source-links">
+
+            <span id="sources-label">Bronnen:</span>
+
+            <a href="https://www.fao.org/publications/card/en/c/CA5644EN/" target="_blank" rel="noopener">
+              NOVA Classification (FAO, 2019)
+            </a>
+
+            ·
+
+            <a href="https://www.who.int/health-topics/food-safety" target="_blank" rel="noopener">
+              WHO Food Safety
+            </a>
+
+          </p>
+
+
+          <a href="/nl/pages/evidence.html" class="cta-button" id="back-link">← Terug naar Bewijslagen</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  <p class="botia-app-invite">BOTIA leest voedseletiketten. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=nl">Download de Android-app op Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">Bedrijf</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/nl/help.html">Hulp en veelgestelde vragen</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Juridisch</h4>
+      <p class="footer-text"><a href="/nl/privacy.html">Privacybeleid</a></p>
+      <p class="footer-text"><a href="/nl/legal.html">Juridische kennisgeving</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Probeer BOTIA</h4>
+      <p class="footer-text"><a href="/nl/try.html">Probeer BOTIA</a></p>
+      <p class="footer-text">Fotografeer het etiket. Ontdek wat het niet zegt.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA vervangt officiële gezondheids- en voedselautoriteiten niet. Bijvoorbeeld WHO, EFSA, de Europese Commissie en FDA. Het vervangt ook geen wetenschappelijke onderzoeken. BOTIA maakt ingewikkelde wetenschappelijke informatie over voedsel eenvoudig. Je kunt die gebruiken tijdens het lezen van een etiket.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+
+  <script src="/botia/assets/js/i18n-loader.js" defer></script>
+
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

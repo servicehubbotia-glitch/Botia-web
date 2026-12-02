@@ -1,0 +1,41 @@
+{
+  "name": "Enerji",
+  "e_code": "",
+  "module_icon": "energy.png",
+  "aliases": "kilojul, kilokalori, Kalori",
+  "what_is_title": "Nedir",
+  "what_is": "Enerji, bir gıdanın size ne kadar enerji verdiğidir. Beslenme etiketleri bunu genellikle kilojul, kilokalori veya her ikisiyle gösterir.",
+  "why_botia_title": "BOTIA neden işaretler",
+  "why_botia": "Enerji değeri, etiketteki toplam miktarı söyler. Bu enerjinin nasıl dağıldığını söylemez. Enerji yağdan, karbonhidrattan, proteinden veya enerji veren diğer bölümlerden gelebilir. BOTIA etiketteki değeri iki şeyden ayrı tutar. Biri enerjiyi hesaplamak için kullanılan resmî kurallardır. Diğeri değeri yorumlamak için kullanılan bilimsel bulgulardır.",
+  "can_title": "BOTIA YAPABİLİR",
+  "can_1": "Beslenme tablosunda yazan enerji değerini okumak. Birimini ve hesaplama temelini korumak. Temel, değerin ilgili olduğu miktardır; örneğin 100 g veya bir porsiyon.",
+  "can_2": "Etiket ikisini de gösterdiğinde kilojul ile kilokaloriyi ayrı tutmak.",
+  "can_3": "Etiketteki değeri geçerli resmî bilgiyle ilişkilendirmek. Uygun olduğunda belgelenmiş bilimsel bulgularla da ilişkilendirmek.",
+  "cannot_title": "BOTIA YAPAMAZ",
+  "cannot_1": "Bir gıdadaki bütün besin öğelerini hesaplamak. Yalnızca enerji değeri bunu gösteremez.",
+  "cannot_2": "Bir kişinin ne kadar enerjiye ihtiyacı olduğunu söylemek. Beslenme tablosu bunu gösteremez.",
+  "cannot_3": "Etikette değer verilmediğinde enerjiyi sıfır kabul etmek.",
+  "sources_title": "Kaynaklar",
+  "back-button": "← Geri",
+  "title": "Enerji",
+  "description": "Enerji, bir gıdanın sağladığı enerji miktarıdır. Beslenme etiketleri genellikle bunu kilojul, kilokalori veya her ikisiyle ifade eder.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "Health Canada — Nutrition Labelling: Table of Daily Values",
+      "url": "https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html"
+    },
+    {
+      "label": "China NHC — GB 28050-2025 nutrition labelling",
+      "url": "https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml"
+    }
+  ]
+}

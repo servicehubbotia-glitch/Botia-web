@@ -1,0 +1,65 @@
+{
+  "title": "Muçulmano",
+  "subtitle": "Lê o rótulo. Percebe o que diz e o que não diz.",
+  "description": "A BOTIA lê os ingredientes no rótulo. Compara-os com critérios documentados. Não certifica alimentos. Torna o rótulo transparente.",
+  "states_title": "Como o BOTIA classifica os ingredientes",
+  "halal": {
+    "name": "Halal",
+    "desc": "O rótulo não mostra nenhum ingrediente proibido nem nenhuma origem duvidosa."
+  },
+  "haram": {
+    "name": "Haram",
+    "desc": "O rótulo indica claramente ingredientes proibidos. Por exemplo: produtos de porco, álcool ou sangue."
+  },
+  "mashbooh": {
+    "name": "Mashbooh",
+    "desc": "O rótulo não confirma a origem nem o processo. A própria dúvida é a informação."
+  },
+  "doubts": {
+    "title": "De onde vêm estas dúvidas?",
+    "th_label": "Parte do rótulo",
+    "th_general": "Legislação alimentar geral",
+    "th_halal": "Padrão Halal",
+    "th_botia": "Porque é que a BOTIA vê uma dúvida",
+    "row1": {
+      "aspect": "Aditivos (números E) e enzimas",
+      "general": "Podem ser indicados apenas pela sua função. O rótulo não tem de dizer se vêm de plantas ou de animais.",
+      "halal": "Todos os aditivos têm de vir de fontes permitidas.",
+      "botia": "Um aditivo pode vir de animais. Se o rótulo não disser, a BOTIA assinala-o como duvidoso."
+    },
+    "row2": {
+      "aspect": "Carne de animais permitidos",
+      "general": "O rótulo tem de dizer de que animal vem a carne.",
+      "halal": "O animal tem de ser abatido da forma permitida. Um muçulmano faz o abate, diz o nome de Alá e corta veias específicas.",
+      "botia": "Os rótulos quase nunca descrevem o método de abate. Por isso, a BOTIA não pode presumir que as regras foram cumpridas."
+    }
+  },
+  "cancannot": {
+    "title": "O que BOTIA pode e não pode dizer"
+  },
+  "can_title": "BOTIA PODE",
+  "can1": "Ler os ingredientes escritos no rótulo.",
+  "can2": "Encontrar ingredientes claramente Haram, usando critérios documentados.",
+  "can3": "Encontrar ingredientes de origem pouco clara. Mostrar quando o rótulo não diz nada sobre isso.",
+  "cannot_title": "BOTIA NÃO PODE",
+  "cannot1": "Certificar Halal. A BOTIA não é uma garantia nem um selo de aprovação.",
+  "cannot2": "Conhecer processos que não estão no rótulo, como a contaminação cruzada nas fábricas. A contaminação cruzada é o contacto indesejado com outras substâncias durante a produção.",
+  "cannot3": "Substituir uma autoridade religiosa ou órgão de certificação.",
+  "closing": "Transparência não é certificação. É o direito de saber o que diz o rótulo. E o direito de saber o que não diz.",
+  "haram_ingredients_title": "Ingredientes que a BOTIA analisa nesta camada",
+  "mashbooh_ingredients_title": "Ingredientes que podem ser Mashbooh",
+  "ingredient_alcohol": "Álcool",
+  "ingredient_vinegar": "Vinagre",
+  "ingredient_e471": "E471",
+  "ingredient_e472": "E472",
+  "ingredient_lecithins": "Lecitinas",
+  "ingredient_natural_flavourings": "Aromas Naturais",
+  "ingredient_enzymes": "Enzimas alimentares",
+  "ingredient_gelatine": "Gelatina",
+  "ingredient_glycerol": "Glicerol",
+  "robot_answers": [
+    "Porque a legislação geral nem sempre exige que seja declarada a origem de um aditivo ou os detalhes do processo. Os critérios halal podem precisar exatamente dessa informação adicional.",
+    "Porque a espécie pode aparecer no rótulo, mas o método de abate quase nunca é declarado. A BOTIA não transforma informação ausente em confirmação.",
+    "Tornar o rótulo transparente significa explicar o que declara e o que deixa por resolver. A certificação halal também exige verificar processos, origem, manuseamento e outros requisitos que uma lista de ingredientes, por si só, não consegue demonstrar."
+  ]
+}

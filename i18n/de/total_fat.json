@@ -1,0 +1,38 @@
+{
+  "name": "Fett gesamt",
+  "e_code": "",
+  "module_icon": "fat.png",
+  "aliases": "Fett",
+  "what_is_title": "Was es ist",
+  "what_is": "Gesamtfett bedeutet alles Fett in einem Lebensmittel zusammen. Dazu gehören gesättigte, einfach ungesättigte, mehrfach ungesättigte und Transfette.",
+  "why_botia_title": "Warum BOTIA es markiert",
+  "why_botia": "Gesamtfett zeigt, wie viel Fett auf dem Etikett steht. Es sagt nicht, welche Arten diese Menge bilden. BOTIA hält den Gesamtwert von drei anderen Dingen getrennt. Das eine ist jede Aufschlüsselung auf dem Etikett. Das zweite sind die Informationen zu den Regeln. Das dritte sind die Belege, mit denen die Zahl verstanden wird.",
+  "can_title": "BOTIA KANN",
+  "can_1": "Den Gesamtfettwert auf der Nährwerttabelle lesen. Seine Einheit und Bezugsgröße beibehalten.",
+  "can_2": "Die Fettarten zeigen, die auf dem Etikett getrennt stehen. Zum Beispiel gesättigtes, einfach ungesättigtes, mehrfach ungesättigtes Fett oder Transfett.",
+  "can_3": "Den Wert auf dem Etikett mit zwei Dingen verbinden. Das eine sind die Informationen zu den geltenden Regeln. Das andere sind die dokumentierten Belege.",
+  "cannot_title": "BOTIA KANN NICHT",
+  "cannot_1": "Die Fettarten allein aus der Gesamtzahl nennen.",
+  "cannot_2": "Eine auf dem Etikett fehlende Fettart berechnen. Andere Werte vom Gesamtwert abzuziehen ist nicht zuverlässig.",
+  "cannot_3": "Aus der Nährwerttabelle sagen, wie viel Fett du brauchst.",
+  "cannot_4": "Einen fehlenden Gesamtfettwert als null behandeln.",
+  "sources_title": "Quellen",
+  "back-button": "← Zurück",
+  "title": "Fett gesamt",
+  "description": "Fett gesamt ist die kombinierte Menge aller Fette in einem Lebensmittel, einschließlich gesättigter, einfach ungesättigter, mehrfach ungesättigter und Trans-Fette.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Total fat intake for the prevention of unhealthy weight gain (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073654"
+    }
+  ]
+}

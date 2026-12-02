@@ -1,0 +1,41 @@
+{
+  "name": "Energie",
+  "e_code": "",
+  "module_icon": "energy.png",
+  "aliases": "kilojouli, kilocalorii, Calorii",
+  "what_is_title": "Ce este",
+  "what_is": "Energia este cantitatea de energie pe care ți-o dă un aliment. Etichetele nutriționale o arată de obicei în kilojouli, kilocalorii sau ambele.",
+  "why_botia_title": "De ce BOTIA o semnalează",
+  "why_botia": "Valoarea energiei îți spune cantitatea totală de pe etichetă. Nu îți spune cum este împărțită acea energie. Energia poate proveni din grăsimi, carbohidrați, proteine sau alte părți care furnizează energie. BOTIA păstrează valoarea de pe etichetă separat de două lucruri. Unul este setul de reguli oficiale folosite pentru a calcula energia. Celălalt este setul de dovezi folosite pentru a interpreta valoarea.",
+  "can_title": "BOTIA POATE",
+  "can_1": "Să citească valoarea energiei scrisă pe eticheta nutrițională. Să păstreze unitatea și baza (cantitatea la care se referă, precum 100 g sau o porție).",
+  "can_2": "Să păstreze separat kilojoulii și kilocaloriile când eticheta le arată pe amândouă.",
+  "can_3": "Să lege valoarea de pe etichetă de informațiile oficiale care se aplică. Să o lege și de dovezile documentate, când sunt relevante.",
+  "cannot_title": "BOTIA NU POATE",
+  "cannot_1": "Să calculeze toți nutrienții dintr-un aliment. Valoarea energiei singură nu poate arăta acest lucru.",
+  "cannot_2": "Să spună de câtă energie are nevoie o persoană. Eticheta nutrițională nu poate arăta acest lucru.",
+  "cannot_3": "Să considere energia zero când eticheta nu dă nicio valoare.",
+  "sources_title": "Surse",
+  "back-button": "← Înapoi",
+  "title": "Energie",
+  "description": "Energia este cantitatea de energie pe care o furnizează un aliment. Etichetele nutriționale o exprimă de obicei în kilojouli, kilocalorii sau ambele.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "Health Canada — Nutrition Labelling: Table of Daily Values",
+      "url": "https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html"
+    },
+    {
+      "label": "China NHC — GB 28050-2025 nutrition labelling",
+      "url": "https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml"
+    }
+  ]
+}

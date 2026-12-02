@@ -1,0 +1,40 @@
+{
+  "name": "Cukry ogółem",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "cukry",
+  "what_is_title": "Co to jest",
+  "what_is": "Cukry ogółem oznaczają wszystkie cukry w żywności razem. Obejmują cukry naturalnie obecne w składnikach. Obejmują też cukry dodane podczas produkcji żywności.",
+  "why_botia_title": "Dlaczego BOTIA to oznacza",
+  "why_botia": "Ta wartość nie pokazuje, skąd pochodzą te cukry. BOTIA oddziela wartość ogółem z etykiety od trzech innych rzeczy. Pierwszą są cukry dodane. Drugą są cukry wolne. Trzecią są składniki, które mogą dodawać cukier.",
+  "can_title": "BOTIA MOŻE",
+  "can_1": "Odczytywać wartość cukrów ogółem zapisaną na etykiecie wartości odżywczej. Zachować jej jednostkę i podstawę.",
+  "can_2": "Oddzielać cukry ogółem od cukrów dodanych. Robić to samo dla innych wartości cukru na etykiecie.",
+  "can_3": "Łączyć wartość z etykiety z dwiema rzeczami. Pierwszą są informacje o obowiązujących zasadach. Drugą są udokumentowane dowody.",
+  "cannot_title": "BOTIA NIE MOŻE",
+  "cannot_1": "Podawać, ile cukru dodano podczas produkcji żywności. Etykieta musi to podawać osobno.",
+  "cannot_2": "Obliczyć cukrów wolnych na podstawie wartości cukrów ogółem.",
+  "cannot_3": "Podawać, ile cukru pochodzi z każdego składnika.",
+  "cannot_4": "Uznawać brakującą wartość cukrów ogółem za zero.",
+  "sources_title": "Źródła",
+  "back-button": "← Wstecz",
+  "title": "Cukry ogółem",
+  "description": "Cukry ogółem to łączna ilość cukrów obecnych w żywności, w tym cukrów naturalnie występujących w składnikach oraz cukrów dodanych podczas przetwarzania.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

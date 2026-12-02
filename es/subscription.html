@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es" data-botia-lang="es" data-botia-path="/subscription.html" dir="ltr" data-botia-translation="es"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BOTIA — Sigue usando BOTIA</title>
+  <meta name="description" content="Sigue escaneando etiquetas con BOTIA con una suscripción anual sencilla.">
+
+  <meta property="og:title" content="BOTIA — Sigue usando BOTIA">
+  <meta property="og:description" content="Sigue escaneando etiquetas con BOTIA con una suscripción anual sencilla.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/es/subscription.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — Sigue usando BOTIA">
+  <meta name="twitter:description" content="Sigue escaneando etiquetas con BOTIA con una suscripción anual sencilla.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/es/subscription.html">
+  <link rel="icon" type="image/png" href="/botia_jar_512.png">
+
+  <link rel="preload" href="/botia-landing.css" as="style">
+  <link rel="stylesheet" href="/botia-landing.css">
+  <link rel="preload" href="/botia/assets/botia-pages.css" as="style">
+  <link rel="stylesheet" href="/botia/assets/botia-pages.css">
+
+  <style>
+    .landing { max-width: 680px; margin: 0 auto; padding: 8px 16px 24px; }
+    .hero { padding: 12px 0 0; text-align: center; }
+    .hero img { width: 96px; height: 96px; margin-bottom: 16px; }
+    .hero h1 { font-size: 1.6rem; margin-bottom: 6px; color: var(--botia-text); }
+    .subtitle { font-size: 1.1rem; color: var(--botia-text-muted); margin-bottom: 4px; }
+    .description { font-size: 0.9rem; color: var(--botia-text-subtle); line-height: 1.6; }
+
+    .subscription-card {
+      background: rgba(var(--botia-surface-rgb), 0.92);
+      border: 1px solid rgba(190, 122, 72, 0.38);
+      border-radius: 16px;
+      padding: 26px 22px;
+      margin: 24px 0;
+      text-align: center;
+    }
+
+    .plan-name {
+      color: var(--botia-accent);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .plan-intro {
+      color: var(--botia-text-muted);
+      font-size: 0.95rem;
+      line-height: 1.65;
+      margin: 0 auto 22px;
+      max-width: 520px;
+    }
+
+    .features {
+      list-style: none;
+      margin: 0 auto 24px;
+      padding: 0;
+      max-width: 470px;
+      text-align: left;
+    }
+
+    .features li {
+      position: relative;
+      padding: 10px 0 10px 28px;
+      border-bottom: 1px solid rgba(190, 122, 72, 0.12);
+      color: var(--botia-text-muted);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .features li:last-child { border-bottom: 0; }
+
+    .features li::before {
+      content: "✓";
+      position: absolute;
+      left: 2px;
+      top: 10px;
+      color: var(--botia-accent);
+      font-weight: 800;
+    }
+
+    .subscribe-button {
+      display: inline-block;
+      width: min(100%, 360px);
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 24px;
+      background: var(--botia-accent);
+      color: var(--botia-on-accent);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .subscribe-button:hover,
+    .subscribe-button:focus-visible {
+      background: var(--botia-accent-hover);
+      outline: none;
+    }
+
+    .purchase-note {
+      max-width: 500px;
+      margin: 14px auto 0;
+      color: var(--botia-text-subtle);
+      font-size: 0.75rem;
+      line-height: 1.55;
+    }
+
+    .return-block { text-align: center; margin: 22px 0 8px; }
+    .return-text { color: var(--botia-text-subtle); font-size: 0.88rem; margin-bottom: 10px; }
+
+    .secondary-button {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(190, 122, 72, 0.4);
+      background: rgba(190, 122, 72, 0.12);
+      color: var(--botia-text-soft);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .secondary-button:hover,
+    .secondary-button:focus-visible {
+      background: rgba(190, 122, 72, 0.24);
+      border-color: rgba(230, 160, 107, 0.7);
+      outline: none;
+    }
+
+    .small-links { text-align: center; margin-top: 22px; font-size: 0.78rem; color: var(--botia-text-subtle); }
+    .small-links a { color: var(--botia-text-muted); text-decoration: none; }
+    .small-links a:hover { color: var(--botia-accent); text-decoration: underline; }
+    .hero + .subscription-card { margin-top: 18px; }
+  </style>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — Sigue usando BOTIA", "description": "Sigue escaneando etiquetas con BOTIA con una suscripción anual sencilla.", "url": "https://www.botia-safefood.com/es/subscription.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA Food Transparency"}, "inLanguage": "es"}</script>
+
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <script src="/botia/assets/js/menu.js"></script>
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="es_ES"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/subscription.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/subscription.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/subscription.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/subscription.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/subscription.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/subscription.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/subscription.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/subscription.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/subscription.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/subscription.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/subscription.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/subscription.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/subscription.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/subscription.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/subscription.html"><link rel="manifest" href="/es/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body class="has-botia-header" data-botia-module="subscription" dir="ltr">
+  <button id="menuBtn" aria-label="Menu">☰</button>
+
+  <div class="botia-header-bar">
+    <div class="botia-nav-left">
+      <a href="/es/">
+        <img class="nav-logo" src="/botia_jar_512.png" alt="BOTIA" style="width:28px;height:28px;">
+      </a>
+    </div>
+
+    <div class="lang-switcher">
+      <label for="lang-select" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Seleccionar idioma</label>
+
+      <select id="lang-select" onchange="cambiarIdioma(this.value)" aria-label="Seleccionar idioma">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es" selected>Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      </select>
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Saltar al contenido principal</a>
+
+  <aside class="botia-ios-install" hidden="hidden"><span>Instala BOTIA: pulsa Compartir y luego «Añadir a pantalla de inicio».</span><button type="button">Cerrar</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/subscription.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/subscription.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/subscription.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/subscription.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/subscription.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/subscription.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/subscription.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/subscription.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/subscription.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/subscription.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/subscription.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/subscription.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/subscription.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/subscription.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main class="landing" id="main-content">
+    <section class="hero">
+      <img class="hero-logo" fetchpriority="high" src="/botia_jar_512.png" alt="BOTIA Subscription">
+      <h1 id="title">Sigue usando BOTIA</h1>
+      <p class="subtitle" id="subtitle">Tus escaneos gratuitos han terminado.</p>
+      <p class="description" id="description">Sigue escaneando etiquetas con BOTIA con una suscripción anual sencilla.</p>
+    </section>
+
+    <section class="subscription-card" aria-labelledby="plan_name">
+      <div class="plan-name" id="plan_name">BOTIA Anual</div>
+
+      <p class="plan-intro" id="plan_intro">Sigue usando el escáner completo de BOTIA después de tus escaneos gratuitos. El precio se muestra en tu moneda local en Google Play.</p>
+
+      <ul class="features">
+        <li id="feature_scans">Hasta 300 escaneos de etiquetas al mes</li>
+        <li id="feature_layers">Todas las capas de información y elección de BOTIA</li>
+        <li id="feature_languages">Disponible en los idiomas compatibles con BOTIA</li>
+        <li id="feature_access">Usa la misma cuenta de BOTIA para seguir escaneando</li>
+      </ul>
+
+      <a class="subscribe-button" id="subscribe_button" href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=es" target="_blank" rel="noopener">Obtén BOTIA en Google Play</a>
+
+      <p class="purchase-note" id="purchase_note">La suscripción se compra y gestiona a través de Google Play.</p>
+    </section>
+
+    <section class="return-block">
+      <p class="return-text" id="already_subscribed">¿Ya estás suscrito?</p>
+
+      <a class="secondary-button" href="/es/try.html" id="return_try">Volver a Probar BOTIA</a>
+    </section>
+
+    <div class="small-links">
+      <a href="/es/privacy.html" id="privacy_link">Política de Privacidad</a>
+      <span aria-hidden="true"> · </span>
+      <a href="/es/legal.html" id="legal_link">Aviso Legal</a>
+    </div>
+  <p class="botia-app-invite">BOTIA lee las etiquetas de los alimentos. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=es">Descarga la aplicación para Android en Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">Empresa</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Contacto</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/es/help.html">Ayuda y preguntas frecuentes</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <p class="footer-text"><a href="/es/privacy.html">Política de privacidad</a></p>
+      <p class="footer-text"><a href="/es/legal.html">Aviso legal</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Prueba BOTIA</h4>
+      <p class="footer-text"><a href="/es/try.html">Prueba BOTIA</a></p>
+      <p class="footer-text">Fotografía la etiqueta. Descubre lo que no dice.</p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA no sustituye a las autoridades oficiales de salud y alimentación. Por ejemplo, WHO, EFSA, la Comisión Europea y FDA. Tampoco sustituye a los estudios científicos. BOTIA convierte información científica compleja sobre alimentos en información sencilla. Puedes utilizarla al leer una etiqueta.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+  <script defer src="/botia/assets/js/i18n-loader.js"></script>
+  <script src="/botia/assets/js/footer.js"></script>
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+
+</body></html>

@@ -1,0 +1,42 @@
+{
+  "name": "Carbohydrate",
+  "e_code": "",
+  "module_icon": "carbohidrato.png",
+  "aliases": "",
+  "what_is_title": "What it is",
+  "what_is": "Carbohydrate is a group of nutrients that includes sugars, starches and other carbohydrates. Foods can contain these in very different proportions.",
+  "why_botia_title": "Why BOTIA flags it",
+  "why_botia": "The carbohydrate figure on a nutrition label does not always mean exactly the same thing in every market. BOTIA keeps the declared value separate from the regulatory definition that applies to that label and from any evidence used to give it context.",
+  "can_title": "BOTIA CAN",
+  "can_1": "Read the carbohydrate value declared on the nutrition label and preserve its unit and basis.",
+  "can_2": "Show separately declared related values such as sugars, starch, fibre or polyols when they appear on the label.",
+  "can_3": "Connect the declared value with the applicable regulatory information and documented evidence.",
+  "cannot_title": "BOTIA CANNOT",
+  "cannot_1": "Determine how much of the carbohydrate is sugar, starch, fibre or another component when the label does not declare those values separately.",
+  "cannot_2": "Assume that carbohydrate figures from different markets are directly comparable without checking the applicable definition.",
+  "cannot_3": "Treat an undeclared carbohydrate value as zero.",
+  "sources_title": "Sources",
+  "back-button": "← Back",
+  "title": "Carbohydrate",
+  "description": "Carbohydrate is a group of nutrients that includes sugars, starches and other carbohydrates. Foods can contain these in very different proportions.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Carbohydrate intake for adults and children (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073593"
+    }
+  ],
+  "robot_answers": [
+    "Because not all labels include the same components in \"carbohydrates\", and \"net carbs\" may use a different calculation. If fibre and polyols are not listed separately, BOTIA cannot reconstruct the figures.",
+    "Because each market sets what the value includes and which fields must appear separately. That is why two figures called \"carbohydrates\" are not necessarily comparable without checking their definitions.",
+    "It depends on the polyol: they are not all absorbed or used in the same way, so they should not all be deducted equally. Also, \"net carbs\" may use different criteria, so you need to check how that figure was calculated."
+  ]
+}

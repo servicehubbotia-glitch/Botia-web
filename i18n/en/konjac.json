@@ -1,0 +1,28 @@
+{
+  "name": "Konjac",
+  "e_code": "E425",
+  "aliases": "E425, E425i, E425ii, konjac gum, konjac glucomannan, konjac flour, goma konjac",
+  "module_icon": "texture.png",
+  "layers": [
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "A water-soluble, high-molecular-weight glucomannan fibre obtained from the tuber of Amorphophallus konjac; it thickens water and can form firm gels.",
+  "why_botia": "Konjac absorbs a great deal of water and forms a firm gel that does not break down with saliva. In bite-sized jellies this creates a choking risk, which is why they are prohibited in the European Union. The risk is physical, not chemical.",
+  "can_1": "Detect E425, konjac gum, or konjac glucomannan on labels.",
+  "can_2": "Trigger texture layer and provide choking safety warning.",
+  "cannot_1": "Verify the exact viscosity or molecular weight.",
+  "cannot_2": "Verify if washed with ethanol for purification.",
+  "sources": [
+    {
+      "label": "EFSA — Re-evaluation of konjac gum (E425i) and konjac glucomannan (E425ii), 2017 — DOI 10.2903/j.efsa.2017.4864",
+      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4864"
+    },
+    {
+      "label": "Regulation (EC) No 1333/2008 — Annex II, category 05.2: E425 prohibited in jelly confectionery — consolidated 18 August 2026",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-08-18/eng"
+    }
+  ],
+  "title": "Konjac",
+  "description": "A hydrocolloid from the root of Amorphophallus konjac plant."
+}

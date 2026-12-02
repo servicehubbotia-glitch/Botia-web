@@ -1,0 +1,37 @@
+{
+  "name": "Fosfato de hueso comestible",
+  "title": "Fosfato de hueso comestible",
+  "description": "El fosfato de hueso comestible INS 542 es una mezcla de fosfatos de calcio obtenida de huesos de animales. Su fósforo se incluye en el límite grupal de JECFA para el fósforo procedente de todas las fuentes.",
+  "what_is": "El fosfato óseo comestible es una mezcla mineral de fosfatos de calcio. Procede de huesos de animales. Los huesos se tratan con agua caliente y vapor a presión. Después se muelen. JECFA es el comité internacional de expertos en aditivos alimentarios. Asigna a este ingrediente el código INS 542.",
+  "why_botia": "El fosfato óseo comestible procede de huesos de animales. Aporta calcio y fósforo. A veces la etiqueta solo dice “fosfato óseo”. Entonces no indica de qué animal procede. Su fósforo también cuenta en un total junto con otros fosfatos. JECFA estableció una IDMT de grupo para el fósforo de todas las fuentes. IDMT significa ingesta diaria máxima tolerable. Es de 70 mg de fósforo por kg de peso corporal al día. No hay un límite separado para cada aditivo. En 2026, JECFA mantuvo este límite de grupo para los fosfatos. El motivo fueron dos problemas renales observados en ratas con dosis altas: nefrocalcinosis (acumulación de calcio en el riñón) y nefropatía (enfermedad renal).",
+  "can_1": "Encontrar INS 542, fosfato óseo comestible, fosfato óseo y nombres similares escritos en la etiqueta.",
+  "can_2": "Explicar que procede de huesos de animales. Explicar que su fósforo cuenta para el límite de grupo de JECFA para la ingesta de fósforo.",
+  "cannot_1": "Identificar la especie animal cuando la etiqueta solo dice “fosfato de hueso”.",
+  "cannot_2": "Indicar a partir de la lista de ingredientes cuánto fósforo aporta INS 542. O sumar la ingesta diaria total de fósforo de una persona.",
+  "sources": [
+    {
+      "label": "JECFA — Fosfato de hueso, INS 542, Chemical 1044 — MTDI grupal 70 mg/kg de peso corporal como fósforo de todas las fuentes",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1044"
+    },
+    {
+      "label": "FAO/JECFA — Especificación de fosfato de hueso: huesos animales y composición en calcio y fósforo",
+      "url": "https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-057.pdf"
+    },
+    {
+      "label": "JECFA 102 (2026) — MTDI grupal de fosfatos y endpoints renales",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/4023"
+    }
+  ],
+  "e_code": "INS 542",
+  "module_icon": "animal.png",
+  "layers": [
+    "animal",
+    "texture",
+    "enumbers"
+  ],
+  "aliases": "INS 542, edible bone phosphate, bone phosphate, bone meal phosphate, tribasic calcium phosphate from bone",
+  "robot_answers": [
+    "Porque su fósforo se suma al de otros fosfatos y alimentos: el límite se refiere al total, no a uno nuevo para cada ingrediente. La etiqueta no puede calcular cuánto aporta el fosfato de hueso ni la ingesta diaria completa.",
+    "El nombre describe el ingrediente fosfato, no necesariamente su origen biológico. El fosfato de hueso comestible se obtiene de huesos animales, por lo que el origen puede importar aunque el nombre destaque sobre todo su composición química."
+  ]
+}

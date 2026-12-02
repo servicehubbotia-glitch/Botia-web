@@ -1,0 +1,32 @@
+{
+  "name": "Phosphates",
+  "e_code": "E338–E343, E451–E452",
+  "aliases": "E338, E339, E340, E341, E342, E343, E451, E452, phosphoric acid, phosphates, sodium phosphates, potassium phosphates, calcium phosphates, ammonium phosphates, magnesium phosphates, triphosphates, polyphosphates",
+  "module_icon": "texture.png",
+  "layers": [
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "Phosphates are a family of food additives derived from phosphoric acid. They are used for different technical purposes, including controlling acidity, stabilising foods, retaining moisture and helping control texture. This group includes phosphates, triphosphates and polyphosphates, but not E450 diphosphates, which BOTIA treats separately.",
+  "why_botia": "BOTIA groups these phosphate additives because they can appear on labels under several E-numbers and different names. They are used for different technical functions, so BOTIA shows the specific phosphate declared on the label and its E-number context.",
+  "can_1": "Detect the listed E-numbers and common phosphate, triphosphate and polyphosphate declarations.",
+  "can_2": "Show the texture/E-number context and distinguish the ingredient declaration from an exposure assessment.",
+  "cannot_1": "Calculate total phosphorus or phosphate intake from the ingredient list.",
+  "cannot_2": "Assume that every food containing an authorised phosphate presents the same exposure or risk.",
+  "sources": [
+    {
+      "label": "JECFA — Phosphates (various INS numbers)",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1532"
+    },
+    {
+      "label": "EU Regulation 231/2012 — Phosphates (E338–E343, E451–E452)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2012/231/2026-08-18/eng"
+    }
+  ],
+  "title": "Phosphates",
+  "description": "Phosphates are a family of food additives derived from phosphoric acid. They are used for different technical purposes, including controlling acidity, stabilising foods, retaining moisture and helping control texture. This group includes phosphates, triphosphates and polyphosphates, but not E450 diphosphates, which BOTIA treats separately.",
+  "robot_answers": [
+    "Because several different E numbers can provide phosphates. Seeing just one on the label cannot tell you the total exposure to phosphates or phosphorus from the rest of the diet.",
+    "Because phosphates can perform several technological functions, including acidity control, moisture retention, stabilisation, leavening and texture management. The same family can therefore be useful in very different formulations."
+  ]
+}

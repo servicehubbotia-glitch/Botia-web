@@ -1,0 +1,42 @@
+{
+  "name": "Carbohidratos",
+  "e_code": "",
+  "module_icon": "carbohidrato.png",
+  "aliases": "",
+  "what_is_title": "Qué es",
+  "what_is": "Los carbohidratos son un grupo de nutrientes que incluye azúcares, almidones y otros carbohidratos. Los alimentos pueden contenerlos en proporciones muy distintas.",
+  "why_botia_title": "Por qué BOTIA lo señala",
+  "why_botia": "La información nutricional da una cifra de hidratos de carbono. Esta cifra no siempre significa exactamente lo mismo. Su significado puede cambiar de un mercado a otro. Un mercado es un país o región con sus propias normas. BOTIA mantiene separado el valor escrito en la etiqueta. Lo mantiene separado de la definición legal de esa etiqueta. También lo mantiene separado de las pruebas que aportan contexto.",
+  "can_title": "BOTIA PUEDE",
+  "can_1": "Leer el valor de hidratos de carbono escrito en la información nutricional. Mantener su unidad y su base tal como aparecen.",
+  "can_2": "Mostrar los valores relacionados que aparecen por separado en la etiqueta. Por ejemplo: azúcares, almidón, fibra o polialcoholes.",
+  "can_3": "Relacionar el valor de la etiqueta con las normas que se aplican. Relacionarlo también con las pruebas documentadas.",
+  "cannot_title": "BOTIA NO PUEDE",
+  "cannot_1": "Indicar qué parte de los hidratos de carbono corresponde a azúcar, almidón, fibra u otro componente. Para ello, la etiqueta debe dar esos valores por separado.",
+  "cannot_2": "Suponer que las cifras de hidratos de carbono de distintos mercados se pueden comparar directamente. Primero hay que comprobar la definición que se aplica.",
+  "cannot_3": "Considerar que un valor de hidratos de carbono ausente es cero.",
+  "sources_title": "Fuentes",
+  "back-button": "← Volver",
+  "title": "Carbohidratos",
+  "description": "Los carbohidratos son un grupo de nutrientes que incluye azúcares, almidones y otros carbohidratos. Los alimentos pueden contenerlos en proporciones muy distintas.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Carbohydrate intake for adults and children (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073593"
+    }
+  ],
+  "robot_answers": [
+    "Porque no todas las etiquetas incluyen los mismos componentes dentro de «carbohidratos», y los «net carbs» pueden usar otro cálculo. Si fibra y polialcoholes no se declaran por separado, BOTIA no puede reconstruir las cifras.",
+    "Porque cada mercado define qué incluye ese valor y qué campos deben aparecer por separado. Por eso dos cifras llamadas «carbohidratos» no son necesariamente comparables sin comprobar sus definiciones.",
+    "Depende del polialcohol: no todos se absorben ni se utilizan de la misma manera, por lo que no deben restarse todos por igual. Además, los «net carbs» pueden seguir criterios distintos, así que hay que comprobar cómo se calculó esa cifra."
+  ]
+}

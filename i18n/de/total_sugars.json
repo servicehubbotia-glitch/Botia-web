@@ -1,0 +1,40 @@
+{
+  "name": "Zucker gesamt",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "Zucker",
+  "what_is_title": "Was es ist",
+  "what_is": "Gesamtzucker bedeutet alle Zucker in einem Lebensmittel zusammen. Dazu gehören die Zucker, die natürlich in den Zutaten vorkommen. Dazu gehören auch Zucker, die bei der Herstellung zugesetzt werden.",
+  "why_botia_title": "Warum BOTIA es markiert",
+  "why_botia": "Diese Zahl zeigt nicht, woher diese Zucker stammen. BOTIA hält den Gesamtwert vom Etikett von drei anderen Dingen getrennt. Das eine sind zugesetzte Zucker. Das zweite sind freie Zucker. Das dritte sind Zutaten, die Zucker hinzufügen können.",
+  "can_title": "BOTIA KANN",
+  "can_1": "Den Gesamtzuckerwert auf der Nährwerttabelle lesen. Seine Einheit und Bezugsgröße beibehalten.",
+  "can_2": "Gesamtzucker von zugesetztem Zucker getrennt halten. Dasselbe für andere Zuckerwerte auf dem Etikett tun.",
+  "can_3": "Den Wert auf dem Etikett mit zwei Dingen verbinden. Das eine sind die Informationen zu den geltenden Regeln. Das andere sind die dokumentierten Belege.",
+  "cannot_title": "BOTIA KANN NICHT",
+  "cannot_1": "Sagen, wie viel Zucker bei der Herstellung zugesetzt wurde. Das Etikett muss das getrennt angeben.",
+  "cannot_2": "Freie Zucker aus dem Gesamtzuckerwert berechnen.",
+  "cannot_3": "Sagen, wie viel Zucker aus jeder Zutat stammt.",
+  "cannot_4": "Einen fehlenden Gesamtzuckerwert als null behandeln.",
+  "sources_title": "Quellen",
+  "back-button": "← Zurück",
+  "title": "Zucker gesamt",
+  "description": "Zucker gesamt ist die kombinierte Menge der in einem Lebensmittel vorhandenen Zucker, einschließlich der von Natur aus in den Zutaten vorhandenen und der bei der Verarbeitung zugesetzten Zucker.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

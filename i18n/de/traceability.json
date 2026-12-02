@@ -1,0 +1,61 @@
+{
+  "eyebrow": "Produkt bestimmen",
+  "title": "Produktrückverfolgbarkeit",
+  "lead": "Der Barcode kennzeichnet ein Produkt. Die Quellen bestimmen, was sich darüber tatsächlich prüfen lässt.",
+  "identity_title": "Produktidentifikator",
+  "product_label": "Produkt",
+  "brand_label": "Marke",
+  "market_label": "Referenzmarkt",
+  "gtin14_label": "GTIN-14-Code (Standardform)",
+  "overall_label": "Gesamtstatus der Rückverfolgbarkeit",
+  "records_title": "Verifizierte Informationen",
+  "empty_state": "An diese Ansicht wurden keine Daten zur Rückverfolgbarkeit gesendet.",
+  "consulted_title": "Konsultierte Quellen",
+  "warnings_title": "Hinweise",
+  "principle": "Fehlende Informationen sind kein negatives Ergebnis. BOTIA zeigt nur, was die Quelle bestätigt. Und nur für den genau genannten Gegenstand und Umfang.",
+  "disclaimer": "Ein Barcode kennzeichnet das Produkt. Quellen prüfen die Fakten. BOTIA ergänzt nicht, was fehlt.",
+  "runtime": {
+    "status": {
+      "VERIFIED_PRODUCT": "Für dieses Produkt verifiziert",
+      "VERIFIED_SCOPE": "Für einen begrenzten Umfang geprüft",
+      "REGULATORY_CONTEXT": "Rechtlicher Kontext gefunden",
+      "SELF_DECLARED": "Unternehmensangabe gefunden",
+      "SOURCE_CLASSIFICATION": "Einstufung der Quelle gefunden",
+      "CONFLICT": "Quellen widersprechen sich",
+      "NOT_VERIFIED": "In den konsultierten Quellen nicht verifiziert"
+    },
+    "symbol": {
+      "VERIFIED_PRODUCT": "✓",
+      "VERIFIED_SCOPE": "◎",
+      "REGULATORY_CONTEXT": "R",
+      "SELF_DECLARED": "D",
+      "SOURCE_CLASSIFICATION": "S",
+      "CONFLICT": "↔",
+      "NOT_VERIFIED": "?"
+    },
+    "domain": {
+      "identity": "Produktidentität",
+      "halal": "Halal-Rückverfolgbarkeit",
+      "animal": "Tier- / Cruelty-free-Rückverfolgbarkeit",
+      "market": "Markt- / Registerkontext",
+      "packaging": "Verpackungsrückverfolgbarkeit",
+      "other": "Weitere verifizierte Informationen"
+    },
+    "field_subject": "Gegenstand",
+    "field_scope": "Umfang",
+    "field_market": "Markt",
+    "field_date": "Datum",
+    "field_source": "Quelle",
+    "field_authority": "Behörde",
+    "field_certificate": "Zertifikat / Registrierung",
+    "field_validity": "Gültigkeit",
+    "open_source": "Quelle öffnen →",
+    "scope_warning": "Dieser Nachweis gilt nur für den angezeigten Umfang. BOTIA überträgt ihn nicht auf ein anderes Produkt, eine andere Marke, Muttergesellschaft, einen anderen Markt oder eine andere Fabrik.",
+    "not_verified_note": "Dieses Ergebnis bedeutet nichts Negatives.",
+    "service_state": {
+      "SOURCE_UNAVAILABLE": "Die Quelle konnte nicht abgefragt werden. Das bedeutet nicht, dass keine Belege existieren.",
+      "INVALID_GTIN": "Der Code ist keine gültige GTIN. Deshalb konnte keine Quelle abgefragt werden."
+    },
+    "contract_error": "Dieses Element wird nicht als geprüft angezeigt. Einige erforderliche Daten zur Rückverfolgbarkeit fehlten."
+  }
+}

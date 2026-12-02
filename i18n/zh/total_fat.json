@@ -1,0 +1,38 @@
+{
+  "name": "总脂肪",
+  "e_code": "",
+  "module_icon": "fat.png",
+  "aliases": "脂肪",
+  "what_is_title": "这是什么",
+  "what_is": "总脂肪是食物中所有脂肪的总和，包括饱和脂肪、单不饱和脂肪、多不饱和脂肪和反式脂肪。",
+  "why_botia_title": "BOTIA 为何标记它",
+  "why_botia": "总脂肪显示标签上有多少脂肪，但不说明这一数量由哪些类型组成。BOTIA将总量与三类信息分开：标签上显示的分类数值、关于规则的信息，以及用于理解这个数字的证据。",
+  "can_title": "BOTIA 可以",
+  "can_1": "读取营养标签上写出的总脂肪数值，保留单位和基准。",
+  "can_2": "显示标签上单独写出的脂肪类型，例如饱和脂肪、单不饱和脂肪、多不饱和脂肪或反式脂肪。",
+  "can_3": "将标签数值与两类信息关联：一类是适用规则的信息，另一类是有文件记录的证据。",
+  "cannot_title": "BOTIA 不能",
+  "cannot_1": "仅凭总数值说出脂肪类型。",
+  "cannot_2": "算出标签上缺失的某种脂肪类型。从总量中减去其他数值并不可靠。",
+  "cannot_3": "从营养标签判断你需要多少脂肪。",
+  "cannot_4": "将缺失的总脂肪数值视为零。",
+  "sources_title": "来源",
+  "back-button": "← 返回",
+  "title": "总脂肪",
+  "description": "总脂肪是食物中所有脂肪的合计数量，包括饱和脂肪、单不饱和脂肪、多不饱和脂肪和反式脂肪。",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Total fat intake for the prevention of unhealthy weight gain (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073654"
+    }
+  ]
+}

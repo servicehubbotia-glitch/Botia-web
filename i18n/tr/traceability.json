@@ -1,0 +1,61 @@
+{
+  "eyebrow": "Ürünü tanımla",
+  "title": "Ürün izlenebilirliği",
+  "lead": "Barkod bir ürünü tanımlar. Ürün hakkında nelerin gerçekten kontrol edilebileceğine kaynaklar karar verir.",
+  "identity_title": "Ürün tanımlayıcı",
+  "product_label": "Ürün",
+  "brand_label": "Marka",
+  "market_label": "Referans pazar",
+  "gtin14_label": "GTIN-14 kodu (standart biçim)",
+  "overall_label": "Genel izlenebilirlik durumu",
+  "records_title": "Doğrulanmış bilgiler",
+  "empty_state": "Bu görünüme izlenebilirlik verisi gönderilmedi.",
+  "consulted_title": "Başvurulan kaynaklar",
+  "warnings_title": "Notlar",
+  "principle": "Eksik bilgi olumsuz bir sonuç değildir. BOTIA yalnızca kaynağın doğruladığı bilgileri gösterir. Bunu sadece belirtilen konu ve kapsam için yapar.",
+  "disclaimer": "Barkod ürünü tanımlar. Kaynaklar bilgileri doğrular. BOTIA eksik olanı kendisi doldurmaz.",
+  "runtime": {
+    "status": {
+      "VERIFIED_PRODUCT": "Bu ürün için doğrulandı",
+      "VERIFIED_SCOPE": "Sınırlı bir kapsam için doğrulandı",
+      "REGULATORY_CONTEXT": "Yasal bağlam bulundu",
+      "SELF_DECLARED": "Şirket beyanı bulundu",
+      "SOURCE_CLASSIFICATION": "Kaynak sınıflandırması bulundu",
+      "CONFLICT": "Kaynaklar birbiriyle uyuşmuyor",
+      "NOT_VERIFIED": "Başvurulan kaynaklarda doğrulanmadı"
+    },
+    "symbol": {
+      "VERIFIED_PRODUCT": "✓",
+      "VERIFIED_SCOPE": "◎",
+      "REGULATORY_CONTEXT": "R",
+      "SELF_DECLARED": "D",
+      "SOURCE_CLASSIFICATION": "S",
+      "CONFLICT": "↔",
+      "NOT_VERIFIED": "?"
+    },
+    "domain": {
+      "identity": "Ürün kimliği",
+      "halal": "Helal izlenebilirliği",
+      "animal": "Hayvan / cruelty-free izlenebilirliği",
+      "market": "Pazar / sicil bağlamı",
+      "packaging": "Ambalaj izlenebilirliği",
+      "other": "Diğer doğrulanmış bilgiler"
+    },
+    "field_subject": "Konu",
+    "field_scope": "Kapsam",
+    "field_market": "Pazar",
+    "field_date": "Tarih",
+    "field_source": "Kaynak",
+    "field_authority": "Yetkili",
+    "field_certificate": "Sertifika / kayıt",
+    "field_validity": "Geçerlilik",
+    "open_source": "Kaynağı aç →",
+    "scope_warning": "Bu kanıt yalnızca gösterilen kapsam için geçerlidir. BOTIA bunu başka bir ürüne, markaya, ana şirkete, pazara veya fabrikaya uygulamaz.",
+    "not_verified_note": "Bu sonuç olumsuz bir şey ifade etmez.",
+    "service_state": {
+      "SOURCE_UNAVAILABLE": "Kaynağa ulaşılamadı. Bu, kanıt bulunmadığı anlamına gelmez.",
+      "INVALID_GTIN": "Kod geçerli bir GTIN değil. Bu yüzden hiçbir kaynağa başvurulamadı."
+    },
+    "contract_error": "Bu öge doğrulanmış olarak gösterilmiyor. Gerekli bazı izlenebilirlik verileri eksikti."
+  }
+}

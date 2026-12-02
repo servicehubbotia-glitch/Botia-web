@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ar" data-botia-lang="ar" data-botia-path="/pages/animal.html" dir="rtl" data-botia-translation="ar"><head>
+  <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>BOTIA — أصل حيواني</title>
+
+  <meta name="description" content="بعض المكونات تأتي من الحيوانات. وبعضها قد يأتي من الحيوانات. وبعضها له أسماء تقنية لا تبيّن مصدره. تقرأ BOTIA الملصق وتعرض ما تجده. ثم تقرر أنت.">
+
+  <meta property="og:title" content="BOTIA — أصل حيواني">
+  <meta property="og:description" content="بعض المكونات تأتي من الحيوانات. وبعضها قد يأتي من الحيوانات. وبعضها له أسماء تقنية لا تبيّن مصدره. تقرأ BOTIA الملصق وتعرض ما تجده. ثم تقرر أنت.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/ar/pages/animal.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — أصل حيواني">
+  <meta name="twitter:description" content="بعض المكونات تأتي من الحيوانات. وبعضها قد يأتي من الحيوانات. وبعضها له أسماء تقنية لا تبيّن مصدره. تقرأ BOTIA الملصق وتعرض ما تجده. ثم تقرر أنت.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/ar/pages/animal.html">
+
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <!-- hreflang -->
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — أصل حيواني", "description": "بعض المكونات تأتي من الحيوانات. وبعضها قد يأتي من الحيوانات. وبعضها له أسماء تقنية لا تبيّن مصدره. تقرأ BOTIA الملصق وتعرض ما تجده. ثم تقرر أنت.", "url": "https://www.botia-safefood.com/ar/pages/animal.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA", "url": "https://www.botia-safefood.com"}, "inLanguage": "ar"}</script>
+
+  <style>
+    :root {
+      --bg: var(--botia-bg);
+      --bg-soft: var(--botia-bg-2);
+
+      --panel: var(--botia-surface);
+      --panel-strong: var(--botia-surface-2);
+
+      --text: var(--botia-text);
+      --muted: var(--botia-text-muted);
+      --soft: var(--botia-text-subtle);
+
+      --accent: var(--botia-accent);
+      --accent-light: var(--botia-text-soft);
+
+      --line: rgba(190, 122, 72, .28);
+      --line-strong: rgba(230, 160, 107, .48);
+
+      --shadow: 0 18px 60px rgba(0, 0, 0, .38);
+
+      --confirmed: rgba(196, 110, 92, .68);
+      --ambiguous: rgba(208, 163, 67, .72);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+
+      color: var(--text);
+
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 20% 5%,
+          rgba(100, 28, 35, .15),
+          transparent 34rem
+        ),
+        radial-gradient(
+          circle at 80% 20%,
+          rgba(138, 74, 37, .10),
+          transparent 30rem
+        ),
+        linear-gradient(
+          180deg,
+          var(--botia-bg-2),
+          var(--botia-bg) 50%,
+          var(--botia-bg)
+        );
+
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* =====================================================
+       TOPBAR
+       ===================================================== */
+
+    .animal-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+
+      background: rgba(var(--botia-bg-rgb), .90);
+
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+
+      border-bottom: 1px solid rgba(190, 122, 72, .16);
+    }
+
+    .animal-topbar-inner {
+      width: min(1180px, calc(100% - 40px));
+      min-height: 68px;
+
+      margin: 0 auto;
+
+      display: flex;
+      align-items: center;
+
+      gap: 18px;
+    }
+
+    #menuBtn {
+      position: static;
+      flex: 0 0 42px;
+    }
+
+    .animal-wordmark {
+      color: var(--accent);
+
+      font-weight: 900;
+      letter-spacing: .14em;
+
+      text-decoration: none;
+    }
+
+    .animal-spacer {
+      flex: 1;
+    }
+
+    .lang-switcher {
+      position: static;
+    }
+
+    .animal-lang-pill {
+      display: flex;
+      align-items: center;
+
+      padding: 5px 10px 5px 12px;
+
+      border: 1px solid rgba(190, 122, 72, .38);
+      border-radius: 999px;
+
+      background: rgba(var(--botia-surface-rgb), .92);
+    }
+
+    .animal-lang-pill select {
+      color: var(--text);
+      background: transparent;
+
+      border: 0;
+      outline: 0;
+
+      padding: 5px 2px;
+
+      cursor: pointer;
+    }
+
+    .animal-lang-pill option {
+      background: var(--botia-surface);
+      color: var(--botia-text);
+    }
+
+    /* =====================================================
+       CONTAINER
+       ===================================================== */
+
+    .animal-wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* =====================================================
+       HERO
+       ===================================================== */
+
+    .animal-hero {
+      padding: 46px 0 36px;
+    }
+
+    .animal-hero-grid {
+      display: grid;
+
+      grid-template-columns: minmax(0, 1fr) 280px;
+
+      gap: 36px;
+
+      align-items: center;
+    }
+
+    .animal-hero-copy {
+      min-width: 0;
+    }
+
+    .animal-hero h1 {
+      margin: 0 0 14px;
+
+      max-width: 900px;
+
+      color: var(--text);
+
+      font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+      line-height: .95;
+
+      letter-spacing: -.055em;
+
+      font-weight: 900;
+    }
+
+    .animal-hero .subtitle {
+      margin: 0 0 8px;
+
+      color: var(--accent);
+
+      font-size: 1.05rem;
+      line-height: 1.55;
+
+      font-weight: 800;
+    }
+
+    .animal-hero .description {
+      max-width: 720px;
+
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 1rem;
+      line-height: 1.62;
+    }
+
+    /* =====================================================
+       ICON STAGE
+       ===================================================== */
+
+    .animal-icon-stage {
+      min-height: 230px;
+      width: 270px;
+
+      display: grid;
+      place-items: center;
+      justify-self: end;
+
+      overflow: visible;
+    }
+
+    .animal-main-icon {
+      width: 240px;
+      max-width: 240px;
+      height: auto;
+      max-height: 230px;
+
+      position: relative;
+      z-index: 2;
+
+      object-fit: contain;
+      margin: 0;
+
+      animation: none !important;
+      transform: none !important;
+
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .22));
+    }
+
+    /* =====================================================
+       SECTIONS
+       ===================================================== */
+
+    .animal-section {
+      padding: 48px 0;
+    }
+
+    .animal-section-alt {
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-bg-rgb), .45),
+          rgba(var(--botia-surface-2-rgb), .22)
+        );
+    }
+
+    .animal-section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+
+      gap: 30px;
+
+      margin-bottom: 28px;
+    }
+
+    .animal-section-head h2 {
+      max-width: 760px;
+
+      margin: 0;
+
+      color: var(--text);
+
+      font-size: clamp(1.75rem, 3vw, 2.6rem);
+      line-height: 1.05;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .animal-section-head p {
+      max-width: 560px;
+
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    /* =====================================================
+       WHY
+       ===================================================== */
+
+    .animal-statement {
+      padding: 52px 0;
+    }
+
+    .animal-statement-box {
+      padding: 26px;
+
+      border: 1px solid var(--line);
+      border-radius: 28px;
+
+      background:
+        radial-gradient(
+          circle at 15% 25%,
+          rgba(148, 61, 50, .11),
+          transparent 22rem
+        ),
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .88),
+          rgba(var(--botia-bg-rgb), .90)
+        );
+
+      box-shadow: var(--shadow);
+    }
+
+    .animal-statement-box h2 {
+      max-width: 850px;
+
+      margin: 0 0 18px;
+
+      color: var(--text);
+
+      font-size: clamp(1.8rem, 3.1vw, 2.7rem);
+      line-height: 1.04;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .animal-statement-box p {
+      max-width: 850px;
+
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 1.02rem;
+      line-height: 1.7;
+    }
+
+    /* =====================================================
+       ORIGIN TYPES
+       ===================================================== */
+
+    .animal-origin-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+    }
+
+    .animal-origin-card {
+      min-height: 360px;
+
+      padding: 26px;
+
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .animal-origin-card.confirmed {
+      border: 1px solid rgba(196, 110, 92, .42);
+      border-top: 4px solid var(--confirmed);
+    }
+
+    .animal-origin-card.ambiguous {
+      border: 1px solid rgba(208, 163, 67, .38);
+      border-top: 4px solid var(--ambiguous);
+    }
+
+    .animal-origin-card h3 {
+      margin: 0 0 18px;
+
+      color: var(--text);
+
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      line-height: 1.15;
+
+      font-weight: 900;
+    }
+
+    .animal-origin-card p {
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    /* =====================================================
+       INGREDIENT PILLS
+       ===================================================== */
+
+    .related-grid {
+      display: flex;
+      flex-wrap: wrap;
+
+      gap: 9px;
+
+      margin-top: 25px;
+    }
+
+    .related-grid a {
+      padding: 8px 13px;
+
+      color: var(--accent-light);
+
+      font-size: .8rem;
+      font-weight: 750;
+
+      text-decoration: none;
+
+      border: 1px solid rgba(190, 122, 72, .30);
+      border-radius: 999px;
+
+      background: rgba(190, 122, 72, .08);
+
+      transition:
+        border-color .18s ease,
+        background .18s ease,
+        transform .18s ease;
+    }
+
+    .related-grid a:hover,
+    .related-grid a:focus-visible {
+      transform: translateY(-1px);
+
+      border-color: rgba(230, 160, 107, .56);
+
+      background: rgba(190, 122, 72, .18);
+
+      outline: none;
+    }
+
+    /* =====================================================
+       VEGAN
+       ===================================================== */
+
+    .animal-vegan-box {
+      padding: 38px;
+
+      border: 1px solid var(--line);
+      border-radius: 26px;
+
+      background:
+        linear-gradient(
+          145deg,
+          rgba(var(--botia-surface-2-rgb), .82),
+          rgba(var(--botia-bg-rgb), .94)
+        );
+    }
+
+    .animal-vegan-box h2 {
+      margin: 0 0 15px;
+
+      color: var(--accent-light);
+
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      line-height: 1.08;
+
+      letter-spacing: -.03em;
+    }
+
+    .animal-vegan-box p {
+      max-width: 850px;
+
+      margin: 0;
+
+      color: var(--muted);
+
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    /* =====================================================
+       CAN / CANNOT
+       ===================================================== */
+
+    .animal-can-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+    }
+
+    .animal-can-card {
+      padding: 26px;
+
+      border-radius: 22px;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(var(--botia-surface-rgb), .96),
+          rgba(var(--botia-bg-rgb), .95)
+        );
+    }
+
+    .animal-can-card.can {
+      border: 1px solid rgba(100, 180, 100, .38);
+    }
+
+    .animal-can-card.cannot {
+      border: 1px solid rgba(180, 100, 100, .38);
+    }
+
+    .animal-can-card h2 {
+      margin: 0 0 24px;
+
+      color: var(--text);
+
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      line-height: 1.1;
+
+      font-weight: 900;
+    }
+
+    .animal-can-card ul {
+      margin: 0;
+      padding: 0;
+
+      list-style: none;
+    }
+
+    .animal-can-card li {
+      position: relative;
+
+      margin-bottom: 14px;
+
+      padding-left: 28px;
+
+      color: var(--muted);
+
+      font-size: .96rem;
+      line-height: 1.6;
+    }
+
+    .animal-can-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .animal-can-card.can li::before {
+      content: "✓";
+
+      position: absolute;
+      left: 0;
+
+      color: var(--botia-can);
+
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .animal-can-card.cannot li::before {
+      content: "×";
+
+      position: absolute;
+      left: 1px;
+
+      color: var(--botia-cannot);
+
+      font-size: 1.2rem;
+      font-weight: 900;
+    }
+
+    /* =====================================================
+       CLOSING
+       ===================================================== */
+
+    .animal-closing {
+      padding: 74px 0 82px;
+    }
+
+    .animal-closing-box {
+      padding: 24px;
+
+      text-align: center;
+
+      border: 1px solid var(--line);
+      border-radius: 28px;
+
+      background:
+        linear-gradient(
+          135deg,
+          rgba(var(--botia-surface-2-rgb), .86),
+          rgba(var(--botia-bg-rgb), .92)
+        );
+    }
+
+    .animal-closing-claim {
+      max-width: 850px;
+
+      margin: 0 auto 28px;
+
+      color: var(--accent-light);
+
+      font-size: clamp(1.35rem, 2.7vw, 2rem);
+      line-height: 1.45;
+
+      font-weight: 800;
+    }
+
+    .source-links {
+      max-width: 900px;
+
+      margin: 0 auto 26px;
+
+      color: var(--soft);
+
+      font-size: .86rem;
+      line-height: 1.62;
+    }
+
+    .source-links a {
+      color: var(--accent);
+
+      text-decoration: none;
+    }
+
+    .source-links a:hover,
+    .source-links a:focus-visible {
+      color: var(--accent-light);
+
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 46px;
+
+      padding: 0 20px;
+
+      color: var(--accent-light);
+
+      font-weight: 800;
+
+      text-decoration: none;
+
+      border: 1px solid rgba(230, 160, 107, .55);
+      border-radius: 999px;
+
+      background: rgba(190, 122, 72, .12);
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      background: rgba(190, 122, 72, .24);
+
+      outline: none;
+    }
+
+    /* =====================================================
+       FOOTER
+       ===================================================== */
+
+    #botia-footer {
+      width: 100%;
+    }
+
+    /* =====================================================
+       RTL
+       ===================================================== */
+
+    body[dir="rtl"] .animal-hero-grid {
+      direction: rtl;
+    }
+
+    body[dir="rtl"] .animal-origin-card,
+    body[dir="rtl"] .animal-vegan-box,
+    body[dir="rtl"] .animal-can-card,
+    body[dir="rtl"] .animal-statement-box {
+      text-align: right;
+    }
+
+    body[dir="rtl"] .animal-can-card li {
+      padding-left: 0;
+      padding-right: 28px;
+    }
+
+    body[dir="rtl"] .animal-can-card li::before {
+      left: auto;
+      right: 0;
+    }
+
+    /* =====================================================
+       RESPONSIVE
+       ===================================================== */
+
+    @media (max-width: 900px) {
+
+      .animal-hero-grid {
+        grid-template-columns:
+          minmax(0, 1fr)
+          180px;
+
+        gap: 35px;
+      }
+
+      .animal-icon-stage {
+        min-height: 145px;
+        width: 170px;
+      }
+
+      .animal-section-head {
+        align-items: start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .animal-wrap,
+      .animal-topbar-inner {
+        width: min(100% - 30px, 1180px);
+      }
+
+      .animal-hero {
+        padding: 48px 0 44px;
+      }
+
+      .animal-hero-grid {
+        grid-template-columns: minmax(0, 1fr) 112px;
+        gap: 18px;
+      }
+
+      .animal-hero h1 {
+        font-size: clamp(2.7rem, 13vw, 4.4rem);
+      }
+
+      .animal-icon-stage {
+        min-height: 104px;
+        width: 112px;
+      }
+
+      .animal-main-icon {
+        width: 108px;
+        max-width: 108px;
+      }
+
+      .animal-origin-grid,
+      .animal-can-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .animal-section {
+        padding: 54px 0;
+      }
+
+      .animal-statement {
+        padding: 58px 0;
+      }
+
+      .animal-statement-box,
+      .animal-closing-box {
+        padding: 30px 26px;
+      }
+
+      .animal-origin-card {
+        min-height: 0;
+      }
+    }
+  </style>
+
+  <script src="/botia/assets/js/menu.js"></script>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="ar_SA"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/pages/animal.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/pages/animal.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/pages/animal.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/pages/animal.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/pages/animal.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/pages/animal.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/pages/animal.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/pages/animal.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/pages/animal.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/pages/animal.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/pages/animal.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/pages/animal.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/pages/animal.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/pages/animal.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/pages/animal.html"><link rel="manifest" href="/ar/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="animal" class="botia-main-page" dir="rtl">
+
+  <!-- ====================================================
+       TOPBAR
+       ==================================================== -->
+
+  <header class="animal-topbar">
+
+    <div class="animal-topbar-inner">
+
+      <button id="menuBtn" aria-label="Menu">
+        ☰
+      </button>
+
+      <a class="animal-wordmark" href="/ar/">
+        BOTIA
+      </a>
+
+      <div class="animal-spacer"></div>
+
+      <div class="lang-switcher animal-lang-pill">
+
+        <label for="lang-select" style="
+            position:absolute;
+            width:1px;
+            height:1px;
+            overflow:hidden;
+            clip:rect(0,0,0,0);
+          ">اختر اللغة</label>
+
+        <select id="lang-select" aria-label="اختر اللغة" onchange="cambiarIdioma(this.value)">
+          <option value="en">English</option>
+          <option value="ar" selected>العربية</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="it">Italiano</option>
+          <option value="nl">Nederlands</option>
+          <option value="pl">Polski</option>
+          <option value="pt">Português</option>
+          <option value="ro">Română</option>
+          <option value="ru">Русский</option>
+          <option value="tr">Türkçe</option>
+          <option value="zh">中文</option>
+        </select>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <aside class="botia-ios-install" hidden="hidden"><span>لتثبيت BOTIA، اضغط على «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية».</span><button type="button">إغلاق</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/pages/animal.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/pages/animal.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/pages/animal.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/pages/animal.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/pages/animal.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/pages/animal.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/pages/animal.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/pages/animal.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/pages/animal.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/pages/animal.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/pages/animal.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/pages/animal.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/pages/animal.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/pages/animal.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main id="main-content">
+
+    <!-- ==================================================
+         HERO
+         ================================================== -->
+
+    <section class="animal-hero">
+
+      <div class="animal-wrap animal-hero-grid">
+
+        <div class="animal-hero-copy">
+
+          <h1 id="title">أصل حيواني</h1>
+
+          <p class="subtitle" id="subtitle">ما يقوله الملصق. وما لا يقوله.</p>
+
+          <p class="description" id="intro">بعض المكونات تأتي من الحيوانات. وبعضها قد يأتي من الحيوانات. وبعضها له أسماء تقنية لا تبيّن مصدره. تقرأ BOTIA الملصق وتعرض ما تجده. ثم تقرر أنت.</p>
+
+        </div>
+
+
+        <div class="animal-icon-stage" aria-hidden="true">
+
+          <img class="animal-main-icon" src="/botia/assets/animal_capa.png" alt="" fetchpriority="high">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         WHY THIS MATTERS
+         ================================================== -->
+
+    <section class="animal-statement">
+
+      <div class="animal-wrap">
+
+        <div class="animal-statement-box">
+
+          <h2 id="why_title">لماذا يهم هذا الأمر</h2>
+
+          <p id="why_body">يتجنب الناس المنتجات الحيوانية لأسباب مختلفة: أخلاقية أو دينية أو غذائية أو حسب اختيارهم الشخصي. ولا يساعد الملصق دائماً. فقد يكون المكوّن من أصل حيواني ويظهر على شكل رمز. أو قد يظهر باسم كيميائي. أو قد يظهر ببساطة باسم 'منكّه طبيعي'. توضح BOTIA ذلك.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         HOW BOTIA READS ANIMAL ORIGIN
+         ================================================== -->
+
+    <section class="animal-section animal-section-alt">
+
+      <div class="animal-wrap">
+
+        <div class="animal-section-head">
+
+          <h2 id="how_title">كيف تقرأ BOTIA أصل الحيوان</h2>
+
+        </div>
+
+
+        <div class="animal-origin-grid">
+
+          <!-- CONFIRMED -->
+
+          <article class="animal-origin-card confirmed">
+
+            <h3 id="confirmed_label">🐾 أصل حيواني مؤكد</h3>
+
+            <p id="how_confirmed">بعض المكونات تأتي دائماً من الحيوانات. مثل: الجيلاتين، والقرمزي (E120)، والشيلاك (E904)، وشمع العسل، واللاكتوز، والكازين، ومصل اللبن، والعسل. عندما تجدها BOTIA، فلا يوجد شك.</p>
+
+            <div class="related-grid">
+
+              <a href="/ar/ingredients/gelatine.html" id="link_gelatine">جيلاتين</a>
+
+              <a href="/ar/ingredients/carmine.html" id="link_carmine">كارمين (E120)</a>
+
+              <a href="/ar/ingredients/shellac.html" id="link_shellac">شيلاك (E904)</a>
+
+            </div>
+
+          </article>
+
+
+          <!-- AMBIGUOUS -->
+
+          <article class="animal-origin-card ambiguous">
+
+            <h3 id="ambiguous_label">❓ قد يكون من أصل حيواني</h3>
+
+            <p id="how_ambiguous">يمكن أن تأتي مكونات أخرى من الحيوانات أو النباتات. وهذا يعتمد على الشركة المصنّعة. مثل: E471 وE472 والليسيثينات (E322) والغليسرول (E422) والإنزيمات والمنكّهات الطبيعية. لا يبيّن الملصق مصدرها. الشركة المصنّعة وحدها تعرف ذلك.</p>
+
+            <div class="related-grid">
+
+              <a href="/ar/ingredients/e471.html" id="link_e471">E471</a>
+
+              <a href="/ar/ingredients/e472.html" id="link_e472">E472</a>
+
+              <a href="/ar/ingredients/lecithins.html" id="link_lecithins">ليسيثينات (E322)</a>
+
+              <a href="/ar/ingredients/glycerol.html" id="link_glycerol">جلسرين (E422)</a>
+
+              <a href="/ar/ingredients/enzymes.html" id="link_enzymes">الإنزيمات الغذائية</a>
+
+              <a href="/ar/ingredients/natural_flavourings.html" id="link_natural_flavourings">النكهات الطبيعية</a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         VEGAN LABELS
+         ================================================== -->
+
+    <section class="animal-section">
+
+      <div class="animal-wrap">
+
+        <div class="animal-vegan-box">
+
+          <h2 id="vegan_title">ماذا عن ملصقات "نباتي"؟</h2>
+
+          <p id="vegan_body">في الاتحاد الأوروبي، يجب ألا يضللك وصف 'نباتي' على الملصق. وينص قانون الاتحاد الأوروبي على ذلك (اللائحة 1169/2011، المادتان 7 و36). تشرح BOTIA المكونات المكتوبة على الملصق. ولا تتحقق مما إذا كان المنتج يستوفي معيار شهادة نباتية.</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         CAN / CANNOT
+         ================================================== -->
+
+    <section class="animal-section animal-section-alt">
+
+      <div class="animal-wrap animal-can-grid">
+
+        <article class="animal-can-card can">
+
+          <h2 id="can_title">يمكن لـ BOTIA</h2>
+
+          <ul>
+
+            <li id="can_1">العثور على المكونات المعروفة بأنها من أصل حيواني.</li>
+
+            <li id="can_2">تحديد المكونات التي قد تكون من أصل حيواني عندما لا يبيّن الملصق مصدرها.</li>
+
+            <li id="can_3">إظهار ما يتركه الملصق غامضًا.</li>
+
+          </ul>
+
+        </article>
+
+
+        <article class="animal-can-card cannot">
+
+          <h2 id="cannot_title">لا يمكن لـ BOTIA</h2>
+
+          <ul>
+
+            <li id="cannot_1">اليُرجى التحقق من أن المنتج نباتي أو نباتي صرف.</li>
+
+            <li id="cannot_2">تأكيد المصدر الدقيق للمكونات غير الواضحة. الشركة المصنّعة وحدها تستطيع ذلك.</li>
+
+            <li id="cannot_3">العثور على المواد المساعدة في التصنيع ذات الأصل الحيواني التي لا تظهر على الملصق. هذه المواد تُستخدم أثناء صنع الطعام.</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         CLOSING
+         ================================================== -->
+
+    <section class="animal-closing">
+
+      <div class="animal-wrap">
+
+        <div class="animal-closing-box">
+
+          <p class="animal-closing-claim" id="closing">تقرأ BOTIA ما هو مكتوب على الملصق. إذا أردت التأكد، فاسأل الشركة المصنّعة. أو ابحث عن شعار نباتي معتمد.</p>
+
+          <p class="source-links">
+
+            <span id="sources-label">المصادر:</span>
+
+            <a href="https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng" target="_blank" rel="noopener">
+              EU Regulation 1169/2011, Articles 7 and 36
+            </a>
+
+            ·
+
+            <a href="https://www.fao.org/fao-who-codexalimentarius/en/" target="_blank" rel="noopener">
+              Codex Alimentarius
+            </a>
+
+          </p>
+
+          <a class="cta-button" href="/ar/" id="back-to-botia">العودة إلى BOTIA</a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  <p class="botia-app-invite">تقرأ BOTIA ملصقات الأغذية. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=ar">نزّل تطبيق أندرويد من Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">الشركة</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">الاتصال</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/ar/help.html">المساعدة والأسئلة الشائعة</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">قانوني</h4>
+      <p class="footer-text"><a href="/ar/privacy.html">سياسة الخصوصية</a></p>
+      <p class="footer-text"><a href="/ar/legal.html">إشعار قانوني</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">جرّب BOTIA</h4>
+      <p class="footer-text"><a href="/ar/try.html">جرّب BOTIA</a></p>
+      <p class="footer-text">صوّر الملصق. اكتشف ما لا يقوله.</p>
+    </div></div><div class="footer-bottom">
+      <p>لا تحل BOTIA محل الجهات الرسمية للصحة والغذاء. مثل WHO وEFSA والمفوضية الأوروبية وFDA. ولا تحل محل الدراسات العلمية. تحول BOTIA الأدلة العلمية المعقدة عن الغذاء إلى معلومات بسيطة. يمكنك استخدامها عند قراءة الملصق.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+
+  <!-- Footer común, fuera de cualquier contenedor estrecho -->
+
+  <script defer src="/botia/assets/js/i18n-loader.js?v=20260817-1444"></script>
+
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+
+
+</body></html>

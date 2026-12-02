@@ -1,0 +1,37 @@
+{
+  "name": "Colágeno",
+  "title": "Colágeno",
+  "description": "El colágeno es una proteína del tejido conectivo animal a partir de la cual se obtiene la gelatina por hidrólisis parcial. Durante la digestión se rompe en aminoácidos y pequeños péptidos.",
+  "what_is": "El colágeno es la principal proteína del tejido conjuntivo animal. Da estructura a este tejido. Se encuentra en la piel, los huesos, los cartílagos y los tendones. La gelatina se fabrica mediante la hidrólisis parcial del colágeno (su descomposición con agua).",
+  "why_botia": "El colágeno es la proteína del tejido conjuntivo animal: piel, huesos y cartílagos. Es la materia prima de la gelatina. La gelatina se fabrica mediante la hidrólisis parcial del colágeno. Al comerlo, el colágeno no llega intacto a la piel ni a las articulaciones. Se descompone durante la digestión. Se convierte en aminoácidos y pequeños péptidos (fragmentos cortos de proteína). Algunos pasan a la sangre. Además, la etiqueta no siempre nombra la especie animal.",
+  "can_1": "Encontrar colágeno, péptidos de colágeno y colágeno hidrolizado. Encontrar también palabras claras sobre su origen: bovino, porcino, pescado o ave.",
+  "can_2": "Explicar la relación entre el colágeno y la gelatina. Identificar el origen animal cuando la etiqueta nombra la especie.",
+  "cannot_1": "Identificar la especie animal cuando la etiqueta solo dice “colágeno”.",
+  "cannot_2": "Indicar si un producto con colágeno tendrá un efecto concreto. Es decir, un efecto en la piel, las articulaciones u otros tejidos. El nombre del ingrediente por sí solo no puede mostrarlo.",
+  "sources": [
+    {
+      "label": "Reglamento UE 853/2004 — Sección XV: colágeno destinado a alimentación",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/853/2026-05-07/eng"
+    },
+    {
+      "label": "JECFA — Especificación de gelatina: hidrólisis parcial del colágeno",
+      "url": "https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-171.pdf"
+    },
+    {
+      "label": "Absorción humana de aminoácidos y péptidos derivados del colágeno — PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39149544/"
+    }
+  ],
+  "e_code": null,
+  "module_icon": "animal.png",
+  "layers": [
+    "animal",
+    "muslim",
+    "texture"
+  ],
+  "aliases": "collagen, hydrolysed collagen, hydrolyzed collagen, collagen hydrolysate, collagen peptides, bovine collagen, beef collagen, porcine collagen, pork collagen, fish collagen, marine collagen, chicken collagen, poultry collagen",
+  "robot_answers": [
+    "Porque la apariencia del producto o una alegación frontal no cambia el origen del ingrediente. El colágeno procede de tejido animal; si figura en la lista, contradice una alegación vegana y conviene revisar la etiqueta completa.",
+    "Sí. El colágeno puede proceder de tejidos porcinos, bovinos, marinos o de otros animales. Si la especie no se declara, la etiqueta por sí sola no confirma el origen; hace falta información del fabricante o una certificación aplicable."
+  ]
+}

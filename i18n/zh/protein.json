@@ -1,0 +1,36 @@
+{
+  "name": "蛋白质",
+  "e_code": "",
+  "module_icon": "protein.png",
+  "aliases": "",
+  "what_is_title": "这是什么",
+  "what_is": "蛋白质是由氨基酸构成的营养素。食物可能含有非常不同的数量和氨基酸组合。",
+  "why_botia_title": "BOTIA 为何标记它",
+  "why_botia": "营养表会告诉你蛋白质的数量，但不会告诉你氨基酸的组成，也不会告诉你蛋白质的质量。BOTIA将这个数量与官方规则和证据分开。这些规则和证据为这个数字提供背景。",
+  "can_title": "BOTIA 可以",
+  "can_1": "读取营养标签上写出的蛋白质数值，保留单位和基准。",
+  "can_2": "将标签数值与适用的官方规则关联，也与有文件记录的证据关联。",
+  "cannot_title": "BOTIA 不能",
+  "cannot_1": "说明其中氨基酸的组成及蛋白质的质量。仅凭标签上的蛋白质数值无法知道。",
+  "cannot_2": "告诉你一个人需要多少蛋白质。营养标签没有说明。",
+  "cannot_3": "将缺失的蛋白质数值视为零。缺失是指标签上没有写出。",
+  "sources_title": "来源",
+  "back-button": "← 返回",
+  "title": "蛋白质",
+  "description": "蛋白质是由氨基酸构成的营养素。食物可能含有非常不同的数量和氨基酸组合。",
+  "layers": [],
+  "sources": [
+    {
+      "label": "Codex — CXG 2-1985 Guidelines on Nutrition Labelling",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXG+2-1985%2FCXG_002e.pdf"
+    },
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "FDA — Daily Value on the Nutrition and Supplement Facts Labels",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+    }
+  ]
+}

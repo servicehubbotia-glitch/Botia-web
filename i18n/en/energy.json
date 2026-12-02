@@ -1,0 +1,46 @@
+{
+  "name": "Energy",
+  "e_code": "",
+  "module_icon": "energy.png",
+  "aliases": "kilojoules, kilocalories, Calories",
+  "what_is_title": "What it is",
+  "what_is": "Energy is the amount of energy a food provides. Nutrition labels usually express it in kilojoules, kilocalories or both.",
+  "why_botia_title": "Why BOTIA flags it",
+  "why_botia": "The energy figure tells you the total amount declared, but not how that energy is distributed between fat, carbohydrate, protein or other energy-providing components. BOTIA keeps the declared value separate from the regulatory calculation rules and evidence used to interpret it.",
+  "can_title": "BOTIA CAN",
+  "can_1": "Read the energy value declared on the nutrition label and preserve its unit and basis.",
+  "can_2": "Keep kilojoules and kilocalories separate when both are declared.",
+  "can_3": "Connect the declared value with the applicable regulatory information and documented evidence where relevant.",
+  "cannot_title": "BOTIA CANNOT",
+  "cannot_1": "Determine the complete nutrient composition of a food from its energy value alone.",
+  "cannot_2": "Determine an individual's energy requirement from the nutrition label.",
+  "cannot_3": "Treat an undeclared energy value as zero.",
+  "sources_title": "Sources",
+  "back-button": "← Back",
+  "title": "Energy",
+  "description": "Energy is the amount of energy a food provides. Nutrition labels usually express it in kilojoules, kilocalories or both.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "Health Canada — Nutrition Labelling: Table of Daily Values",
+      "url": "https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html"
+    },
+    {
+      "label": "China NHC — GB 28050-2025 nutrition labelling",
+      "url": "https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml"
+    }
+  ],
+  "robot_answers": [
+    "Because energy is calculated from several components under market-specific calculation and rounding rules. The carbohydrate figure alone is not enough to reconstruct the label's calories exactly.",
+    "Because front-of-pack labelling systems and their thresholds vary by country. The same figure can trigger a warning in one market and not in another.",
+    "Because \"0\" can be a rounded value, not a complete absence of energy. A small amount per portion may fall below the threshold that the labelling system requires to be declared."
+  ]
+}

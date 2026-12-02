@@ -1,0 +1,841 @@
+/* ============================================
+   BOTIA PAGES — Estilos para páginas informativas
+   ============================================ */
+
+/* --- Secciones generales --- */
+.page-section {
+  margin-bottom: 16px;
+  padding: 17px;
+  border-radius: 18px;
+  background: var(--botia-surface-card, rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(190, 122, 72, 0.20);
+}
+
+.page-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: var(--botia-accent, #e6a06b);
+  border-bottom: 1px solid rgba(230, 160, 107, 0.32);
+  padding-bottom: 8px;
+}
+
+.page-section h3 {
+  font-size: 1.15rem;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: var(--botia-accent, #e6a06b);
+}
+
+.page-section p,
+.page-section li {
+  color: var(--botia-text, #f2e4dc);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.page-section ul {
+  padding-left: 24px;
+}
+
+.page-section li {
+  margin-bottom: 6px;
+}
+
+/* --- Badges --- */
+.badge {
+  display: inline-block;
+  padding: 2px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-right: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-halal     { background: #1e7a4a; color: #fff; }
+.badge-haram     { background: #a0302a; color: #fff; }
+.badge-mashbooh  { background: var(--botia-badge-mashbooh, #b8860b); color: var(--botia-on-mashbooh, #1a0d0d); }
+.badge-risk      { background: #8b3a3a; color: #fff; }
+.badge-plant     { background: #2a6b5a; color: #fff; }
+.badge-animal    { background: #7a4a2a; color: #fff; }
+.badge-synthetic { background: #4a4a6a; color: #fff; }
+.badge-alcohol   { background: #6a2a3a; color: #fff; }
+.badge-allergen  { background: #8a3a2a; color: #fff; }
+
+/* --- Tablas --- */
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(190, 122, 72, 0.2);
+  vertical-align: top;
+}
+
+th {
+  background: rgba(190, 122, 72, 0.15);
+  color: var(--botia-accent, #e6a06b);
+  font-weight: 700;
+}
+
+td {
+  color: var(--botia-text, #f2e4dc);
+}
+
+/* --- Related Pages --- */
+.related-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.related-grid a {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 8px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(190, 122, 72, 0.3);
+  color: var(--botia-text-soft, #ffd8bd);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.related-grid a:hover {
+  background: rgba(190, 122, 72, 0.2);
+  border-color: var(--botia-accent, #e6a06b);
+  color: #ffffff;
+}
+
+/* --- Disclaimer --- */
+.page-disclaimer {
+  font-size: 0.85rem;
+  color: var(--botia-text-muted, #c0a08c);
+  opacity: 1;
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(190, 122, 72, 0.2);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* --- Clases genéricas para páginas --- */
+.section { margin-bottom: 16px; }
+.section-title { font-size: 1.3rem; color: var(--botia-accent, #e6a06b); margin-bottom: 6px; }
+.section-intro { color: var(--botia-text, #f2e4dc); line-height: 1.7; }
+
+.how-box {
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  padding: 17px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(190,122,72,0.20);
+}
+.how-box h4 { color: var(--botia-text-soft, #ffd8bd); margin-bottom: 8px; }
+.how-box p { color: var(--botia-text, #f2e4dc); line-height: 1.7; }
+
+.can-cannot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0;
+}
+.can-box, .cannot-box {
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(190,122,72,0.20);
+}
+.can-box h4, .cannot-box h4 { margin-bottom: 10px; color: var(--botia-text-soft, #ffd8bd); }
+.can-box li, .cannot-box li { color: var(--botia-text, #f2e4dc); margin-bottom: 6px; }
+
+.closing-claim { font-size: 1.1rem; color: var(--botia-text-soft, #ffd8bd); margin-bottom: 12px; }
+.cta-button {
+  display: inline-block;
+  background: rgba(190,122,72,0.20);
+  color: var(--botia-text-soft, #ffd8bd);
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: 1px solid rgba(190,122,72,0.40);
+  margin-top: 16px;
+}
+.cta-button:hover { background: rgba(190,122,72,0.35); }
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  table {
+    font-size: 0.875rem;
+  }
+
+  th, td {
+    padding: 8px 10px;
+  }
+
+  .related-grid a {
+    font-size: 0.8rem;
+    padding: 6px 14px;
+  }
+
+  .page-section h2 {
+    font-size: 1.2rem;
+  }
+
+  .page-section h3 {
+    font-size: 1rem;
+  }
+
+  .badge {
+    font-size: 0.8rem;
+    padding: 1px 10px;
+  }
+
+  .can-cannot { grid-template-columns: 1fr; }
+}
+
+/* Clickable evidence-layer badges and RTL corrections. */
+a.layer-badge {
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+a.layer-badge:hover,
+a.layer-badge:focus-visible {
+  filter: none;
+  transform: translateY(-1px);
+  border-color: var(--botia-accent, #e6a06b);
+}
+body[dir="rtl"] .section,
+body[dir="rtl"] .can-box,
+body[dir="rtl"] .cannot-box {
+  text-align: right;
+}
+body[dir="rtl"] .can-box li,
+body[dir="rtl"] .cannot-box li {
+  padding-right: 20px;
+  padding-left: 0;
+}
+body[dir="rtl"] .can-box li::before,
+body[dir="rtl"] .cannot-box li::before {
+  right: 0;
+  left: auto;
+}
+
+/* ============================================
+   BOTIA — ICONOS TEMÁTICOS 144 × 144
+   Todos con la misma importancia visual
+   ============================================ */
+
+.hero img,
+.hero-logo,
+#module_icon,
+.module-card img,
+.evidence-card img {
+    width: 144px !important;
+    height: 144px !important;
+    object-fit: contain !important;
+}
+
+/* BOTIA clickable ingredient trigger from Try/App */
+#header_trigger_container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.botia-header-trigger {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.botia-trigger-link {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(230, 160, 107, 0.48);
+  background: rgba(190, 122, 72, 0.16);
+  color: var(--botia-text-soft, #ffd8bd);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.botia-trigger-link:hover,
+.botia-trigger-link:focus-visible {
+  background: rgba(190, 122, 72, 0.30);
+  border-color: var(--botia-accent, #e6a06b);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+body[dir="rtl"] .botia-header-trigger {
+  direction: rtl;
+}
+
+/* BOTIA trigger context label */
+#header_trigger_container {
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.botia-trigger-caption {
+  color: var(--botia-accent, #e6a06b);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+body[dir="rtl"] .botia-trigger-caption {
+  text-align: center;
+}
+
+/* ============================================
+   BOTIA — PÁGINAS PRINCIPALES SIN ICONO HERO
+   ============================================ */
+
+body.botia-main-page .hero .hero-logo {
+  display: none !important;
+}
+
+body.botia-main-page .hero {
+  padding-top: 42px;
+  padding-bottom: 30px;
+}
+
+body.botia-main-page .hero h1 {
+  margin-top: 0;
+}
+
+body.botia-main-page .hero .subtitle {
+  margin-top: 8px;
+}
+
+/* BOTIA INFO PAGES — HERO LATERAL START */
+
+body.botia-info-page .landing {
+  max-width: 1180px;
+  width: calc(100% - 40px);
+  margin: 0 auto;
+  padding: 0;
+}
+
+body.botia-info-page {
+  color: var(--botia-text, #f2e4dc);
+
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+
+  background:
+    radial-gradient(
+      circle at 20% 5%,
+      rgba(100, 28, 35, .15),
+      transparent 34rem
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(138, 74, 37, .10),
+      transparent 30rem
+    ),
+    linear-gradient(
+      180deg,
+      var(--botia-bg-2),
+      var(--botia-bg) 50%,
+      var(--botia-bg)
+    );
+}
+
+
+/* HERO con el ancho visual de la landing */
+body.botia-info-page .hero {
+  width: 100%;
+  margin: 0;
+  transform: none;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    230px;
+
+  grid-template-areas:
+    "title icon"
+    "subtitle icon"
+    "description icon";
+
+  column-gap: 60px;
+
+  align-items: center;
+
+  padding: 74px 0 48px;
+
+  text-align: left;
+}
+
+
+/* ICONO — fijo, sin movimiento */
+body.botia-info-page .hero .hero-logo {
+  grid-area: icon;
+
+  width: 190px !important;
+  height: 190px !important;
+
+  margin: 0 !important;
+
+  display: block !important;
+
+  justify-self: center;
+  align-self: center;
+
+  object-fit: contain !important;
+
+  animation: none !important;
+  transform: none !important;
+
+  filter:
+    drop-shadow(
+      0 8px 20px
+      rgba(0, 0, 0, .40)
+    );
+}
+
+
+/* TÍTULO — MISMO TAMAÑO QUE LA LANDING */
+body.botia-info-page .hero h1 {
+  grid-area: title;
+
+  font-size:
+    clamp(
+      2.6rem,
+      5.8vw,
+      5.3rem
+    );
+
+  line-height: .95;
+
+  letter-spacing: -.055em;
+
+  font-weight: 800;
+
+  color: var(--botia-text, #f2e4dc);
+
+  margin: 0 0 18px;
+
+  text-align: left;
+}
+
+
+/* SUBTÍTULO */
+body.botia-info-page .hero .subtitle {
+  grid-area: subtitle;
+
+  font-size: 1.2rem;
+  line-height: 1.55;
+
+  font-weight: 600;
+
+  color: var(--botia-accent, #e6a06b);
+
+  margin: 0 0 10px;
+
+  text-align: left;
+}
+
+
+/* EXPLICACIÓN */
+body.botia-info-page .hero .description {
+  grid-area: description;
+
+  font-size: 1.08rem;
+  line-height: 1.75;
+
+  color: var(--botia-text-muted, #c0a08c);
+
+  margin: 0;
+
+  max-width: 720px;
+
+  text-align: left;
+}
+
+
+/* RTL */
+body[dir="rtl"].botia-info-page .hero {
+  grid-template-columns:
+    230px
+    minmax(0, 1fr);
+
+  grid-template-areas:
+    "icon title"
+    "icon subtitle"
+    "icon description";
+}
+
+body[dir="rtl"].botia-info-page .hero h1,
+body[dir="rtl"].botia-info-page .hero .subtitle,
+body[dir="rtl"].botia-info-page .hero .description {
+  text-align: right;
+}
+
+
+/* MÓVIL */
+@media (max-width: 700px) {
+
+  body.botia-info-page .hero {
+    width: calc(100vw - 32px);
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      112px;
+
+    column-gap: 18px;
+
+    padding: 46px 0 38px;
+  }
+
+  body.botia-info-page .hero .hero-logo {
+    width: 105px !important;
+    height: 105px !important;
+  }
+
+  body.botia-info-page .hero h1 {
+    font-size:
+      clamp(
+        2.4rem,
+        11vw,
+        4rem
+      );
+  }
+
+  body.botia-info-page .hero .subtitle {
+    font-size: 1.05rem;
+  }
+
+  body.botia-info-page .hero .description {
+    font-size: .98rem;
+    line-height: 1.65;
+  }
+
+  body[dir="rtl"].botia-info-page .hero {
+    grid-template-columns:
+      112px
+      minmax(0, 1fr);
+  }
+}
+
+/* BOTIA INFO PAGES — HERO LATERAL END */
+
+
+/* ============================================
+   BOTIA LAYER PAGES — COMPACT DESKTOP + MOBILE
+   Keep Nutrition unchanged.
+   ============================================ */
+
+body.botia-info-page:not([data-botia-module="nutrition"]) section[class$="-hero"],
+body.botia-info-page:not([data-botia-module="nutrition"]) section.hero {
+  padding-top: 40px !important;
+  padding-bottom: 30px !important;
+}
+
+body.botia-info-page:not([data-botia-module="nutrition"]) section[class$="-hero"] h1,
+body.botia-info-page:not([data-botia-module="nutrition"]) section.hero h1 {
+  font-size: clamp(2.35rem, 4.2vw, 3.9rem) !important;
+  line-height: 1 !important;
+  margin-bottom: 14px !important;
+}
+
+body.botia-info-page:not([data-botia-module="nutrition"]) [class$="-icon-stage"] {
+  min-height: 285px !important;
+}
+
+body.botia-info-page:not([data-botia-module="nutrition"]) [class$="-icon-stage"] .hero-logo,
+body.botia-info-page:not([data-botia-module="nutrition"]) section[class$="-hero"] .hero-logo,
+body.botia-info-page:not([data-botia-module="nutrition"]) section.hero .hero-logo {
+  width: min(210px, 64%) !important;
+  height: auto !important;
+}
+
+body.botia-info-page:not([data-botia-module="nutrition"]) section:not([class$="-hero"]):not(.hero) {
+  padding-top: 38px !important;
+  padding-bottom: 38px !important;
+}
+
+body.botia-info-page:not([data-botia-module="nutrition"]) section:not([class$="-hero"]):not(.hero) h2 {
+  font-size: clamp(1.65rem, 2.8vw, 2.45rem) !important;
+  line-height: 1.08 !important;
+}
+
+body.botia-info-page:not([data-botia-module="nutrition"]) article,
+body.botia-info-page:not([data-botia-module="nutrition"]) [class*="-card"],
+body.botia-info-page:not([data-botia-module="nutrition"]) [class*="-box"] {
+  min-height: 0 !important;
+}
+
+@media (max-width: 700px) {
+  body.botia-info-page:not([data-botia-module="nutrition"]) section[class$="-hero"],
+  body.botia-info-page:not([data-botia-module="nutrition"]) section.hero {
+    padding-top: 28px !important;
+    padding-bottom: 24px !important;
+  }
+
+  body.botia-info-page:not([data-botia-module="nutrition"]) section[class$="-hero"] h1,
+  body.botia-info-page:not([data-botia-module="nutrition"]) section.hero h1 {
+    font-size: clamp(2rem, 9vw, 3rem) !important;
+  }
+
+  body.botia-info-page:not([data-botia-module="nutrition"]) [class$="-icon-stage"] {
+    min-height: 210px !important;
+  }
+
+  body.botia-info-page:not([data-botia-module="nutrition"]) [class$="-icon-stage"] .hero-logo,
+  body.botia-info-page:not([data-botia-module="nutrition"]) section[class$="-hero"] .hero-logo,
+  body.botia-info-page:not([data-botia-module="nutrition"]) section.hero .hero-logo {
+    width: min(165px, 58%) !important;
+    height: auto !important;
+  }
+
+  body.botia-info-page:not([data-botia-module="nutrition"]) section:not([class$="-hero"]):not(.hero) {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+
+  body.botia-info-page:not([data-botia-module="nutrition"]) section:not([class$="-hero"]):not(.hero) h2 {
+    font-size: clamp(1.45rem, 7vw, 2rem) !important;
+  }
+}
+
+
+/* ============================================
+   BOTIA EVIDENCE PROFILE CARDS
+   Rich metadata from BOTIA Knowledge Base
+   ============================================ */
+
+.botia-evidence-button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.botia-evidence-dialog {
+  width: min(820px, calc(100% - 32px));
+  max-height: min(84vh, 820px);
+  padding: 0;
+  border: 1px solid rgba(230,160,107,.42);
+  border-radius: 20px;
+  background: var(--botia-surface);
+  color: var(--botia-text, #f2e4dc);
+  box-shadow: 0 24px 80px rgba(0,0,0,.62);
+  overflow: hidden;
+}
+
+.botia-evidence-dialog::backdrop {
+  background: rgba(0,0,0,.72);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.botia-evidence-panel {
+  max-height: min(84vh, 820px);
+  overflow-y: auto;
+  padding: 22px;
+  scrollbar-width: thin;
+  scrollbar-color: #a85f38 var(--botia-bg-2);
+}
+
+.botia-evidence-panel::-webkit-scrollbar { width: 10px; }
+.botia-evidence-panel::-webkit-scrollbar-track { background: var(--botia-bg-2); }
+.botia-evidence-panel::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg,#c77a49,#7b2f2f);
+  border: 2px solid var(--botia-bg-2);
+  border-radius: 999px;
+}
+
+.botia-evidence-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(190,122,72,.24);
+}
+
+.botia-evidence-card-header h2 {
+  margin: 0;
+  color: var(--botia-text-soft, #ffd8bd);
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+.botia-evidence-close {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(190,122,72,.42);
+  border-radius: 10px;
+  background: rgba(var(--botia-surface-2-rgb), .9);
+  color: var(--botia-accent, #e6a06b);
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.botia-evidence-study-list {
+  display: grid;
+  gap: 14px;
+}
+
+.botia-evidence-study-card {
+  position: relative;
+  padding: 18px;
+  border: 1px solid rgba(190,122,72,.28);
+  border-radius: 15px;
+  background:
+    linear-gradient(145deg,rgba(var(--botia-surface-2-rgb), .82),rgba(var(--botia-bg-rgb), .92));
+}
+
+.botia-evidence-study-card h3 {
+  margin: 0 0 8px;
+  color: var(--botia-text, #f2e4dc);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.botia-evidence-author {
+  margin: 0 0 7px;
+  color: var(--botia-accent, #e6a06b);
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.botia-evidence-meta,
+.botia-evidence-status {
+  margin: 0 0 7px;
+  color: var(--botia-text-muted);
+  font-size: .85rem;
+  line-height: 1.45;
+}
+
+.botia-evidence-description {
+  margin: 8px 0 0;
+  color: var(--botia-text-muted, #c0a08c);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.botia-evidence-source-link {
+  display: inline-flex;
+  margin-top: 12px;
+  padding: 7px 11px;
+  border: 1px solid rgba(230,160,107,.44);
+  border-radius: 9px;
+  background: rgba(190,122,72,.10);
+  color: var(--botia-accent, #e6a06b);
+  text-decoration: none;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.botia-evidence-source-link:hover,
+.botia-evidence-source-link:focus-visible {
+  background: rgba(190,122,72,.22);
+  border-color: rgba(230,160,107,.72);
+}
+
+@media (max-width:600px) {
+  .botia-evidence-dialog {
+    width: calc(100% - 18px);
+    max-height: 88vh;
+    border-radius: 16px;
+  }
+
+  .botia-evidence-panel {
+    max-height: 88vh;
+    padding: 14px;
+  }
+
+  .botia-evidence-card-header h2 {
+    font-size: 1.08rem;
+  }
+
+  .botia-evidence-study-card {
+    padding: 15px;
+  }
+}
+
+/* Phase 2.1 bridge over the embedded ingredient styles.
+   Remove per template only after its individual phase 2.3 migration.
+   Existing labels remain visible; badge icons belong to phase 2.2. */
+body .layer-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-sizing: border-box;
+  min-height: 28px;
+  max-width: 100%;
+  padding: 5px 12px;
+  margin: 4px;
+  border: 1px solid rgba(255, 255, 255, .45);
+  font-size: .85rem;
+  line-height: 1.35;
+  color: var(--botia-on-layer, #ffffff);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+body .layer-badge.layer-muslim { background: var(--botia-layer-muslim, #0e50a2); }
+body .layer-badge.layer-animal { background: var(--botia-layer-animal, #4a2a0a); }
+body .layer-badge.layer-woman { background: var(--botia-layer-woman, #6f2da8); }
+body .layer-badge.layer-sugar { background: var(--botia-layer-sugar, #604119); }
+body .layer-badge.layer-sweetener { background: var(--botia-layer-sweetener, #3f316e); }
+body .layer-badge.layer-texture { background: var(--botia-layer-texture, #3a5b40); }
+body .layer-badge.layer-flavour,
+body .layer-badge.layer-flavor { background: var(--botia-layer-flavour, #655803); }
+body .layer-badge.layer-enumbers { background: var(--botia-layer-enumbers, #3a3a3a); }
+
+body .aliases {
+  color: var(--botia-text-subtle, #929292);
+  font-size: .9rem;
+}
+
+body .sources-list a,
+body .source-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (forced-colors: active) {
+  body .layer-badge,
+  .badge,
+  .botia-trigger-link {
+    border-color: CanvasText;
+  }
+}

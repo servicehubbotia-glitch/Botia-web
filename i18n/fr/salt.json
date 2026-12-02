@@ -1,0 +1,38 @@
+{
+  "name": "Sel",
+  "e_code": "",
+  "module_icon": "salt_sodium.png",
+  "aliases": "équivalent sel",
+  "what_is_title": "Ce que c'est",
+  "what_is": "Le sel est du chlorure de sodium. Une étiquette nutritionnelle indique une valeur pour le sel. Parfois, cette valeur est « l'équivalent en sel ». C'est la quantité de sel qui correspond au sodium dans l'aliment. Cela dépend du système d'étiquetage.",
+  "why_botia_title": "Pourquoi BOTIA le signale",
+  "why_botia": "Le sel et le sodium sont étroitement liés. Mais ce n'est pas le même champ sur l'étiquette. BOTIA garde la valeur exactement comme l'indique l'étiquette. Il relie ensuite cette valeur à la définition officielle de ce marché. Il la relie aussi aux données scientifiques de ce marché.",
+  "can_title": "BOTIA PEUT",
+  "can_1": "Lire la valeur du sel indiquée sur l'étiquette nutritionnelle. Garder son unité et sa base.",
+  "can_2": "Garder la valeur du sel de l'étiquette séparée de sa valeur de sodium.",
+  "can_3": "Relier la valeur de l'étiquette aux informations officielles applicables. La relier aussi aux données scientifiques documentées.",
+  "cannot_title": "BOTIA NE PEUT PAS",
+  "cannot_1": "Dire quelle part du sodium vient du sel ajouté.",
+  "cannot_2": "Considérer le sel et le sodium comme identiques. Pour passer de l'un à l'autre, il faut appliquer la bonne conversion. Il faut aussi dire quelle conversion a été utilisée.",
+  "cannot_3": "Dire de quelle quantité de sodium ou de sel une personne a besoin. L'étiquette nutritionnelle ne le montre pas.",
+  "cannot_4": "Compter le sel comme zéro lorsque l'étiquette ne l'indique pas.",
+  "sources_title": "Sources",
+  "back-button": "← Retour",
+  "title": "Sel",
+  "description": "Le sel est du chlorure de sodium. Sur une étiquette nutritionnelle, la valeur de sel déclarée peut aussi représenter l'équivalent sel du sodium présent dans l'aliment, selon le système d'étiquetage.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "WHO — Sodium reduction",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+    },
+    {
+      "label": "FDA — Daily Value on the Nutrition and Supplement Facts Labels",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels"
+    }
+  ]
+}

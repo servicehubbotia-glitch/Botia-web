@@ -1,0 +1,40 @@
+{
+  "name": "Total sugars",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "sugars",
+  "what_is_title": "What it is",
+  "what_is": "Total sugars is the combined amount of sugars present in a food, including sugars naturally present in ingredients and sugars added during processing.",
+  "why_botia_title": "Why BOTIA flags it",
+  "why_botia": "The total sugars figure does not show where those sugars came from. BOTIA keeps the declared total separate from added sugars, free sugars and the ingredients that may contribute to it.",
+  "can_title": "BOTIA CAN",
+  "can_1": "Read the total sugars value declared on the nutrition label and preserve its unit and basis.",
+  "can_2": "Keep total sugars separate from added sugars and other sugar-related fields when they are declared.",
+  "can_3": "Connect the declared value with the applicable regulatory information and documented evidence.",
+  "cannot_title": "BOTIA CANNOT",
+  "cannot_1": "Determine how much of the total sugars was added during processing unless the label declares that separately.",
+  "cannot_2": "Calculate free sugars from the total sugars value.",
+  "cannot_3": "Determine how much sugar comes from each individual ingredient.",
+  "cannot_4": "Treat an undeclared total sugars value as zero.",
+  "sources_title": "Sources",
+  "back-button": "← Back",
+  "title": "Total sugars",
+  "description": "Total sugars is the combined amount of sugars present in a food, including sugars naturally present in ingredients and sugars added during processing.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

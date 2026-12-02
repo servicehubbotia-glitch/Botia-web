@@ -1,0 +1,42 @@
+{
+  "name": "Fibre",
+  "e_code": "",
+  "module_icon": "fibre.png",
+  "aliases": "dietary fibre, dietary fiber",
+  "what_is_title": "What it is",
+  "what_is": "Fibre is carbohydrate that is not digested or absorbed in the small intestine. Different types of fibre behave differently in the digestive system.",
+  "why_botia_title": "Why BOTIA flags it",
+  "why_botia": "The fibre value on a nutrition label depends on how fibre is defined and declared in that market. BOTIA keeps the declared value separate from the regulatory definition and evidence used to interpret it.",
+  "can_title": "BOTIA CAN",
+  "can_1": "Read the fibre value when it is declared on the nutrition label and preserve its unit and basis.",
+  "can_2": "Keep fibre separate from carbohydrate when the applicable labelling system declares them separately.",
+  "can_3": "Connect the declared value with the applicable regulatory information and documented evidence.",
+  "cannot_title": "BOTIA CANNOT",
+  "cannot_1": "Determine the proportions of soluble and insoluble fibre unless the label declares them separately.",
+  "cannot_2": "Assume fibre values from different markets are directly comparable without checking the applicable definition.",
+  "cannot_3": "Determine an individual's fibre requirement from the nutrition label.",
+  "cannot_4": "Treat an undeclared fibre value as zero.",
+  "sources_title": "Sources",
+  "back-button": "← Back",
+  "title": "Fibre",
+  "description": "Fibre is carbohydrate that is not digested or absorbed in the small intestine. Different types of fibre behave differently in the digestive system.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "FDA — Questions and Answers on Dietary Fiber",
+      "url": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-dietary-fiber"
+    },
+    {
+      "label": "WHO — Carbohydrate intake for adults and children (2023)",
+      "url": "https://www.who.int/publications/i/item/9789240073593"
+    }
+  ],
+  "robot_answers": [
+    "Because \"net carbs\" is a different calculation from the official carbohydrate figure in the table. Some formulas subtract fibre because it is not digested and absorbed like other carbohydrates, while the label retains the figure defined by the country's regulations.",
+    "Because the regulatory definition of fibre and how it is declared vary between markets. That is why two labels can show fibre differently without either necessarily being wrong."
+  ]
+}

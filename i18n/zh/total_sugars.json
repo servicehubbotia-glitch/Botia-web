@@ -1,0 +1,40 @@
+{
+  "name": "总糖",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "糖",
+  "what_is_title": "这是什么",
+  "what_is": "总糖是食物中所有糖的总和，包括配料中天然存在的糖和食品制作时添加的糖。",
+  "why_botia_title": "BOTIA 为何标记它",
+  "why_botia": "这个数值不显示这些糖来自哪里。BOTIA将标签上的总量与三类信息分开：添加糖、游离糖和可能增加糖分的成分。",
+  "can_title": "BOTIA 可以",
+  "can_1": "读取营养标签上写出的总糖数值，保留单位和基准。",
+  "can_2": "将总糖与添加糖分开，对标签上的其他糖数值也这样做。",
+  "can_3": "将标签数值与两类信息关联：一类是适用规则的信息，另一类是有文件记录的证据。",
+  "cannot_title": "BOTIA 不能",
+  "cannot_1": "说明制作食品时添加了多少糖。标签必须单独说明。",
+  "cannot_2": "从总糖数值计算游离糖。",
+  "cannot_3": "说明每种成分带来了多少糖。",
+  "cannot_4": "将缺失的总糖数值视为零。",
+  "sources_title": "来源",
+  "back-button": "← 返回",
+  "title": "总糖",
+  "description": "总糖是食物中糖的合计数量，包括配料中天然存在的糖和加工过程中添加的糖。",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

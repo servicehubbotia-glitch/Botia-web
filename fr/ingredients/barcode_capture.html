@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr" data-botia-lang="fr" data-botia-path="/ingredients/barcode_capture.html" dir="ltr"><head>
+<meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BOTIA — Lire le code-barres</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/botia_jar_512.png" type="image/png">
+<style>
+:root{--bg:var(--botia-bg-2);--panel:var(--botia-surface);--panel2:var(--botia-surface-2);--text:var(--botia-text);--muted:var(--botia-text-muted);--soft:var(--botia-text-muted);--accent:var(--botia-accent);--accent2:var(--botia-text-soft);--line:rgba(190,122,72,.28);--lineStrong:rgba(230,160,107,.56);--ok:var(--botia-text-soft)}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}body{min-height:100vh;background:radial-gradient(circle at 50% -10%,rgba(160,48,42,.16),transparent 42%),var(--bg)}button,input{font:inherit}.brand{display:flex;justify-content:center;align-items:center;gap:8px;padding:16px 0 10px;border-bottom:1px solid var(--line)}.brand img{width:22px;height:22px}.brand span{font-size:.78rem;color:var(--soft);letter-spacing:.06em}.brand b{color:var(--accent)}.wrap{max-width:620px;margin:auto;padding:28px 20px 42px}.eyebrow{color:var(--accent);font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}h1{font-size:1.8rem;margin:0 0 10px}.lead{color:var(--muted);line-height:1.6;margin:0 0 22px}.camera-card,.manual-card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}.viewer{position:relative;overflow:hidden;border-radius:14px;background:var(--botia-bg);aspect-ratio:4/3;border:1px solid var(--line)}video{width:100%;height:100%;object-fit:cover;display:block}.frame{position:absolute;left:8%;right:8%;top:36%;height:28%;border:2px solid var(--accent);border-radius:12px;box-shadow:0 0 0 999px rgba(0,0,0,.35);pointer-events:none}.frame:after{content:"";position:absolute;left:6%;right:6%;top:50%;height:2px;background:linear-gradient(90deg,transparent,var(--accent2),transparent);box-shadow:0 0 8px rgba(255,216,189,.5)}.camera-state{color:var(--muted);font-size:.84rem;line-height:1.45;margin:12px 2px 0}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.btn{appearance:none;border-radius:12px;padding:12px 14px;font-weight:750;cursor:pointer}.btn-primary{border:1px solid var(--lineStrong);background:rgba(190,122,72,.16);color:var(--accent2)}.btn-secondary{border:1px solid var(--line);background:transparent;color:var(--muted)}.btn:focus-visible,input:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}.manual-card h2{font-size:1rem;margin:0 0 8px}.manual-help,.privacy{color:var(--muted);font-size:.84rem;line-height:1.5;margin:0 0 12px}.manual-row{display:grid;grid-template-columns:1fr auto;gap:10px}.manual-row input{min-width:0;border:1px solid var(--lineStrong);border-radius:12px;background:var(--botia-bg-2);color:var(--text);padding:12px 13px;font-variant-numeric:tabular-nums;letter-spacing:.05em}.status{min-height:1.4em;margin:12px 0 0;color:var(--muted);font-size:.84rem;line-height:1.45}.status.error{color:var(--botia-error)}.status.success{color:var(--ok)}.detected{display:none;margin-top:12px;padding:12px;border:1px solid var(--lineStrong);border-radius:12px;background:rgba(230,160,107,.07)}.detected.show{display:block}.detected-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--soft);font-weight:800}.detected-code{font-size:1.1rem;color:var(--accent2);font-weight:800;letter-spacing:.05em;margin-top:4px}.detected-type{color:var(--muted);font-size:.78rem;margin-top:3px}.privacy{margin:18px 2px 0;padding-left:12px;border-left:3px solid var(--accent)}input[type=file]{display:none}@media(max-width:480px){.manual-row{grid-template-columns:1fr}.actions{grid-template-columns:1fr}.wrap{padding-left:16px;padding-right:16px}}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta name="description" content="Placez le code-barres dans le cadre. BOTIA lit le code sur votre appareil. Il renvoie ensuite le code au résultat d'où vous venez."><meta property="og:title" content="BOTIA — Lire le code-barres"><meta property="og:description" content="Placez le code-barres dans le cadre. BOTIA lit le code sur votre appareil. Il renvoie ensuite le code au résultat d'où vous venez."><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://www.botia-safefood.com/fr/ingredients/barcode_capture.html"><link rel="canonical" href="https://www.botia-safefood.com/fr/ingredients/barcode_capture.html"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/ingredients/barcode_capture.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/ingredients/barcode_capture.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/ingredients/barcode_capture.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/ingredients/barcode_capture.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/ingredients/barcode_capture.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/ingredients/barcode_capture.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/ingredients/barcode_capture.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/ingredients/barcode_capture.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/ingredients/barcode_capture.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/ingredients/barcode_capture.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/ingredients/barcode_capture.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/ingredients/barcode_capture.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/ingredients/barcode_capture.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/ingredients/barcode_capture.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/ingredients/barcode_capture.html"><link rel="manifest" href="/fr/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="barcode_capture">
+<div class="brand"><img src="/botia_jar_512.png" alt=""><span><b>BOTIA</b> · botia-safefood.com</span></div>
+<aside class="botia-ios-install" hidden="hidden"><span>Installez BOTIA : touchez « Partager », puis « Sur l’écran d’accueil ».</span><button type="button">Fermer</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/ingredients/barcode_capture.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/ingredients/barcode_capture.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/ingredients/barcode_capture.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/ingredients/barcode_capture.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/ingredients/barcode_capture.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/ingredients/barcode_capture.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/ingredients/barcode_capture.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/ingredients/barcode_capture.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/ingredients/barcode_capture.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/ingredients/barcode_capture.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/ingredients/barcode_capture.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/ingredients/barcode_capture.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/ingredients/barcode_capture.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/ingredients/barcode_capture.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main class="wrap">
+  <div class="eyebrow" id="eyebrow">Identifier le produit</div>
+  <h1 id="title">Lire le code-barres</h1>
+  <p class="lead" id="lead">Placez le code-barres dans le cadre. BOTIA lit le code sur votre appareil. Il renvoie ensuite le code au résultat d'où vous venez.</p>
+
+  <section class="camera-card" aria-labelledby="title">
+    <div class="viewer">
+      <video id="video" playsinline="" muted=""></video>
+      <div class="frame" aria-hidden="true"></div>
+    </div>
+    <p class="camera-state" id="camera_state">Préparation de la caméra…</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="photo_btn" type="button">Utiliser une photo</button>
+      <button class="btn btn-secondary" id="cancel_btn" type="button">Annuler</button>
+    </div>
+    <input id="photo_input" type="file" accept="image/*">
+    <div class="detected" id="detected_box" aria-live="polite">
+      <div class="detected-label" id="detected_label">Code-barres lu</div>
+      <div class="detected-code" id="detected_code"></div>
+      <div class="detected-type" id="detected_type"></div>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+  </section>
+
+  <section class="manual-card">
+    <h2 id="manual_title">Saisissez le code vous-même</h2>
+    <p class="manual-help" id="manual_help">Vous pouvez saisir les chiffres imprimés sous le code-barres. BOTIA vérifie que le numéro est correct avant de l'accepter.</p>
+    <div class="manual-row">
+      <input id="manual_input" type="text" inputmode="numeric" autocomplete="off" maxlength="14" aria-label="Barcode digits">
+      <button class="btn btn-primary" id="manual_btn" type="button">Utiliser le code</button>
+    </div>
+  </section>
+
+  <p class="privacy" id="privacy_note">Cette page n'envoie pas l'image de la caméra. Elle renvoie uniquement le numéro du code-barres après l'avoir vérifié.</p>
+<p class="botia-app-invite">BOTIA lit les étiquettes alimentaires. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=fr">Téléchargez l’application Android sur Google Play.</a></p></main>
+<script>
+(() => {
+  const lang = BotiaRoutes.language;
+  const ids = ['eyebrow','title','lead','camera_state','photo_btn','cancel_btn','detected_label','manual_title','manual_help','manual_btn','privacy_note'];
+  const apply = data => {
+    if (!data || typeof data !== 'object') return;
+    ids.forEach(id => { const node=document.getElementById(id); if(node && data[id]) node.textContent=data[id]; });
+    if (!BotiaRoutes.published) document.documentElement.lang = lang;
+    if (lang === 'ar') document.documentElement.dir = 'rtl';
+  };
+  const load = async code => {
+    const r = await fetch(`/i18n/${encodeURIComponent(code)}/barcode_capture.json`, {cache:'no-store'});
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  };
+  load(lang).then(apply).catch(() => { if(lang !== 'en') load('en').then(apply).catch(() => {}); });
+})();
+</script>
+<script defer src="/botia/assets/js/barcode-bridge.js"></script>
+
+
+</body></html>

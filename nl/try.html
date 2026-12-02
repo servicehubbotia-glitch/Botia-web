@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="nl" data-botia-lang="nl" data-botia-path="/try.html" dir="ltr" data-botia-translation="nl"><head>
+  <meta charset="UTF-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BOTIA — Probeer BOTIA</title>
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — Probeer BOTIA">
+  <meta name="twitter:description" content="Fotografeer de echte ingrediëntenlijst van een product. BOTIA leest die, analyseert de ingrediënten en toont je de beschikbare informatie en het bewijs.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "BOTIA — Probeer BOTIA", "description": "Fotografeer de echte ingrediëntenlijst van een product. BOTIA leest die, analyseert de ingrediënten en toont je de beschikbare informatie en het bewijs.", "url": "https://www.botia-safefood.com/nl/try.html", "isPartOf": {"@type": "WebSite", "name": "BOTIA", "url": "https://www.botia-safefood.com/"}, "inLanguage": "nl"}</script>
+  <meta name="description" content="Fotografeer de echte ingrediëntenlijst van een product. BOTIA leest die, analyseert de ingrediënten en toont je de beschikbare informatie en het bewijs.">
+  <meta property="og:title" content="BOTIA — Probeer BOTIA">
+  <meta property="og:description" content="Fotografeer de echte ingrediëntenlijst van een product. BOTIA leest die, analyseert de ingrediënten en toont je de beschikbare informatie en het bewijs.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/nl/try.html">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.botia-safefood.com/nl/try.html">
+  <link rel="icon" href="/botia_jar_512.png" type="image/png">
+
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+  <script src="/botia/assets/js/menu.js"></script>
+
+  <style>
+    :root{--bg:var(--botia-bg-2);
+      --bg2:var(--botia-bg);
+      --panel:var(--botia-surface);
+      --panel2:var(--botia-surface-2);
+      --text:var(--botia-text);
+      --muted:var(--botia-text-muted);
+      --soft:var(--botia-text-subtle);
+      --accent:var(--botia-accent);
+      --accent2:var(--botia-text-soft);
+      --line:rgba(190,122,72,.28);
+      --lineStrong:rgba(230,160,107,.52);
+      --shadow:0 18px 60px rgba(0,0,0,.34);}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;
+      color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      background:
+        radial-gradient(circle at 52% -10%,rgba(116,31,25,.19),transparent 34rem),
+        linear-gradient(180deg,var(--botia-bg-2),var(--botia-bg) 46%,var(--botia-bg));
+      min-height:100vh;}
+    .try-wrap{width:min(920px,calc(100% - 34px));margin:0 auto}
+    .try-topbar{position:sticky;top:0;z-index:1000;
+      background:rgba(12,7,7,.90);
+      -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(190,122,72,.15);}
+    .try-topbar-inner{min-height:64px;display:flex;align-items:center;gap:16px}
+    #menuBtn{position:static;flex:0 0 42px}
+    .try-wordmark{color:var(--accent);
+      font-size:16px;
+      font-weight:900;
+      letter-spacing:.14em;
+      text-decoration:none;}
+    .try-spacer{flex:1}
+    .try-lang-pill{display:flex;align-items:center;padding:4px 9px 4px 11px;
+      border:1px solid rgba(190,122,72,.36);border-radius:999px;
+      background:rgba(var(--botia-surface-rgb), .90);}
+    .try-lang-pill select{color:var(--text);background:transparent;border:0;outline:0;padding:5px 2px;cursor:pointer}
+    .try-lang-pill option{background:var(--botia-surface);color:var(--botia-text)}
+    .app-brandline{color:var(--accent);
+      font-size:1.55rem;
+      font-weight:900;
+      letter-spacing:.18em;
+      margin-bottom:10px;}
+    .app-claim{margin:0 0 3px;font-size:1rem;line-height:1.55;font-weight:800}
+    .app-claim.alt{margin-bottom:20px}
+    .section-kicker{color:var(--accent);font-size:.72rem;font-weight:900;letter-spacing:.18em;
+      text-transform:uppercase;margin-bottom:14px;}
+    .how-icon{width:38px;height:38px;border-radius:8px;
+      display:grid;place-items:center;
+      border:1px solid rgba(190,122,72,.34);
+      background:rgba(190,122,72,.10);
+      color:var(--accent);font-size:1rem;font-weight:900;}
+    .coming-badge{display:inline-flex;margin-top:14px;padding:7px 12px;border-radius:999px;
+      border:1px solid rgba(190,122,72,.30);color:var(--accent);font-size:.8rem;font-weight:900;
+      letter-spacing:.05em;text-transform:uppercase;}
+    .try-panel,.try-auth-panel{border:1px solid var(--line);border-radius:20px;
+      background:linear-gradient(180deg,rgba(var(--botia-surface-rgb), .96),rgba(var(--botia-bg-rgb), .95));
+      box-shadow:var(--shadow);padding:22px;}
+    .try-auth-panel{text-align:center;margin-bottom:18px}
+    .try-auth-title{color:var(--accent2);font-size:1.05rem;font-weight:800;margin-bottom:8px}
+    .try-auth-copy{color:var(--muted);font-size:.9rem;margin-bottom:16px;line-height:1.55}
+    .try-google-button{display:flex;justify-content:center}
+    .try-auth-status{font-size:.86rem;color:var(--muted);margin-top:12px;min-height:1.3em}
+    .try-auth-status.is-error{color:var(--botia-error)}
+    .try-label{display:block;color:var(--accent);font-size:.76rem;font-weight:900;
+      letter-spacing:.13em;text-transform:uppercase;margin-bottom:12px;}
+    #dropzone{min-height:240px;display:flex;align-items:center;justify-content:center;text-align:center;
+      border:1px dashed var(--lineStrong);border-radius:18px;background:rgba(255,255,255,.025);
+      padding:26px;cursor:pointer;outline:none;transition:.18s ease;}
+    #dropzone:hover,#dropzone:focus-visible,#dropzone.dragover{border-color:var(--accent);background:rgba(190,122,72,.08)}
+    #dropzone.has-image{padding:10px;border-style:solid}
+    .dz-icon img{width:138px;height:138px;max-width:54vw;object-fit:contain;margin:0 auto 10px;display:block}
+    .dz-main{color:var(--accent2);font-size:1rem;font-weight:700;margin-bottom:6px}
+    .dz-sub{color:var(--soft);font-size:.84rem;line-height:1.5}
+    #dz-preview{display:block;max-width:100%;max-height:430px;border-radius:14px;object-fit:contain}
+    .btn-analyse,.btn-clear{min-height:44px;border-radius:999px;padding:0 20px;font:inherit;font-weight:800;cursor:pointer}
+    .btn-analyse{border:1px solid rgba(230,160,107,.58);background:var(--accent);color: var(--botia-on-accent)}
+    .btn-analyse:disabled{opacity:.48;cursor:default}
+    .btn-clear{border:1px solid rgba(190,122,72,.40);background:transparent;color:var(--muted)}
+    .principles{text-align:center;padding:26px 0 12px;color:var(--soft);
+      font-size:.78rem;line-height:1.6;}
+    .principles p{margin:6px auto;max-width:660px}
+    .funding{margin-bottom:12px!important;color:var(--muted)!important}
+    .try-closing{text-align:center;padding:18px 0 48px}
+    .try-back-link{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(230,160,107,.38);
+      padding-bottom:2px;font-weight:700}
+    .try-panel{box-shadow:none}
+    .hero-exact{display:grid;
+      grid-template-columns:minmax(270px,.9fr) minmax(0,1.1fr);
+      gap:48px;
+      align-items:center;
+      padding:48px 0 34px;}
+    .hero-exact-icon{min-height:330px;
+      display:grid;
+      place-items:center;
+      border:1px solid var(--line);
+      border-radius:28px;
+      background:linear-gradient(145deg,rgba(var(--botia-surface-2-rgb), .88),rgba(var(--botia-bg-rgb), .72));
+      box-shadow:var(--shadow);
+      overflow:hidden;}
+    .hero-exact-icon img{width:min(300px,82%);
+      height:auto;
+      display:block;
+      filter:drop-shadow(0 20px 30px rgba(0,0,0,.38));}
+    .hero-exact-copy{padding:10px 0;}
+    .hero-exact-copy .app-brandline{font-size:clamp(2rem,5vw,4.2rem);
+      margin-bottom:18px;}
+    .hero-exact-copy .app-claim{font-size:clamp(1.08rem,2vw,1.36rem);
+      margin-bottom:8px;}
+    .hero-exact-copy .app-claim.alt{margin-bottom:0;}
+    .analysis-shell{margin:8px 0 22px;
+      padding:0;
+      background:transparent;
+      border:0;
+      border-radius:0;
+      box-shadow:none;}
+    .try-panel{box-shadow:none;}
+    .how-exact{padding:24px 0 12px;}
+    .how-grid-exact{display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:10px;}
+    .how-card-exact{min-height:124px;
+      padding:13px;
+      border:1px solid rgba(190,122,72,.20);
+      border-radius:15px;
+      background:rgba(var(--botia-surface-rgb), .50);}
+    .how-card-exact .how-icon{width:31px;
+      height:31px;
+      margin-bottom:9px;
+      font-size:.8rem;}
+    .how-card-exact h3{margin:0 0 5px;
+      font-size:.88rem;}
+    .how-card-exact p{margin:0;
+      color:var(--soft);
+      font-size:.72rem;
+      line-height:1.4;}
+    .stores-exact{display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px;
+      padding:16px 0 22px;}
+    .store-card-exact{min-height:0;
+      padding:12px 14px;
+      border:1px solid var(--line);
+      border-radius:15px;
+      background:rgba(var(--botia-surface-rgb), .64);
+      display:flex;
+      align-items:center;
+      gap:12px;
+      justify-content:space-between;}
+    .store-card-exact h3{margin:0;
+      color:var(--accent2);
+      font-size:.84rem;}
+    .store-card-exact a{display:inline-flex;
+      align-items:center;
+      min-height:34px;
+      padding:0 11px;
+      border:1px solid var(--lineStrong);
+      border-radius:999px;
+      color:var(--accent2);
+      text-decoration:none;
+      font-size:.73rem;
+      font-weight:800;
+      white-space:nowrap;}
+    .store-card-exact .coming-badge{margin:0;
+      padding:6px 9px;
+      font-size:.66rem;
+      white-space:nowrap;}
+    @media (max-width:760px){
+      .hero-exact{grid-template-columns:1fr;
+        gap:20px;
+        padding:34px 0 26px;}
+      .hero-exact-icon{min-height:250px;}
+      .hero-exact-icon img{width:min(250px,72vw);}
+      .hero-exact-copy{text-align:center;}
+      .how-grid-exact{grid-template-columns:1fr;}
+      .stores-exact{grid-template-columns:1fr;}
+      .store-card-exact{flex-wrap:wrap;}
+    }
+    .capture-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;
+      margin-bottom:8px;}
+    .capture-tab{appearance:none;position:relative;min-height:48px;border:1px solid var(--line);
+      border-radius:999px;background:rgba(var(--botia-surface-rgb), .66);color:var(--muted);
+      font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;padding:0 14px;}
+    .capture-tab.is-selected{border-color:var(--lineStrong);color:var(--accent2);background:rgba(190,122,72,.10)}
+    .capture-tab-check{position:absolute;top:-5px;right:6px;min-width:18px;height:18px;display:grid;place-items:center;border-radius:50%;font-size:.66rem;font-weight:900}
+    .capture-tab.is-done .capture-tab-check{background:var(--accent);color: var(--botia-on-accent)}
+    .capture-hint{margin:0 0 16px;color:var(--soft);font-size:.8rem;line-height:1.45;text-align:center}
+    .capture-active-head{margin-bottom:8px}
+    .capture-active-head .section-kicker{margin:0}
+    .preview-actions{display:flex;justify-content:center;gap:10px;margin-top:14px}
+    .barcode-manual-fallback{margin-top:16px;padding:15px;border:1px solid var(--line);border-radius:15px;background:rgba(var(--botia-surface-rgb), .58)}
+    .barcode-manual-fallback .try-label{margin-bottom:6px}
+    .barcode-manual-help{margin:0 0 10px;color:var(--soft);font-size:.8rem;line-height:1.45}
+    .barcode-manual-row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+    #barcode-manual-input{flex:1 1 180px;min-height:44px;border:1px solid var(--lineStrong);border-radius:12px;background:var(--botia-bg-2);color:var(--text);padding:0 13px;font:inherit;letter-spacing:.08em;outline:none}
+    #barcode-manual-input:focus{border-color:var(--accent)}
+    #capture-status{min-height:1.3em;margin-top:11px;color:var(--muted);font-size:.82rem;text-align:center}
+    .ready-row{display:flex;justify-content:center;margin:18px 0 2px}
+    .ready-btn{appearance:none;min-width:180px;min-height:48px;border-radius:999px;border:1px solid var(--lineStrong);background:var(--accent);color: var(--botia-on-accent);font:inherit;font-weight:900;letter-spacing:.06em;cursor:pointer}
+    .ready-btn:disabled{opacity:.35;cursor:default}
+    .results-screen{padding-top:4px}
+    .results-topline{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+    .results-topline h1{margin:0;color:var(--text);font-size:1.45rem;letter-spacing:.04em}
+    .results-back{appearance:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(var(--botia-surface-rgb), .7);color:var(--accent2);font:inherit;font-size:1.1rem;cursor:pointer}
+    .app-result-block{margin:0 0 24px}
+    .app-result-title{margin:0 0 10px;color:var(--accent);font-size:.74rem;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+    .app-result-card{border:1px solid var(--line);border-radius:16px;background:rgba(var(--botia-surface-rgb), .72);padding:15px 17px}
+    .app-product-name{color:var(--accent2);font-size:1.08rem;font-weight:800}
+    .app-ingredients{color:var(--muted);line-height:1.7;font-size:.92rem;white-space:pre-wrap}
+    .app-icon-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+    .app-result-icon{display:flex;flex-direction:column;align-items:center;gap:7px;min-height:110px;padding:11px 8px;text-align:center;border:1px solid var(--line);border-radius:15px;background:rgba(var(--botia-surface-rgb), .68);text-decoration:none;color:inherit}
+    .app-result-icon img{width:58px;height:58px;object-fit:contain}
+    .app-result-icon span{color:var(--accent2);font-size:.74rem;font-weight:800;line-height:1.2}
+    .app-barcode-card{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;color:inherit}
+    .app-barcode-code{color:var(--text);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1rem;letter-spacing:.05em;font-weight:800}
+    .app-barcode-link{color:var(--accent);font-size:.8rem;font-weight:800;margin-top:3px}
+    .app-nutrition-row{display:flex;justify-content:space-between;gap:14px;padding:6px 0;color:var(--muted);font-size:.85rem}
+    .app-nutrition-row + .app-nutrition-row{border-top:1px solid rgba(190,122,72,.10)}
+    .app-nutrition-row strong{color:var(--text);font-weight:700;white-space:nowrap}
+    .app-nutrition-link{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:var(--accent);font-size:.84rem;font-weight:800;text-decoration:none}
+    @media (max-width:620px){
+      .app-icon-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+      .app-result-icon{min-height:100px;padding:9px 5px}
+      .app-result-icon img{width:50px;height:50px}
+      .capture-tab{padding:0 8px;font-size:.75rem}
+    }
+    [hidden]{display:none!important}
+    @media (max-width:680px){
+      .try-wrap{width:min(100% - 28px,920px)}
+    }
+  </style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta property="og:locale" content="nl_NL"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/try.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/try.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/try.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/try.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/try.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/try.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/try.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/try.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/try.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/try.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/try.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/try.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/try.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/try.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/try.html"><link rel="manifest" href="/nl/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="try" class="has-botia-header" dir="ltr">
+
+  <header class="try-topbar">
+    <div class="try-wrap try-topbar-inner">
+      <button id="menuBtn" aria-label="Menu">☰</button>
+      <a class="try-wordmark" id="try-home-link" href="/nl/">BOTIA</a>
+      <div class="try-spacer"></div>
+      <div class="lang-switcher try-lang-pill">
+        <label for="lang-select" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Taal selecteren</label>
+        <select id="lang-select" onchange="cambiarIdioma(this.value)" aria-label="Taal selecteren">
+          <option value="en">English</option><option value="ar">العربية</option><option value="de">Deutsch</option>
+          <option value="es">Español</option><option value="fr">Français</option><option value="id">Bahasa Indonesia</option>
+          <option value="it">Italiano</option><option value="nl" selected>Nederlands</option><option value="pl">Polski</option>
+          <option value="pt">Português</option><option value="ro">Română</option><option value="ru">Русский</option>
+          <option value="tr">Türkçe</option><option value="zh">中文</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <aside class="botia-ios-install" hidden="hidden"><span>Installeer BOTIA: tik op ‘Deel’ en daarna op ‘Zet op beginscherm’.</span><button type="button">Sluiten</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/try.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/try.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/try.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/try.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/try.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/try.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/try.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/try.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/try.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/try.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/try.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/try.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/try.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/try.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main class="try-wrap" id="main-content">
+
+    <section class="hero-exact">
+      <div class="hero-exact-icon" aria-hidden="true">
+        <img src="/botia/assets/camera.png" alt="">
+      </div>
+      <div class="hero-exact-copy">
+        <div class="app-brandline" id="hero_kicker">BOTIA</div>
+        <p class="app-claim" id="hero_line1">Gebouwd met criteria.</p>
+        <p class="app-claim alt" id="hero_line2">Onderbouwd met documentatie.</p>
+      </div>
+    </section>
+
+    <!-- ORIGINAL auth gate: try-auth.js shows/hides this entire block. -->
+    <section class="analysis-shell try-box" id="analysis-shell">
+
+      <!-- CAMERA SESSION: NUTRI ← INGREDIENTS → BARCODE. Ingredients default. -->
+      <section id="capture-session">
+        <div class="capture-tabs" id="mode-grid" role="tablist" aria-label="Capture mode">
+          <button type="button" class="capture-tab" data-mode="nutrition">
+            <span class="capture-tab-check" data-check="nutrition"></span>
+            <span id="nutrition_short">Voeding</span>
+          </button>
+          <button type="button" class="capture-tab is-selected" data-mode="ingredients">
+            <span class="capture-tab-check" data-check="ingredients"></span>
+            <span id="ingredients_short">Ingrediënten</span>
+          </button>
+          <button type="button" class="capture-tab" data-mode="barcode">
+            <span class="capture-tab-check" data-check="barcode"></span>
+            <span id="barcode_short">Barcode</span>
+          </button>
+        </div>
+
+        <p class="capture-hint" id="capture_hint">Leg één, twee of alle drie vast. Geaccepteerde opnames blijven in dezelfde productsessie.</p>
+
+        <div class="capture-active-head">
+          <div class="section-kicker" id="capture_mode_title">Ingrediënten</div>
+        </div>
+
+        <div class="try-panel" id="photo-panel">
+          <label class="try-label" id="input_label">Foto van de ingrediëntenlijst</label>
+
+          <div id="dropzone" tabindex="0" role="button" aria-labelledby="input_label">
+            <div id="dz-empty">
+              <div class="dz-icon"><img src="/botia/assets/camera.png" alt=""></div>
+              <div class="dz-main" id="dz_main">Sleep een foto hierheen, plak hem of tik om er een te kiezen</div>
+              <div class="dz-sub" id="dz_sub">Een duidelijke foto van de ingrediëntenlijst. JPG of PNG.</div>
+            </div>
+            <img id="dz-preview" alt="" hidden="">
+          </div>
+
+          <input type="file" id="file-input" accept="image/*" hidden="">
+
+          <!-- Preview actions: exactly Repetir / Aceptar. -->
+          <div class="preview-actions" id="preview-actions" hidden="">
+            <button type="button" class="btn-clear" id="repeat-btn">Herhalen</button>
+            <button type="button" class="btn-analyse" id="accept-btn">Accepteren</button>
+          </div>
+
+          <div class="barcode-manual-fallback" id="barcode-manual-fallback" hidden="">
+            <label class="try-label" id="barcode-manual-label" for="barcode-manual-input">Typ de code zelf</label>
+            <p class="barcode-manual-help" id="barcode-manual-help">Je kunt de cijfers onder de streepjescode typen. BOTIA controleert of het nummer klopt voordat het wordt geaccepteerd.</p>
+            <div class="barcode-manual-row">
+              <input id="barcode-manual-input" type="text" inputmode="numeric" autocomplete="off" maxlength="14" aria-describedby="barcode-manual-help">
+              <button type="button" class="btn-analyse" id="barcode-manual-btn">Code gebruiken</button>
+            </div>
+          </div>
+
+          <div id="capture-status" aria-live="polite"></div>
+        </div>
+
+        <!-- READY disabled until at least one accepted capture. -->
+        <div class="ready-row">
+          <button type="button" class="ready-btn" id="ready-btn" disabled>KLAAR</button>
+        </div>
+      </section>
+
+      <!-- ONE ResultsPage. Never partial results under each mode. -->
+      <section class="results-screen" id="results-screen" hidden="">
+        <div class="results-topline">
+          <button type="button" class="results-back" id="results-back" aria-label="Back">←</button>
+          <h1 id="results_title">BOTIA-RESULTATEN</h1>
+        </div>
+        <div id="general-result-content"></div>
+      </section>
+
+    </section>
+
+    <section class="how-exact">
+      <div class="section-kicker" id="how_title">HOE HET WERKT</div>
+      <div class="how-grid-exact">
+        <article class="how-card-exact"><div class="how-icon">▣</div><h3 id="step1_title">Fotografeer</h3><p id="step1_body">Maak een foto van de echte ingrediëntenlijst op de verpakking.</p></article>
+        <article class="how-card-exact"><div class="how-icon">⌘</div><h3 id="step2_title">Wij ontcijferen</h3><p id="step2_body">We analyseren de ingrediënten en ordenen het beschikbare bewijs.</p></article>
+        <article class="how-card-exact"><div class="how-icon">☑</div><h3 id="step3_title">Controleer</h3><p id="step3_body">Open het bewijs en raadpleeg de bronnen.</p></article>
+      </div>
+    </section>
+
+    <section class="stores-exact">
+      <article class="store-card-exact"><h3 id="store_android_short">Android · nu beschikbaar</h3><a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=nl" target="_blank" rel="noopener" id="android_cta">BOTIA downloaden via Google Play</a></article>
+      <article class="store-card-exact coming"><h3 id="store_ios_short">iPhone · binnenkort</h3><span class="coming-badge">COMING SOON</span></article>
+    </section>
+
+    <section class="principles">
+      <p class="funding" id="funding">BOTIA wordt gefinancierd door de abonnementen van de mensen die het gebruiken. Merken betalen niet om te verschijnen of te worden getoond.</p>
+      <p id="principle1">BOTIA leest wat het etiket verklaart.</p>
+      <p id="principle2">Het diagnosticeert, certificeert of adviseert niet.</p>
+      <p id="principle3">Het is geen medisch, voedingskundig of religieus advies.</p>
+    </section>
+
+    <section class="try-closing">
+      <a href="/nl/ingredients/index.html" class="try-back-link" id="back-link">Alle ingrediënten verkennen</a>
+    </section>
+
+    <div style="display:none" aria-hidden="true">
+      <span id="selected_ingredients">Ingrediënten</span>
+      <span id="selected_nutrition">Voedingswaarde</span>
+      <span id="input_label_ingredients">Foto van de ingrediëntenlijst</span>
+      <span id="input_label_nutrition">Foto van de voedingstabel</span>
+      <span id="dz_main_ingredients">Sleep hier een foto van de ingrediëntenlijst, plak hem of tik om er een te kiezen</span>
+      <span id="dz_main_nutrition">Sleep hier een foto van de voedingstabel, plak hem of tik om er een te kiezen</span>
+      <span id="dz_sub_ingredients">Een duidelijke foto van de ingrediëntenlijst. JPG of PNG.</span>
+      <span id="dz_sub_nutrition">Een duidelijke foto van de voedingstabel. JPG, PNG, WEBP, HEIC of HEIF.</span>
+      <span id="change_mode">Modus wijzigen</span>
+      <span id="nutrition_reading">Voedingswaarde wordt gelezen…</span>
+      <span id="status_pending">In behandeling</span>
+      <span id="status_done">Klaar</span>
+      <span id="barcode_current">Barcode vastgelegd</span>
+      <span id="barcode_empty">Nog geen barcode vastgelegd.</span>
+      <span id="barcode_scan">Barcode / GTIN scannen</span>
+      <span id="barcode_again">Nog een barcode scannen</span>
+      <span id="open_traceability">Traceerbaarheid openen</span>
+      <span id="view_nutrition">Voedingsresultaat bekijken</span>
+      <span id="replace_photo">Opnieuw fotograferen</span>
+      <span id="analysis_saved">Opgeslagen in deze sessie</span>
+      <span id="repeat">Herhalen</span>
+      <span id="accept">Accepteren</span>
+      <span id="ready">KLAAR</span>
+      <span id="back_capture">Terug naar opnames</span>
+      <span id="captured">Vastgelegd</span>
+      <span id="res_product">Product</span>
+      <span id="res_choices">Keuzes</span>
+      <span id="res_evidence">Bewijs</span>
+      <span id="res_layers">Actieve lagen</span>
+      <span id="res_triggers">Wat BOTIA heeft gedetecteerd</span>
+      <span id="res_muslim">Moslimkeuze</span>
+      <span id="res_read">Gelezen ingrediënten</span>
+      <span id="res_none">BOTIA heeft niets gevonden om aan te merken in deze lijst.</span>
+      <span id="dec_halal">HALAL</span>
+      <span id="dec_doubt">MASHBOOH</span>
+      <span id="dec_haram">HARAM</span>
+      <span id="msg_reading">Etiket wordt gelezen…</span>
+      <span id="msg_no_image">Kies eerst een foto.</span>
+      <span id="msg_not_image">Dat bestand is geen afbeelding.</span>
+      <span id="msg_too_big">Die afbeelding is te groot. Probeer er een onder 6 MB.</span>
+      <span id="msg_unreadable">Geen ingrediënten gevonden. Probeer een duidelijkere foto.</span>
+      <span id="msg_error">Er is iets misgegaan. Probeer het zo opnieuw.</span>
+      <span id="btn_analyse_label">Analyseren</span>
+      <span id="btn_clear_label">Wissen</span>
+    </div>
+  <p class="botia-app-invite">BOTIA leest voedseletiketten. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=nl">Download de Android-app op Google Play.</a></p></main><footer class="botia-footer"><div class="footer-grid"><div class="footer-col">
+      <h4 class="footer-title">Bedrijf</h4>
+      <p class="footer-text">ServiceHub</p>
+      <p class="footer-text">Kolvelseweg 165</p>
+      <p class="footer-text">5025 JD Tilburg</p>
+      <p class="footer-text">Nederland</p>
+      <p class="footer-text">KvK 42023784</p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <p class="footer-text"><a href="mailto:soporte@botia-safefood.com">soporte@botia-safefood.com</a></p>
+      <p class="footer-text"><a href="/nl/help.html">Hulp en veelgestelde vragen</a></p>
+    </div><div class="footer-col">
+      <h4 class="footer-title">Juridisch</h4>
+      <p class="footer-text"><a href="/nl/privacy.html">Privacybeleid</a></p>
+      <p class="footer-text"><a href="/nl/legal.html">Juridische kennisgeving</a></p>
+    </div></div><div class="footer-bottom">
+      <p>BOTIA vervangt officiële gezondheids- en voedselautoriteiten niet. Bijvoorbeeld WHO, EFSA, de Europese Commissie en FDA. Het vervangt ook geen wetenschappelijke onderzoeken. BOTIA maakt ingewikkelde wetenschappelijke informatie over voedsel eenvoudig. Je kunt die gebruiken tijdens het lezen van een etiket.</p>
+      <p class="footer-copy">© 2026 ServiceHub · BOTIA</p>
+    </div></footer>
+
+  <script>
+(function () {
+  "use strict";
+
+  var INGREDIENT_ENDPOINT = "https://botia-engine-888782651551.europe-west1.run.app";
+  var NUTRITION_ENDPOINT = "https://botia-nutrition-888782651551.europe-west1.run.app";
+  var MAX_BYTES = 6 * 1024 * 1024;
+  var SESSION_KEY = "botia_try_analysis_session_v2";
+
+  var captureSession = document.getElementById("capture-session");
+  var resultsScreen = document.getElementById("results-screen");
+  var resultsContent = document.getElementById("general-result-content");
+  var modeGrid = document.getElementById("mode-grid");
+  var photoPanel = document.getElementById("photo-panel");
+  var barcodeManualFallback = document.getElementById("barcode-manual-fallback");
+  var barcodeManualLabel = document.getElementById("barcode-manual-label");
+  var barcodeManualHelp = document.getElementById("barcode-manual-help");
+  var barcodeManualInput = document.getElementById("barcode-manual-input");
+  var barcodeManualBtn = document.getElementById("barcode-manual-btn");
+  var captureModeTitle = document.getElementById("capture_mode_title");
+  var inputLabel = document.getElementById("input_label");
+  var dropzone = document.getElementById("dropzone");
+  var dzEmpty = document.getElementById("dz-empty");
+  var dzMain = document.getElementById("dz_main");
+  var dzSub = document.getElementById("dz_sub");
+  var preview = document.getElementById("dz-preview");
+  var fileIn = document.getElementById("file-input");
+  var previewActions = document.getElementById("preview-actions");
+  var repeatBtn = document.getElementById("repeat-btn");
+  var acceptBtn = document.getElementById("accept-btn");
+  var captureStatus = document.getElementById("capture-status");
+  var readyBtn = document.getElementById("ready-btn");
+  var resultsBack = document.getElementById("results-back");
+  var homeLink = document.getElementById("try-home-link");
+
+  var selectedFile = null;
+  var currentMode = "ingredients";
+  var session = loadSession();
+
+
+  var BARCODE_FALLBACK = {
+    title:"Barcode / GTIN",
+    manual_title:"Enter the code manually",
+    manual_help:"You can type the digits printed below the barcode. BOTIA validates the check digit before accepting it.",
+    manual_btn:"Use code",
+    detector_unavailable:"Automatic barcode reading is not available in this browser. Enter the digits manually.",
+    no_code_in_photo:"No supported barcode was found in that photo.",
+    invalid_code:"That number is not a valid GTIN/EAN/UPC barcode.",
+    unsupported_length:"BOTIA accepts GTIN-8, GTIN-12, GTIN-13 and GTIN-14.",
+    accepted:"Barcode validated."
+  };
+  var barcodeLabels = Object.assign({}, BARCODE_FALLBACK);
+  var barcodeDetector = null;
+  var barcodeLabelsPromise = null;
+
+  const currentLang = () => BotiaRoutes.language;
+
+  function t(id, fallback) {
+    var node = document.getElementById(id);
+    var value = node && node.textContent ? node.textContent.trim() : "";
+    return value || fallback;
+  }
+
+  function loadBarcodeLabels() {
+    if (barcodeLabelsPromise) return barcodeLabelsPromise;
+    barcodeLabelsPromise = fetch("/i18n/" + encodeURIComponent(currentLang()) + "/barcode_capture.json", {cache:"no-store"})
+      .then(function (response) {
+        if (!response.ok) throw new Error("barcode_capture " + response.status);
+        return response.json();
+      })
+      .then(function (data) {
+        barcodeLabels = Object.assign({}, BARCODE_FALLBACK, data || {});
+        barcodeManualLabel.textContent = barcodeLabels.manual_title;
+        barcodeManualHelp.textContent = barcodeLabels.manual_help;
+        barcodeManualBtn.textContent = barcodeLabels.manual_btn;
+        return barcodeLabels;
+      })
+      .catch(function () { return barcodeLabels; });
+    return barcodeLabelsPromise;
+  }
+
+  function digitsOnly(value) {
+    return String(value || "").replace(/\D/g, "");
+  }
+
+  function gtinType(digits) {
+    return ({8:"GTIN-8 / EAN-8",12:"GTIN-12 / UPC-A",13:"GTIN-13 / EAN-13",14:"GTIN-14"})[digits.length] || "";
+  }
+
+  // Same GS1 modulo-10 validation used by BOTIA barcode capture.
+  function hasValidCheckDigit(digits) {
+    if (![8,12,13,14].includes(digits.length) || !/^\d+$/.test(digits)) return false;
+    var body = digits.slice(0,-1);
+    var expected = Number(digits.charAt(digits.length - 1));
+    var sum = 0;
+    var weight = 3;
+    for (var i = body.length - 1; i >= 0; i--) {
+      sum += Number(body.charAt(i)) * weight;
+      weight = weight === 3 ? 1 : 3;
+    }
+    return ((10 - (sum % 10)) % 10) === expected;
+  }
+
+  function normalizeBarcode(raw) {
+    var digits = digitsOnly(raw);
+    if (![8,12,13,14].includes(digits.length)) return {ok:false, code:"unsupported_length", digits:digits};
+    if (!hasValidCheckDigit(digits)) return {ok:false, code:"invalid_code", digits:digits};
+    return {ok:true, digits:digits, gtin14:digits.padStart(14,"0"), type:gtinType(digits)};
+  }
+
+  async function createBarcodeDetector() {
+    if (!("BarcodeDetector" in window)) return null;
+    try {
+      var supported = typeof BarcodeDetector.getSupportedFormats === "function"
+        ? await BarcodeDetector.getSupportedFormats()
+        : [];
+      var preferred = ["ean_13","ean_8","upc_a","itf"];
+      var formats = preferred.filter(function (format) {
+        return supported.length === 0 || supported.includes(format);
+      });
+      return formats.length ? new BarcodeDetector({formats:formats}) : new BarcodeDetector();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function showBarcodeManualFallback(message) {
+    barcodeManualFallback.hidden = false;
+    barcodeManualInput.value = "";
+    captureStatus.textContent = message || barcodeLabels.detector_unavailable;
+  }
+
+  function hideBarcodeManualFallback() {
+    barcodeManualFallback.hidden = true;
+    barcodeManualInput.value = "";
+  }
+
+  function saveBarcode(raw, format, source) {
+    var normalized = normalizeBarcode(raw);
+    if (!normalized.ok) {
+      captureStatus.textContent = barcodeLabels[normalized.code] || barcodeLabels.invalid_code;
+      return false;
+    }
+    session.barcode = {
+      gtin:normalized.digits,
+      gtin14:normalized.gtin14,
+      format:format || normalized.type,
+      source:source || "web_photo"
+    };
+    saveSession();
+    resetPreview();
+    captureStatus.textContent = "✓ " + barcodeLabels.accepted;
+    return true;
+  }
+
+  async function acceptBarcodeImage() {
+    if (!selectedFile) return;
+    await loadBarcodeLabels();
+
+    var access = await window.BOTIA_WEB_AUTH.ensureAccess();
+    if (!access || access.allowed !== true || !access.uid) return;
+
+    acceptBtn.disabled = true;
+    repeatBtn.disabled = true;
+    captureStatus.textContent = t("msg_reading", "Reading the label…");
+
+    barcodeDetector = barcodeDetector || await createBarcodeDetector();
+    if (!barcodeDetector) {
+      acceptBtn.disabled = false;
+      repeatBtn.disabled = false;
+      showBarcodeManualFallback(barcodeLabels.detector_unavailable);
+      return;
+    }
+
+    try {
+      var bitmap = await createImageBitmap(selectedFile);
+      var found = await barcodeDetector.detect(bitmap);
+      if (bitmap && typeof bitmap.close === "function") bitmap.close();
+
+      if (Array.isArray(found)) {
+        var firstInvalid = null;
+        for (var i = 0; i < found.length; i++) {
+          var item = found[i];
+          var normalized = normalizeBarcode(item.rawValue);
+          if (normalized.ok) {
+            saveBarcode(item.rawValue, item.format || normalized.type, "web_photo");
+            return;
+          }
+          if (!firstInvalid) firstInvalid = normalized;
+        }
+        if (firstInvalid) {
+          captureStatus.textContent = barcodeLabels[firstInvalid.code] || barcodeLabels.invalid_code;
+        } else {
+          captureStatus.textContent = barcodeLabels.no_code_in_photo;
+        }
+      } else {
+        captureStatus.textContent = barcodeLabels.no_code_in_photo;
+      }
+    } catch (_) {
+      captureStatus.textContent = barcodeLabels.no_code_in_photo;
+    } finally {
+      acceptBtn.disabled = false;
+      repeatBtn.disabled = false;
+    }
+  }
+
+  function loadSession() {
+    try {
+      var raw = sessionStorage.getItem(SESSION_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") return parsed;
+      }
+    } catch (_) {}
+    return {ingredients:null, nutrition:null, barcode:null};
+  }
+
+  function saveSession() {
+    try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(session)); } catch (_) {}
+    paintAcceptedModes();
+    readyBtn.disabled = !(session.ingredients || session.nutrition || session.barcode);
+  }
+
+  function paintAcceptedModes() {
+    ["nutrition","ingredients","barcode"].forEach(function (mode) {
+      var card = modeGrid.querySelector('[data-mode="' + mode + '"]');
+      var check = modeGrid.querySelector('[data-check="' + mode + '"]');
+      var done = !!session[mode];
+      if (card) card.classList.toggle("is-done", done);
+      if (check) check.textContent = done ? "✓" : "";
+    });
+  }
+
+  function resetPreview() {
+    selectedFile = null;
+    preview.src = "";
+    preview.hidden = true;
+    dzEmpty.hidden = false;
+    dropzone.classList.remove("has-image", "dragover");
+    fileIn.value = "";
+    previewActions.hidden = true;
+    hideBarcodeManualFallback();
+    captureStatus.textContent = "";
+  }
+
+  function selectMode(mode) {
+    currentMode = mode;
+    resetPreview();
+    photoPanel.hidden = false;
+    modeGrid.querySelectorAll("[data-mode]").forEach(function (tab) {
+      tab.classList.toggle("is-selected", tab.dataset.mode === mode);
+    });
+
+    if (mode === "ingredients") {
+      captureModeTitle.textContent = t("selected_ingredients", "Ingredients");
+      inputLabel.textContent = t("input_label_ingredients", "Photo of the ingredient list");
+      dzMain.textContent = t("dz_main_ingredients", "Drop a photo of the ingredient list here, paste it, or tap to choose one");
+      dzSub.textContent = t("dz_sub_ingredients", "A clear photo of the ingredient list. JPG or PNG.");
+      return;
+    }
+
+    if (mode === "nutrition") {
+      captureModeTitle.textContent = t("selected_nutrition", "Nutritional facts");
+      inputLabel.textContent = t("input_label_nutrition", "Photo of the nutrition table");
+      dzMain.textContent = t("dz_main_nutrition", "Drop a photo of the nutrition table here, paste it, or tap to choose one");
+      dzSub.textContent = t("dz_sub_nutrition", "A clear photo of the nutrition table. JPG, PNG, WEBP, HEIC or HEIF.");
+      return;
+    }
+
+    captureModeTitle.textContent = t("barcode_short", "Barcode");
+    inputLabel.textContent = t("barcode_short", "Barcode / GTIN");
+    dzMain.textContent = "Use a photo";
+    dzSub.textContent = "The image stays on this page; only the validated barcode number is kept.";
+
+    loadBarcodeLabels().then(function (labels) {
+      if (currentMode !== "barcode") return;
+      barcodeManualLabel.textContent = labels.manual_title;
+      barcodeManualHelp.textContent = labels.manual_help;
+      barcodeManualBtn.textContent = labels.manual_btn;
+      dzMain.textContent = labels.photo_btn || "Use a photo";
+      dzSub.textContent = labels.privacy_note || "The image stays on this page; only the validated barcode number is kept.";
+      createBarcodeDetector().then(function (detector) {
+        if (currentMode !== "barcode") return;
+        barcodeDetector = detector;
+        if (!detector) showBarcodeManualFallback(labels.detector_unavailable);
+      });
+    });
+  }
+
+  function setFile(file) {
+    if (!file) return;
+    if (!file.type || file.type.indexOf("image/") !== 0) {
+      captureStatus.textContent = t("msg_not_image", "That file is not an image.");
+      return;
+    }
+    if (file.size > MAX_BYTES) {
+      captureStatus.textContent = t("msg_too_big", "That image is too large. Try one under 6 MB.");
+      return;
+    }
+
+    selectedFile = file;
+    var reader = new FileReader();
+    reader.onload = function (e) {
+      preview.src = e.target.result;
+      preview.hidden = false;
+      dzEmpty.hidden = true;
+      dropzone.classList.add("has-image");
+      previewActions.hidden = false;
+      repeatBtn.textContent = t("repeat", "Repeat");
+      acceptBtn.textContent = t("accept", "Accept");
+    };
+    reader.readAsDataURL(file);
+  }
+
+  async function acceptCapture() {
+    if (!selectedFile) return;
+    if (!window.BOTIA_WEB_AUTH) return;
+
+    if (currentMode === "barcode") {
+      await acceptBarcodeImage();
+      return;
+    }
+
+    acceptBtn.disabled = true;
+    repeatBtn.disabled = true;
+    captureStatus.textContent = currentMode === "nutrition"
+      ? t("nutrition_reading", "Reading nutritional facts…")
+      : t("msg_reading", "Reading the label…");
+
+    var access = await window.BOTIA_WEB_AUTH.ensureAccess();
+    if (!access || access.allowed !== true || !access.uid) {
+      acceptBtn.disabled = false;
+      repeatBtn.disabled = false;
+      return;
+    }
+
+    var form = new FormData();
+    form.append("file", selectedFile);
+    form.append("lang", currentLang());
+    form.append("ClientID", access.uid);
+    form.append("uid", access.uid);
+
+    var endpoint = currentMode === "nutrition" ? NUTRITION_ENDPOINT : INGREDIENT_ENDPOINT;
+
+    try {
+      var response = await fetch(endpoint, {method:"POST", body:form});
+      var body = {};
+      try { body = await response.json(); } catch (_) {}
+
+      if (!response.ok || body.error) {
+        captureStatus.textContent = (body && (body.error === "IMAGE_READ_ERROR" || body.error === "EMPTY_PANEL"))
+          ? t("msg_unreadable", "No data found. Try a clearer photo.")
+          : t("msg_error", "Something went wrong. Try again in a moment.");
+        acceptBtn.disabled = false;
+        repeatBtn.disabled = false;
+        return;
+      }
+
+      session[currentMode] = body;
+      saveSession();
+      resetPreview();
+      captureStatus.textContent = "✓ " + t("captured", "Captured");
+    } catch (_) {
+      captureStatus.textContent = t("msg_error", "Something went wrong. Try again in a moment.");
+      acceptBtn.disabled = false;
+      repeatBtn.disabled = false;
+    }
+  }
+
+
+  function base64UrlEncodeUtf8(value) {
+    var bytes = new TextEncoder().encode(value);
+    var binary = "";
+    bytes.forEach(function (b) { binary += String.fromCharCode(b); });
+    return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+  }
+
+  function nutritionPayload(body) {
+    return body.web_payload || {basis:body.basis || "", declared:body.declared || [], references:body.references || [], serving_size:body.serving_size || null, reference_context:body.reference_context || null};
+  }
+
+  function nutritionResultUrl(body) {
+    var target = new URL("/ingredients/nutrition_facts.html", location.origin);
+    target.href = BotiaRoutes.href(target);
+    target.searchParams.set("payload", base64UrlEncodeUtf8(JSON.stringify(nutritionPayload(body))));
+    return target.toString();
+  }
+
+  function traceabilityUrl(barcode) {
+    var target = new URL("/ingredients/traceability.html", location.origin);
+    target.href = BotiaRoutes.href(target);
+    target.searchParams.set("gtin", barcode.gtin);
+    if (barcode.gtin14) target.searchParams.set("gtin14", barcode.gtin14);
+    target.searchParams.set("source", "try");
+    return target.toString();
+  }
+
+  var LAYER_LABELS = {
+    en:{animal:"Animal",woman:"Woman",muslim:"Muslim",sugar:"Sugar",sweetener:"Sweeteners",texture:"Texture",flavour:"Flavourings",enumbers:"E-numbers"},
+    es:{animal:"Animal",woman:"Mujer",muslim:"Musulmán",sugar:"Azúcar",sweetener:"Edulcorantes",texture:"Textura",flavour:"Aromas",enumbers:"Números E"},
+    ar:{animal:"حيواني",woman:"المرأة",muslim:"مسلم",sugar:"سكر",sweetener:"المُحلّيات",texture:"قوام",flavour:"نكهات",enumbers:"أرقام E"},
+    de:{animal:"Tierisch",woman:"Frau",muslim:"Muslim",sugar:"Zucker",sweetener:"Süßstoffe",texture:"Textur",flavour:"Aromen",enumbers:"E-Nummern"},
+    fr:{animal:"Animal",woman:"Femme",muslim:"Musulman",sugar:"Sucre",sweetener:"Édulcorants",texture:"Texture",flavour:"Arômes",enumbers:"Numéros E"},
+    nl:{animal:"Dierlijk",woman:"Vrouw",muslim:"Moslim",sugar:"Suiker",sweetener:"Zoetstoffen",texture:"Textuur",flavour:"Aroma's",enumbers:"E-nummers"},
+    it:{animal:"Animale",woman:"Donna",muslim:"Musulmano",sugar:"Zucchero",sweetener:"Dolcificanti",texture:"Consistenza",flavour:"Aromi",enumbers:"Numeri E"},
+    pt:{animal:"Animal",woman:"Mulher",muslim:"Muçulmano",sugar:"Açúcar",sweetener:"Edulcorantes",texture:"Textura",flavour:"Aromas",enumbers:"Números E"},
+    pl:{animal:"Zwierzęce",woman:"Kobieta",muslim:"Muzułmański",sugar:"Cukier",sweetener:"Substancje słodzące",texture:"Tekstura",flavour:"Aromaty",enumbers:"Numery E"},
+    ro:{animal:"Animal",woman:"Femeie",muslim:"Musulman",sugar:"Zahăr",sweetener:"Îndulcitori",texture:"Textură",flavour:"Arome",enumbers:"Numere E"},
+    ru:{animal:"Животное",woman:"Женщина",muslim:"Мусульманский",sugar:"Сахар",sweetener:"Подсластители",texture:"Текстура",flavour:"Ароматизаторы",enumbers:"E-номера"},
+    tr:{animal:"Hayvansal",woman:"Kadın",muslim:"Müslüman",sugar:"Şeker",sweetener:"Tatlandırıcılar",texture:"Doku",flavour:"Aromalar",enumbers:"E numaraları"},
+    zh:{animal:"动物源",woman:"女性",muslim:"穆斯林",sugar:"糖",sweetener:"甜味剂",texture:"质地",flavour:"香料",enumbers:"E编号"},
+    id:{animal:"Hewani",woman:"Perempuan",muslim:"Muslim",sugar:"Gula",sweetener:"Pemanis",texture:"Tekstur",flavour:"Perisa",enumbers:"Nomor E"}
+  };
+
+  var LAYER_ICONS = {animal:"animal.png",woman:"mujer.png",muslim:"muslim.png",sugar:"Sugar.png",sweetener:"sweeteners.png",texture:"texture.png",flavour:"flavors.png",enumbers:"enumbers.png"};
+  var LAYER_ROUTES = {animal:"/ingredients/animal_origin.html",woman:"/ingredients/woman_safefood.html",sugar:"/ingredients/sugar.html",sweetener:"/ingredients/sweetener.html",texture:"/ingredients/texture.html",flavour:"/ingredients/flavor.html",enumbers:"/ingredients/enumbers.html"};
+  var DECISION_ROUTES = {halal:"/ingredients/halal.html",haram:"/ingredients/haram.html",doubt:"/ingredients/mashbooh.html"};
+  var DECISION_ICONS = {halal:"Halal.png",haram:"Haram.png",doubt:"muslim.png"};
+
+  function resultBlock(title) {
+    var section = document.createElement("section");
+    section.className = "app-result-block";
+    var h = document.createElement("h2");
+    h.className = "app-result-title";
+    h.textContent = title;
+    section.appendChild(h);
+    return section;
+  }
+
+  function resultIcon(href, icon, label) {
+    var a = document.createElement("a");
+    a.className = "app-result-icon";
+    a.href = BotiaRoutes.href(href);
+    var img = document.createElement("img");
+    img.src = "/botia/assets/" + icon;
+    img.alt = "";
+    a.appendChild(img);
+    var span = document.createElement("span");
+    span.textContent = label;
+    a.appendChild(span);
+    return a;
+  }
+
+  function buildLayerSets(data) {
+    var byLayer = {};
+    (data && data.triggers || []).forEach(function (tr) {
+      (tr.layers || []).forEach(function (layer) {
+        if (layer === "muslim") return;
+        if (!byLayer[layer]) byLayer[layer] = [];
+        byLayer[layer].push(tr);
+      });
+    });
+    return byLayer;
+  }
+
+  function renderResults() {
+    resultsContent.innerHTML = "";
+    var lang = currentLang();
+    var data = session.ingredients;
+    var q = "?lang=" + encodeURIComponent(lang);
+    var labels = LAYER_LABELS[lang] || LAYER_LABELS.en;
+    var byLayer = buildLayerSets(data);
+
+    if (data && data.product_name && data.product_name !== "Unknown") {
+      var product = resultBlock(t("res_product", "Product"));
+      var card = document.createElement("div");
+      card.className = "app-result-card app-product-name";
+      card.textContent = data.product_name;
+      product.appendChild(card);
+      resultsContent.appendChild(product);
+    }
+
+    if (data && data.ingredients_read) {
+      var ingredients = resultBlock(t("res_read", "Ingredients read"));
+      var ingCard = document.createElement("div");
+      ingCard.className = "app-result-card app-ingredients";
+      ingCard.textContent = data.ingredients_read;
+      ingredients.appendChild(ingCard);
+      resultsContent.appendChild(ingredients);
+
+      // Choices are a fixed trio whenever ingredient analysis exists.
+      var choices = resultBlock(t("res_choices", "Choices"));
+      var choiceGrid = document.createElement("div");
+      choiceGrid.className = "app-icon-grid";
+
+      var animalHref = byLayer.animal && byLayer.animal.length
+        ? LAYER_ROUTES.animal + q + "&trigger=" + encodeURIComponent(byLayer.animal.map(function(i){return i.slug;}).join(","))
+        : "/pages/animal.html" + q;
+      choiceGrid.appendChild(resultIcon(animalHref, LAYER_ICONS.animal, labels.animal));
+
+      var womanTriggers = data.woman_trigger || (byLayer.woman || []).map(function(i){ return i.slug; }).filter(Boolean).join(",");
+      var womanHref = "/pages/woman.html" + q;
+      if (data.woman === "general") {
+        womanHref = "/ingredients/woman_cards.html" + q + (womanTriggers ? "&trigger=" + encodeURIComponent(womanTriggers) : "");
+      } else if (womanTriggers) {
+        womanHref = "/ingredients/woman_safefood.html" + q + "&trigger=" + encodeURIComponent(womanTriggers);
+      }
+      choiceGrid.appendChild(resultIcon(womanHref, LAYER_ICONS.woman, labels.woman));
+
+      var muslimHref = "/pages/muslim.html" + q;
+      var muslimIcon = LAYER_ICONS.muslim;
+      var muslimLabel = labels.muslim;
+      if (data.decision) {
+        muslimHref = (DECISION_ROUTES[data.decision] || DECISION_ROUTES.doubt) + q;
+        if (data.muslim_trigger) muslimHref += "&trigger=" + encodeURIComponent(data.muslim_trigger);
+        muslimIcon = DECISION_ICONS[data.decision] || LAYER_ICONS.muslim;
+        muslimLabel = t("dec_" + data.decision, labels.muslim);
+      }
+      choiceGrid.appendChild(resultIcon(muslimHref, muslimIcon, muslimLabel));
+
+      choices.appendChild(choiceGrid);
+      resultsContent.appendChild(choices);
+
+      var evidenceItems = [];
+      ["sugar","sweetener","flavour","texture","enumbers"].forEach(function (layer) {
+        var items = byLayer[layer];
+        if (!items || !items.length) return;
+        evidenceItems.push({layer:layer,items:items});
+      });
+
+      if (evidenceItems.length) {
+        var evidence = resultBlock(t("res_evidence", "Evidence"));
+        var evidenceGrid = document.createElement("div");
+        evidenceGrid.className = "app-icon-grid";
+        evidenceItems.forEach(function (entry) {
+          evidenceGrid.appendChild(resultIcon(
+            LAYER_ROUTES[entry.layer] + q + "&trigger=" + encodeURIComponent(entry.items.map(function(i){return i.slug;}).join(",")),
+            LAYER_ICONS[entry.layer],
+            labels[entry.layer]
+          ));
+        });
+        evidence.appendChild(evidenceGrid);
+        resultsContent.appendChild(evidence);
+      }
+    }
+
+    if (session.barcode) {
+      var barcode = resultBlock(t("mode_barcode", "Barcode / GTIN"));
+      var barcodeCard = document.createElement("a");
+      barcodeCard.className = "app-result-card app-barcode-card";
+      barcodeCard.href = traceabilityUrl(session.barcode);
+      var left = document.createElement("div");
+      var code = document.createElement("div");
+      code.className = "app-barcode-code";
+      code.textContent = session.barcode.gtin;
+      left.appendChild(code);
+      var link = document.createElement("div");
+      link.className = "app-barcode-link";
+      link.textContent = t("open_traceability", "Open traceability");
+      left.appendChild(link);
+      barcodeCard.appendChild(left);
+      barcodeCard.appendChild(document.createTextNode("›"));
+      barcode.appendChild(barcodeCard);
+      resultsContent.appendChild(barcode);
+    }
+
+    if (session.nutrition) {
+      var payload = nutritionPayload(session.nutrition);
+      var declared = Array.isArray(payload.declared) ? payload.declared : [];
+      var nutrition = resultBlock(t("mode_nutrition", "Nutritional facts"));
+      var nutritionCard = document.createElement("div");
+      nutritionCard.className = "app-result-card";
+
+      declared.forEach(function (row) {
+        var r = document.createElement("div");
+        r.className = "app-nutrition-row";
+        var label = document.createElement("span");
+        label.textContent = row.label || row.key || "";
+        r.appendChild(label);
+        var value = document.createElement("strong");
+        value.textContent = (String(row.value == null ? "" : row.value) + (row.unit ? " " + row.unit : "")).trim();
+        r.appendChild(value);
+        nutritionCard.appendChild(r);
+      });
+
+      var nutritionLink = document.createElement("a");
+      nutritionLink.className = "app-nutrition-link";
+      nutritionLink.href = nutritionResultUrl(session.nutrition);
+      nutritionLink.innerHTML = "<span>" + t("view_nutrition", "View nutritional result") + "</span><span>›</span>";
+      nutritionCard.appendChild(nutritionLink);
+      nutrition.appendChild(nutritionCard);
+      resultsContent.appendChild(nutrition);
+    }
+  }
+
+  function showResults() {
+    if (readyBtn.disabled) return;
+    renderResults();
+    captureSession.hidden = true;
+    resultsScreen.hidden = false;
+    resultsScreen.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+
+  function showCaptureSession() {
+    resultsScreen.hidden = true;
+    captureSession.hidden = false;
+    selectMode(currentMode);
+  }
+
+  modeGrid.addEventListener("click", function (event) {
+    var tab = event.target.closest("[data-mode]");
+    if (tab) selectMode(tab.dataset.mode);
+  });
+
+  repeatBtn.addEventListener("click", resetPreview);
+  acceptBtn.addEventListener("click", acceptCapture);
+  readyBtn.addEventListener("click", showResults);
+  resultsBack.addEventListener("click", showCaptureSession);
+  barcodeManualBtn.addEventListener("click", async function () {
+    if (!window.BOTIA_WEB_AUTH) return;
+    var access = await window.BOTIA_WEB_AUTH.ensureAccess();
+    if (!access || access.allowed !== true || !access.uid) return;
+    await loadBarcodeLabels();
+    saveBarcode(barcodeManualInput.value, "manual", "manual");
+  });
+  barcodeManualInput.addEventListener("input", function () {
+    barcodeManualInput.value = digitsOnly(barcodeManualInput.value).slice(0,14);
+    captureStatus.textContent = "";
+  });
+  barcodeManualInput.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+      event.preventDefault();
+      barcodeManualBtn.click();
+    }
+  });
+
+  dropzone.addEventListener("click", function () { fileIn.click(); });
+  dropzone.addEventListener("keydown", function (event) {
+    if (event.key === "Enter" || event.key === " ") { event.preventDefault(); fileIn.click(); }
+  });
+  fileIn.addEventListener("change", function () { setFile(fileIn.files && fileIn.files[0]); });
+
+  ["dragenter","dragover"].forEach(function (name) {
+    dropzone.addEventListener(name, function (event) { event.preventDefault(); event.stopPropagation(); dropzone.classList.add("dragover"); });
+  });
+  ["dragleave","drop"].forEach(function (name) {
+    dropzone.addEventListener(name, function (event) { event.preventDefault(); event.stopPropagation(); dropzone.classList.remove("dragover"); });
+  });
+  dropzone.addEventListener("drop", function (event) {
+    if (event.dataTransfer && event.dataTransfer.files.length) setFile(event.dataTransfer.files[0]);
+  });
+  document.addEventListener("paste", function (event) {
+    if (!event.clipboardData || !event.clipboardData.items) return;
+    for (var i = 0; i < event.clipboardData.items.length; i++) {
+      var item = event.clipboardData.items[i];
+      if (item.type.indexOf("image") === 0) { setFile(item.getAsFile()); event.preventDefault(); return; }
+    }
+  });
+
+  if (homeLink) homeLink.href = BotiaRoutes.href("/");
+
+  paintAcceptedModes();
+  readyBtn.textContent = t("ready", "READY");
+  readyBtn.disabled = !(session.ingredients || session.nutrition || session.barcode);
+
+  var requestedMode = new URLSearchParams(location.search).get("mode");
+  selectMode(requestedMode && ["nutrition","ingredients","barcode"].includes(requestedMode) ? requestedMode : "ingredients");
+
+  window.setTimeout(function () {
+    readyBtn.textContent = t("ready", "READY");
+    repeatBtn.textContent = t("repeat", "Repeat");
+    acceptBtn.textContent = t("accept", "Accept");
+    document.getElementById("results_title").textContent = t("results_title", "BOTIA RESULTS");
+    paintAcceptedModes();
+    selectMode(currentMode);
+  }, 220);
+})();
+  </script>
+  <script src="/botia/assets/js/try-auth.js?v=20260917-8"></script>
+  <script src="/botia/assets/js/i18n-loader.js" defer></script>
+  <script src="/botia/assets/js/footer.js"></script>
+  <script src="/botia/assets/js/botia-chat.js"></script>
+
+
+</body></html>

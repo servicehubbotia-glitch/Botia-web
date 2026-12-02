@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr" data-botia-lang="fr" data-botia-path="/ingredients/traceability.html" dir="ltr" data-botia-translation="fr"><head>
+<meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOTIA — Traçabilité du produit</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/botia_jar_512.png" type="image/png">
+<style>
+:root{
+  --bg:var(--botia-bg-2);--bg2:var(--botia-bg);--panel:var(--botia-surface);--panel2:var(--botia-surface-2);
+  --text:var(--botia-text);--muted:var(--botia-text-muted);--soft:var(--botia-text-muted);
+  --accent:var(--botia-accent);--accent2:var(--botia-text-soft);--line:rgba(190,122,72,.28);
+  --lineStrong:rgba(230,160,107,.56);--shadow:0 18px 60px rgba(0,0,0,.38)
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;background:radial-gradient(circle at 50% -10%,rgba(160,48,42,.16),transparent 42%),var(--bg)}
+a{color:inherit}
+.brand{display:flex;justify-content:center;align-items:center;gap:8px;padding:16px 0 10px;border-bottom:1px solid var(--line)}
+.brand img{width:22px;height:22px}.brand span{font-size:.78rem;color:var(--soft);letter-spacing:.06em}.brand b{color:var(--accent)}
+.wrap{max-width:680px;margin:auto;padding:30px 20px 42px}
+.eyebrow{color:var(--accent);font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:1.85rem;margin:0 0 12px;line-height:1.2}
+.lead{color:var(--muted);line-height:1.65;margin:0 0 26px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+.label{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:800;margin-bottom:6px}
+.value{font-weight:700;color:var(--text);overflow-wrap:anywhere}
+.gtin{font-size:1.18rem;color:var(--accent2);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.identity-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.overall{margin-top:15px;padding-top:15px;border-top:1px solid var(--line)}
+.status-chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--lineStrong);border-radius:999px;padding:8px 12px;color:var(--accent2);font-size:.76rem;font-weight:800;letter-spacing:.025em}
+.status-symbol{width:1.25rem;height:1.25rem;display:inline-grid;place-items:center;border:1px solid currentColor;border-radius:50%;font-size:.72rem;line-height:1;font-weight:900;flex:0 0 auto}
+.section{color:var(--accent);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800;margin:30px 0 12px}
+.domain{margin:22px 0 10px;color:var(--text);font-size:1rem;font-weight:800}
+.record{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px;margin-bottom:12px}
+.record-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.record h2{font-size:1rem;margin:0;line-height:1.35}
+.record p{color:var(--muted);line-height:1.55;font-size:.9rem;margin:11px 0 0}
+.record dl{display:grid;grid-template-columns:minmax(80px,auto) 1fr;gap:7px 13px;margin:14px 0 0;font-size:.82rem;padding-top:13px;border-top:1px solid var(--line)}
+.record dt{color:var(--soft)}.record dd{margin:0;color:var(--text);overflow-wrap:anywhere}
+.scope-note{margin-top:12px;padding:10px 12px;border-left:3px solid var(--accent);background:rgba(230,160,107,.06);color:var(--muted);font-size:.8rem;line-height:1.5}
+.source-link{display:inline-block;margin-top:14px;color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--lineStrong);padding-bottom:2px;font-size:.87rem}
+.source-link:focus-visible{outline:2px solid var(--accent2);outline-offset:4px;border-radius:2px}
+.consulted{display:flex;flex-wrap:wrap;gap:8px}
+.source-pill{border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--muted);font-size:.76rem;background:rgba(255,255,255,.02)}
+.empty{border:1px dashed var(--lineStrong);border-radius:16px;padding:18px;color:var(--muted);line-height:1.55}
+.principle{margin-top:26px;padding:16px;border-left:3px solid var(--accent);background:rgba(230,160,107,.06);color:var(--muted);line-height:1.55;font-size:.86rem}
+.warning{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:13px;color:var(--muted);font-size:.82rem;line-height:1.5}
+.disclaimer{max-width:680px;margin:auto;padding:0 24px 34px;text-align:center;color:var(--soft);font-size:.75rem;line-height:1.5}
+[hidden]{display:none!important}
+@media(max-width:520px){
+  .identity-grid{grid-template-columns:1fr}
+  .record-head{display:block}.record-head .status-chip{margin-top:10px}
+  .record dl{grid-template-columns:1fr}
+  .record dt{margin-top:4px}
+}
+</style>
+<link rel="stylesheet" href="/botia/assets/theme.css">
+<script defer src="/botia/assets/js/theme.js"></script>
+<meta name="description" content="Le code-barres identifie un produit. Les sources déterminent ce qui peut vraiment être vérifié à son sujet."><meta property="og:title" content="BOTIA — Traçabilité du produit"><meta property="og:description" content="Le code-barres identifie un produit. Les sources déterminent ce qui peut vraiment être vérifié à son sujet."><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://www.botia-safefood.com/fr/ingredients/traceability.html"><link rel="canonical" href="https://www.botia-safefood.com/fr/ingredients/traceability.html"><link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/ingredients/traceability.html"><link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/es/ingredients/traceability.html"><link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ar/ingredients/traceability.html"><link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/de/ingredients/traceability.html"><link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/fr/ingredients/traceability.html"><link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/nl/ingredients/traceability.html"><link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/it/ingredients/traceability.html"><link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/pt/ingredients/traceability.html"><link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/pl/ingredients/traceability.html"><link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ro/ingredients/traceability.html"><link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ru/ingredients/traceability.html"><link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/tr/ingredients/traceability.html"><link rel="alternate" hreflang="zh-Hans" href="https://www.botia-safefood.com/zh/ingredients/traceability.html"><link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/id/ingredients/traceability.html"><link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/ingredients/traceability.html"><link rel="manifest" href="/fr/manifest.json"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="BOTIA"><script src="/botia/assets/js/ios-install.js" defer></script></head><body data-botia-module="traceability" dir="ltr">
+<div class="brand">
+  <img src="/botia_jar_512.png" alt="">
+  <span><b>BOTIA</b> · botia-safefood.com</span>
+</div>
+
+<aside class="botia-ios-install" hidden="hidden"><span>Installez BOTIA : touchez « Partager », puis « Sur l’écran d’accueil ».</span><button type="button">Fermer</button></aside><noscript><nav class="botia-language-links" data-botia-languages=""><a href="/ingredients/traceability.html" lang="en" hreflang="en" dir="auto">English</a>
+<a href="/es/ingredients/traceability.html" lang="es" hreflang="es" dir="auto">Español</a>
+<a href="/ar/ingredients/traceability.html" lang="ar" hreflang="ar" dir="auto">العربية</a>
+<a href="/de/ingredients/traceability.html" lang="de" hreflang="de" dir="auto">Deutsch</a>
+<a href="/fr/ingredients/traceability.html" lang="fr" hreflang="fr" dir="auto">Français</a>
+<a href="/nl/ingredients/traceability.html" lang="nl" hreflang="nl" dir="auto">Nederlands</a>
+<a href="/it/ingredients/traceability.html" lang="it" hreflang="it" dir="auto">Italiano</a>
+<a href="/pt/ingredients/traceability.html" lang="pt" hreflang="pt" dir="auto">Português</a>
+<a href="/pl/ingredients/traceability.html" lang="pl" hreflang="pl" dir="auto">Polski</a>
+<a href="/ro/ingredients/traceability.html" lang="ro" hreflang="ro" dir="auto">Română</a>
+<a href="/ru/ingredients/traceability.html" lang="ru" hreflang="ru" dir="auto">Русский</a>
+<a href="/tr/ingredients/traceability.html" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+<a href="/zh/ingredients/traceability.html" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a>
+<a href="/id/ingredients/traceability.html" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+</nav></noscript><main class="wrap">
+  <div class="eyebrow" id="eyebrow">Identifier le produit</div>
+  <h1 id="title">Traçabilité du produit</h1>
+  <p class="lead" id="lead">Le code-barres identifie un produit. Les sources déterminent ce qui peut vraiment être vérifié à son sujet.</p>
+
+  <section class="card" aria-labelledby="identity_title">
+    <div class="label" id="identity_title">Identifiant du produit</div>
+    <div class="value gtin" id="gtin">—</div>
+
+    <div class="identity-grid">
+      <div id="product_block" hidden="">
+        <div class="label" id="product_label">Produit</div>
+        <div class="value" id="product">—</div>
+      </div>
+      <div id="brand_block" hidden="">
+        <div class="label" id="brand_label">Marque</div>
+        <div class="value" id="brand">—</div>
+      </div>
+      <div id="market_block" hidden="">
+        <div class="label" id="market_label">Marché de référence</div>
+        <div class="value" id="market">Contexte marché / registre</div>
+      </div>
+      <div id="gtin14_block" hidden="">
+        <div class="label" id="gtin14_label">Code GTIN-14 (format standard)</div>
+        <div class="value" id="gtin14">—</div>
+      </div>
+    </div>
+
+    <div class="overall" id="overall_block" hidden="">
+      <div class="label" id="overall_label">Statut global de traçabilité</div>
+      <div id="overall_status"></div>
+    </div>
+  </section>
+
+  <div class="section" id="records_title">Informations vérifiées</div>
+  <div id="records"></div>
+  <div class="empty" id="empty_state">Aucune donnée de traçabilité n'a été envoyée à cet affichage.</div>
+
+  <section id="consulted_section" hidden="">
+    <div class="section" id="consulted_title">Sources consultées</div>
+    <div class="consulted" id="consulted_sources"></div>
+  </section>
+
+  <section id="warnings_section" hidden="">
+    <div class="section" id="warnings_title">Remarques</div>
+    <div id="warnings"></div>
+  </section>
+
+  <div class="principle" id="principle">Une information manquante n'est pas un résultat négatif. BOTIA montre seulement ce que la source confirme. Et uniquement pour le sujet exact et le champ précis indiqués.</div>
+<p class="botia-app-invite">BOTIA lit les étiquettes alimentaires. <a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=fr">Téléchargez l’application Android sur Google Play.</a></p></main>
+
+<p class="disclaimer" id="disclaimer">Un code-barres identifie le produit. Les sources vérifient les faits. BOTIA ne complète pas les informations manquantes.</p>
+
+<script defer src="/botia/assets/js/i18n-loader.js"></script>
+<script defer src="/botia/assets/js/traceability.js"></script>
+<script defer src="/botia/assets/js/manufacturer-email.js"></script>
+
+
+</body></html>

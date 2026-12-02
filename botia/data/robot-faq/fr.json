@@ -1,0 +1,1722 @@
+{
+  "landing": [
+    {
+      "question": "Pourquoi BOTIA commence-t-il par la liste des ingrédients plutôt que par le code-barres ?",
+      "answer": "Parce qu'un code-barres identifie un produit mais n'explique pas sa formulation. BOTIA commence par la liste réelle des ingrédients, car elle montre ce que le fabricant déclare que l'aliment contient."
+    },
+    {
+      "question": "Pourquoi BOTIA ne donne-t-il pas de score ni de verdict ?",
+      "answer": "Parce qu'un score unique mélangerait différentes questions et masquerait ce qui ne peut pas être connu à partir de l'étiquette. BOTIA sépare ce qui est déclaré, ce qui peut être identifié, ce qui est incertain et les preuves qui l'étayent."
+    },
+    {
+      "question": "Pourquoi la même étiquette soulève-t-elle des questions différentes selon qui la lit ?",
+      "answer": "Parce que la même liste peut avoir de l'importance pour des raisons nutritionnelles, religieuses ou éthiques, ou en raison de l'origine animale, de la grossesse ou de l'exposition. BOTIA garde ces questions séparées plutôt que de les réduire à une seule réponse."
+    }
+  ],
+  "nutrition_overview": [
+    {
+      "question": "Que signifie « pour 100 g » sur une étiquette nutritionnelle ?",
+      "answer": "La quantité de chaque nutriment est donnée pour 100 grammes ou 100 millilitres de produit. Vous pouvez ainsi comparer les produits même lorsque leurs portions sont différentes."
+    },
+    {
+      "question": "Quelle est la différence entre le sel et le sodium ?",
+      "answer": "Le sodium est un minéral. Le sel ordinaire est du chlorure de sodium. Pour obtenir la quantité de sel, multipliez le sodium par 2,5."
+    },
+    {
+      "question": "Pourquoi BOTIA garde-t-il séparées les valeurs de l'étiquette et les valeurs de référence officielles ?",
+      "answer": "Un chiffre indique ce que dit le produit. L'autre permet de le comparer à une référence officielle. Si vous les mélangez, ils peuvent sembler identiques. Mais ils dépendent du pays, de la quantité de référence et du type d'aliment."
+    }
+  ],
+  "muslim": [
+    {
+      "question": "Pourquoi une étiquette conforme à la loi peut-elle quand même ne pas suffire pour le halal ?",
+      "answer": "La législation alimentaire générale n'exige pas toujours que l'étiquette indique d'où vient un additif. Elle n'exige pas toujours des détails sur le procédé. Les critères halal peuvent précisément nécessiter ces informations."
+    },
+    {
+      "question": "L'étiquette indique l'animal. Pourquoi BOTIA ne peut-il pas dire si l'abattage était halal ?",
+      "answer": "L'animal peut apparaître sur l'étiquette. Mais la méthode d'abattage n'y figure presque jamais. BOTIA ne peut pas transformer une information manquante en confirmation."
+    },
+    {
+      "question": "Quelle est la différence entre la transparence et la certification halal ?",
+      "answer": "La transparence consiste à expliquer ce que dit l'étiquette et ce qu'elle laisse ouvert. La certification halal va plus loin. Elle vérifie aussi les procédés, l'origine, la manipulation et d'autres exigences. Une liste des ingrédients seule ne peut pas les prouver."
+    }
+  ],
+  "animal": [
+    {
+      "question": "Pourquoi dois-je quand même vérifier les ingrédients d'un produit 'végane' ?",
+      "answer": "Le seul mot 'végane' ne montre pas d'où vient chaque ingrédient. Il ne montre pas comment le produit a été fabriqué. BOTIA vérifie la liste des ingrédients. Lorsque l'origine n'est pas indiquée, BOTIA garde ce doute visible."
+    },
+    {
+      "question": "Pourquoi seul le fabricant sait-il d'où viennent certains ingrédients ?",
+      "answer": "Certains ingrédients peuvent être fabriqués à partir de sources différentes. Par exemple : E471, E472, les lécithines, les enzymes ou les arômes. L'étiquette peut donner seulement le nom. Elle peut ne pas dire quelle source a été utilisée."
+    },
+    {
+      "question": "Un produit peut-il contenir un élément d'origine animale qui ne figure pas dans la liste des ingrédients ?",
+      "answer": "Oui. Dans certains cas, certaines substances ne doivent pas obligatoirement être indiquées comme ingrédients. Par exemple, les auxiliaires technologiques utilisés pendant la fabrication. S'ils ne sont pas sur l'étiquette, BOTIA ne peut pas non plus les trouver."
+    }
+  ],
+  "woman": [
+    {
+      "question": "Pourquoi BOTIA montre-t-il des informations lorsqu'il ne trouve aucun ingrédient sur l'étiquette ?",
+      "answer": "Certains sujets ne dépendent pas d'un ingrédient sur l'étiquette. Par exemple : les substances qui passent de l'emballage, certains contaminants persistants ou une exposition qui affecte les hormones. BOTIA les montre pour donner du contexte. Il ne dit pas que leur présence est prouvée dans ce produit."
+    },
+    {
+      "question": "Interagir avec les hormones est-il la même chose que les perturber ?",
+      "answer": "Non. Une substance peut agir sur les hormones sans qu'aucun dommage soit démontré. La perturbation endocrinienne doit être vérifiée pour cette substance précise et ce niveau d'exposition."
+    },
+    {
+      "question": "Pourquoi la recherche sur l'alimentation s'est-elle concentrée sur les hommes adultes pendant des décennies ?",
+      "answer": "Beaucoup d'études anciennes étaient conçues autour des hommes adultes. Ou elles n'examinaient pas correctement les différences entre les hommes et les femmes. C'est pourquoi BOTIA sépare les données spécifiques aux femmes, lorsqu'elles existent."
+    }
+  ],
+  "hidden_sugars": [
+    {
+      "question": "Pourquoi un produit 'fit' ou 'naturel' peut-il contenir du sucre sans le dire ?",
+      "answer": "Les sucres libres peuvent apparaître sous d'autres noms. Par exemple : glucose, fructose, sirops, miel ou jus concentrés. Le nom commercial du produit ne change pas la liste des ingrédients."
+    },
+    {
+      "question": "Pourquoi BOTIA montre-t-il la maltodextrine si l'OMS ne la classe pas comme sucre libre ?",
+      "answer": "La maltodextrine est un glucide que le corps digère très vite. Mais ce n'est pas un sucre libre selon la définition de l'OMS. BOTIA la montre séparément. Si vous cherchez seulement le mot 'sucre', vous pouvez la manquer."
+    },
+    {
+      "question": "Pourquoi BOTIA ne me dit-il pas combien de sucre contient le produit ?",
+      "answer": "La liste des ingrédients montre quels ingrédients sont présents et dans quel ordre. Elle ne montre pas la quantité totale de sucre. Pour trouver les grammes, consultez les informations nutritionnelles sur l'étiquette."
+    }
+  ],
+  "not_sugar": [
+    {
+      "question": "L'OMS déconseille les édulcorants. Cela signifie-t-il qu'ils ne sont pas sûrs ?",
+      "answer": "Non. La recommandation de l'OMS de 2023 concerne le contrôle du poids. Elle est conditionnelle. Ce n'est pas une évaluation de sécurité. Elle ne dit pas que ces substances ne sont pas sûres."
+    },
+    {
+      "question": "Pourquoi les polyols (sucres-alcools) ne sont-ils pas couverts par cette recommandation de l'OMS ?",
+      "answer": "La recommandation les exclut volontairement. Les polyols viennent des sucres et apportent de l'énergie. Ils ne font donc pas partie du groupe des édulcorants sans sucre couvert par la recommandation."
+    },
+    {
+      "question": "Pourquoi un produit « sans sucres » peut-il contenir plusieurs édulcorants différents ?",
+      "answer": "« Sans sucres » ne signifie pas « sans rien qui donne un goût sucré aux aliments ». Un produit peut associer plusieurs édulcorants. Chacun apparaît séparément dans la liste des ingrédients."
+    }
+  ],
+  "tasting_like_itself": [
+    {
+      "question": "Pourquoi un aliment a-t-il besoin d'arômes pour avoir son propre goût ?",
+      "answer": "Les arômes renforcent le goût, le modifient ou le rétablissent. Cela arrive surtout après une transformation. Si un produit contient des arômes, une partie de son goût vient d'un mélange ajouté."
+    },
+    {
+      "question": "Qu'y a-t-il de « naturel » dans un arôme naturel ?",
+      "answer": "« Naturel » décrit le type d'arôme. Cela ne signifie pas que le produit est peu transformé. Cela ne signifie pas que l'étiquette indique l'origine exacte. L'arôme peut venir de matières animales ou végétales, ou de la fermentation."
+    },
+    {
+      "question": "Pourquoi les arômes sont-ils un signe d'aliment ultra-transformé ?",
+      "answer": "NOVA considère les arômes comme l'un des signes d'un produit ultra-transformé. Malgré cela, BOTIA n'attribue pas à lui seul un groupe NOVA complet au produit. BOTIA ne connaît pas tous les détails de sa fabrication."
+    }
+  ],
+  "what_holds_it": [
+    {
+      "question": "À quoi sert un épaississant ou un émulsifiant s'il n'apporte aucune valeur nutritionnelle ?",
+      "answer": "Il change la structure de l'aliment. Il peut l'épaissir. Il peut le maintenir stable. Il peut mélanger l'eau et les graisses. Il peut garder une texture uniforme. Sa fonction est technique, pas nutritionnelle."
+    },
+    {
+      "question": "Pourquoi un aliment peu transformé n'a-t-il pas besoin de substances qui modifient la texture ?",
+      "answer": "Sa texture vient surtout de l'aliment lui-même. Ces substances sont ajoutées lorsqu'un produit a besoin d'une certaine texture. Elles la créent, la rétablissent ou la maintiennent."
+    },
+    {
+      "question": "Que signifie le fait qu'un additif soit en cours d'évaluation scientifique ?",
+      "answer": "Cela signifie que les scientifiques examinent de nouveau les données ou les mettent à jour. Cela ne signifie pas que l'additif est interdit. Cela ne signifie pas qu'il a été démontré qu'il n'est pas sûr."
+    }
+  ],
+  "the_code_system": [
+    {
+      "question": "Pourquoi un même additif a-t-il des noms différents selon les pays ?",
+      "answer": "Le système de chaque pays peut utiliser ses propres codes, noms chimiques ou termes. Les numéros E sont le système européen. D'autres marchés peuvent indiquer un code différent ou le nom complet."
+    },
+    {
+      "question": "Si un additif est autorisé, cela signifie-t-il qu'il ne fait pas débat ?",
+      "answer": "Non. Autorisé signifie qu'il respecte les conditions légales actuelles pour des usages précis. Les données scientifiques peuvent encore être réexaminées. Les conditions peuvent changer."
+    },
+    {
+      "question": "Pourquoi un même ingrédient peut-il apparaître comme E471 ou sous son nom chimique ?",
+      "answer": "E471 est un code qui identifie l'additif. L'étiquette peut indiquer le code, le nom ou les deux. Cela dépend du pays et des pratiques d'étiquetage."
+    }
+  ],
+  "ultra_processed": [
+    {
+      "question": "Un produit pauvre en sucre et riche en protéines peut-il être ultra-transformé ?",
+      "answer": "Oui. NOVA ne classe pas les aliments selon leur quantité de sucre, de graisses ou de protéines. Elle les classe selon le degré de transformation et la façon dont ils ont été fabriqués."
+    },
+    {
+      "question": "Quelle est la différence entre un aliment transformé et un aliment ultra-transformé ?",
+      "answer": "Un aliment transformé a été modifié, mais on peut encore y reconnaître l'aliment d'origine. Un aliment ultra-transformé est un produit industriel. Il peut contenir des substances et des additifs rarement utilisés dans une cuisine familiale."
+    },
+    {
+      "question": "Pourquoi BOTIA ne dit-il pas si un produit est ultra-transformé ?",
+      "answer": "BOTIA lit les ingrédients sur l'étiquette. Il ne connaît pas tous les procédés industriels ni la façon dont le produit entier a été fabriqué. Il peut montrer des signes d'ultra-transformation. Il ne les transforme pas en classement automatique du produit."
+    }
+  ],
+  "undeclared_origin": [
+    {
+      "question": "Pourquoi 72 % des produits analysés n'ont-ils pas pu être confirmés ?",
+      "answer": "Dans cette analyse, l'étiquette ne disait pas d'où venaient des ingrédients importants. Ce n'était pas parce qu'ils étaient interdits. Le chiffre vient d'étiquettes lues par BOTIA en mars et avril 2026. La plupart étaient aux Pays-Bas et en Belgique, avec la couche Musulman."
+    },
+    {
+      "question": "Si un ingrédient est douteux, est-il suspect ?",
+      "answer": "Non. 'Douteux' signifie qu'une information manque. Par exemple, son origine ou le procédé utilisé. Ce n'est pas une accusation. Ce n'est pas un signe que l'ingrédient est nocif."
+    },
+    {
+      "question": "Pour qui une étiquette est-elle vraiment écrite ?",
+      "answer": "Une étiquette est écrite principalement pour respecter les exigences légales. Elle peut donc être correcte sur le plan légal sans répondre à vos questions. Par exemple, d'où vient un ingrédient, comment il a été fabriqué ou ce qu'il signifie en pratique."
+    }
+  ],
+  "regulatory": [
+    {
+      "question": "Si un ingrédient n'apparaît pas ici, cela signifie-t-il qu'il est autorisé ?",
+      "answer": "Non. Cela signifie seulement que BOTIA n'a pas de mesure vérifiée dans cet explorateur pour cet ingrédient et ce périmètre précis ; l'absence d'une ligne ne doit pas être interprétée comme une autorisation."
+    },
+    {
+      "question": "Pourquoi le même ingrédient apparaît-il sur plusieurs lignes ?",
+      "answer": "Parce que la même substance peut être soumise à différentes mesures selon le pays, l'autorité, l'usage, la concentration, la catégorie d'aliment ou le type d'obligation. Chaque ligne garde ce contexte séparé."
+    },
+    {
+      "question": "Que signifie qu'une mesure est en vigueur ?",
+      "answer": "Cela signifie que la mesure est enregistrée comme actuellement applicable dans la juridiction et le périmètre indiqués sur la ligne. Cela ne signifie pas qu'il s'agit d'une règle universelle ni d'une évaluation générale de sécurité."
+    }
+  ],
+  "acesulfame_k": [
+    {
+      "question": "C'est un édulcorant autorisé. Pourquoi y a-t-il alors une limite quotidienne ?",
+      "answer": "L'autorisation signifie qu'il peut être utilisé sous certaines conditions. La limite quotidienne est une chose différente. C'est la quantité qu'une personne peut consommer chaque jour pendant toute sa vie. La liste des ingrédients ne montre pas quelle quantité l'aliment contient. Vous ne pouvez pas non plus additionner ce que vous consommez avec d'autres produits."
+    },
+    {
+      "question": "Pourquoi est-il presque toujours mélangé à d'autres édulcorants ?",
+      "answer": "L'acésulfame K est extrêmement sucré. En plus grandes quantités, il peut laisser son propre arrière-goût. Le mélanger avec d'autres édulcorants aide à ajuster le goût. Cela donne aussi le goût sucré souhaité avec moins de chaque édulcorant."
+    }
+  ],
+  "folic_acid": [
+    {
+      "question": "Pourquoi ajoute-t-on de l'acide folique à la farine ou aux céréales ? Comment cet enrichissement apparaît-il sur l'étiquette ?",
+      "answer": "Il est ajouté pour enrichir l'aliment en vitamine B9. Sur l'étiquette, il peut apparaître comme acide folique, folate ou vitamine B9. La liste des ingrédients peut ne pas montrer la quantité. Elle ne peut alors pas dire quelle quantité l'aliment apporte."
+    },
+    {
+      "question": "Pourquoi BOTIA montre-t-il l'acide folique dans la couche Femme ?",
+      "answer": "Les données spécifiques aux femmes concernent la grossesse. Elles concernent aussi le développement du bébé. C'est à ce moment que l'apport compte le plus. BOTIA montre ce contexte. Il ne calcule pas quelle quantité un produit apporte."
+    }
+  ],
+  "advantame": [
+    {
+      "question": "Pourquoi l'advantame n'est-il autorisé que pour certains aliments et certaines quantités ?",
+      "answer": "L'autorisation s'applique à certains usages et à certaines quantités. Elle ne couvre pas tous les aliments dans toutes les quantités. Voir l'advantame sur l'étiquette ne suffit pas. Pour vérifier les règles, il faut aussi connaître la quantité. Et le pays ou la région."
+    },
+    {
+      "question": "Pourquoi faut-il une si petite quantité par rapport au sucre ?",
+      "answer": "L'advantame est un édulcorant extrêmement puissant. Il est environ 20 000 fois plus sucré que le sucre. Une très petite quantité donne donc le même goût sucré."
+    }
+  ],
+  "agar": [
+    {
+      "question": "Pourquoi y a-t-il de l'agar dans ce produit ? Quel est son effet sur la texture ?",
+      "answer": "L'agar est un ingrédient fabriqué à partir d'algues. Il sert à gélifier, épaissir ou stabiliser les aliments. Le voir sur l'étiquette ne dit pas quelle quantité est présente. Cela ne dit pas non plus quelle consistance exacte il donne à ce produit."
+    },
+    {
+      "question": "Peut-il remplacer la gélatine dans un produit végane ?",
+      "answer": "Oui. L'agar est un gélifiant d'origine végétale. Il peut remplacer la gélatine dans de nombreux aliments. Mais il ne se comporte pas exactement de la même façon. La texture est différente. Le gel prend à une température différente. Il fond aussi d'une autre manière."
+    }
+  ],
+  "alcohol": [
+    {
+      "question": "Un produit indique « sans alcool ». Pourquoi l'étiquette mentionne-t-elle quand même de l'alcool ?",
+      "answer": "Le sens légal de « sans alcool » varie selon le marché. Il peut permettre une petite quantité résiduelle. Pour comprendre cette allégation, vérifiez le pays et la quantité indiquée. La liste des ingrédients seule ne peut pas mesurer ce qui reste."
+    },
+    {
+      "question": "Pour le cancer, l'OMS dit qu'il n'existe pas de niveau sûr. Pourquoi même une petite quantité pose-t-elle problème ?",
+      "answer": "Aucun niveau de consommation d'alcool sans risque de cancer n'a été trouvé. Cela ne signifie pas que toutes les quantités présentent le même risque. L'étiquette seule ne peut pas mesurer la consommation ou le risque d'une personne."
+    },
+    {
+      "question": "Un certificat halal règle-t-il la question de l'alcool indiqué dans les ingrédients ?",
+      "answer": "Non. BOTIA montre toujours l'alcool indiqué sur l'étiquette. Il continue de le classer comme Haram selon ses critères. BOTIA n'interprète pas ce que l'organisme de certification en a fait. Il ne remplace pas l'évaluation de cet organisme."
+    }
+  ],
+  "alginates": [
+    {
+      "question": "Pourquoi E400, E401, E402 et les autres alginates ne sont-ils pas le même additif ?",
+      "answer": "Ce sont des membres différents d'une même famille. Leur composition et leur évaluation sont différentes. C'est particulièrement vrai pour l'alginate de propylène glycol E405. Ils viennent tous d'algues marines. Mais cela n'en fait pas le même additif."
+    },
+    {
+      "question": "Le produit n'est pas marin. Pourquoi contient-il un ingrédient issu d'algues marines ?",
+      "answer": "Les alginates sont utilisés pour la fonction qu'ils remplissent dans les aliments. Ils ne sont pas utilisés parce que l'aliment est marin. Ils peuvent épaissir, gélifier ou stabiliser de nombreux produits différents. Cela ne dépend pas des ingrédients principaux."
+    }
+  ],
+  "fenugreek": [
+    {
+      "question": "Le fenugrec peut-il avoir un autre nom sur l'étiquette ? Peut-il se trouver dans un mélange d'épices ? Est-ce important pour les allergies ?",
+      "answer": "Il peut apparaître comme fenugrec, graine de fenugrec ou extrait de fenugrec. Il peut aussi faire partie d'un mélange d'épices. Parfois, l'étiquette nomme seulement le mélange. On ne peut alors pas savoir s'il contient du fenugrec. On ne peut pas non plus savoir si cela compte pour une allergie précise. Il faut plus d'informations du fabricant."
+    },
+    {
+      "question": "Pourquoi BOTIA montre-t-il le fenugrec dans la couche Femme ?",
+      "answer": "Les données scientifiques documentées concernent la grossesse et l'allaitement. BOTIA montre ce contexte lorsque l'étiquette nomme le fenugrec. Il ne peut pas dire quelle quantité le produit contient."
+    }
+  ],
+  "allura_red": [
+    {
+      "question": "En Europe, ce colorant exige un avertissement pour les enfants. En Californie, il sera interdit dans certains aliments scolaires. Pourquoi les deux ?",
+      "answer": "Les deux mesures portent sur des choses différentes. L'avertissement européen concerne l'activité et l'attention des enfants. La Californie limite certains aliments scolaires. Les données derrière l'avertissement viennent de mélanges de colorants. Elles ne montrent pas un effet du rouge Allura seul."
+    },
+    {
+      "question": "Un même produit contient du rouge Allura dans un pays. Dans un autre, il contient des colorants naturels. Pourquoi ?",
+      "answer": "Les règles sur les colorants diffèrent d'un marché à l'autre. Les recettes commerciales diffèrent aussi. Un fabricant peut changer la recette d'un même produit. Cela l'aide à respecter les règles locales ou les préférences des consommateurs. Le nom du produit reste le même."
+    }
+  ],
+  "aspartame": [
+    {
+      "question": "L'aspartame est autorisé. Pourquoi le CIRC l'a-t-il classé comme peut-être cancérogène ?",
+      "answer": "« Peut-être cancérogène » signifie qu'il pourrait causer un cancer. Cela repose sur des données limitées. L'autorisation tient aussi compte de la quantité consommée par les personnes. Le classement du CIRC et la limite quotidienne peuvent donc tous deux rester valables. Cela ne signifie pas que n'importe quelle quantité cause un cancer."
+    },
+    {
+      "question": "Pourquoi les produits contenant de l'aspartame doivent-ils avertir de la présence de phénylalanine ?",
+      "answer": "Le corps décompose l'aspartame en partie en phénylalanine. Les personnes atteintes de phénylcétonurie ne peuvent pas traiter la phénylalanine normalement. Les étiquettes doivent donc les avertir que le produit en contient."
+    }
+  ],
+  "brilliant_blue": [
+    {
+      "question": "Pourquoi y a-t-il du bleu brillant dans un chocolat qui paraît marron ?",
+      "answer": "Les colorants peuvent être mélangés pour ajuster la teinte. Le bleu peut corriger ou approfondir un marron. Le résultat ne paraît pas bleu. L'étiquette ne dit pas quelle quantité est présente. Elle ne confirme pas non plus le changement recherché dans ce chocolat."
+    },
+    {
+      "question": "Le JECFA n'a trouvé aucune préoccupation pour la santé à l'apport estimé. Pourquoi est-il alors autorisé avec des limites d'utilisation ?",
+      "answer": "Cette conclusion s'applique seulement à l'apport estimé. Elle ne s'applique pas à toutes les quantités possibles. Les limites d'utilisation maintiennent l'autorisation dans certaines conditions. Et la liste des ingrédients ne peut pas vérifier la dose."
+    }
+  ],
+  "e500": [
+    {
+      "question": "Que fait le bicarbonate de sodium dans les aliments ? Pourquoi apparaît-il comme E500 ?",
+      "answer": "Il aide les pâtes à lever. Il peut aussi réguler l'acidité. Le bicarbonate est E500(ii), qui fait partie de la famille E500. Le code nomme l'additif. Ce n'est pas une substance différente du bicarbonate de cuisine."
+    },
+    {
+      "question": "Pourquoi le bicarbonate de sodium est-il dans la couche Femme ? Et pourquoi sous les numéros E ?",
+      "answer": "Le numéro E nomme l'additif. Femme montre un lien observé dans l'étude NutriNet-Santé. Elle relie une consommation plus élevée de E500 au cancer du sein avant la ménopause. L'étude ne prouve pas une cause."
+    }
+  ],
+  "bpa": [
+    {
+      "question": "Le BPA n'est pas un ingrédient. Il fait partie de l'emballage. Que signifie vraiment « sans BPA » ?",
+      "answer": "C'est une allégation sur le matériau de l'emballage. Ce n'est pas une mesure dans l'aliment. BOTIA lit la liste des ingrédients. À partir de cette liste, il ne peut pas confirmer que l'emballage est sans BPA. D'autres substances peuvent aussi être passées dans l'aliment. BOTIA ne peut pas non plus l'exclure."
+    },
+    {
+      "question": "Le BPA a été utilisé légalement pendant des années. Pourquoi l'UE l'a-t-elle maintenant interdit dans de nombreux matériaux en contact avec les aliments ?",
+      "answer": "La nouvelle évaluation a trouvé des effets sur le système immunitaire. Elle a aussi placé l'apport estimé au-dessus de la nouvelle limite. L'interdiction couvre les matériaux nommés dans la loi. Il existe des exceptions et des périodes de transition. Cela ne prouve pas qu'un emballage précis contient du BPA."
+    }
+  ],
+  "bone_phosphate": [
+    {
+      "question": "Pourquoi sa limite dépend-elle aussi d'autres sources de phosphore ?",
+      "answer": "Son phosphore s'ajoute à celui des autres phosphates et aliments. La limite porte sur le total. Ce n'est pas une nouvelle limite pour chaque ingrédient. L'étiquette ne peut pas dire quelle quantité le phosphate d'os apporte. Elle ne peut pas non plus donner l'apport quotidien total."
+    },
+    {
+      "question": "Certains additifs viennent d'os d'animaux. Pourquoi leur nom ne le montre-t-il pas clairement ?",
+      "answer": "Le nom décrit l'ingrédient phosphate. Il ne décrit pas toujours son origine. Le phosphate d'os comestible est fabriqué à partir d'os d'animaux. Son origine peut donc compter. Mais son nom décrit surtout sa composition."
+    }
+  ],
+  "bht": [
+    {
+      "question": "Pourquoi y a-t-il du BHT dans des céréales ? Quelle est sa fonction ?",
+      "answer": "C'est un antioxydant. Il ralentit l'oxydation des graisses et des huiles. Ainsi, elles ne rancissent pas. L'étiquette ne dit pas quelle quantité a été utilisée. Elle ne dit pas non plus où il remplit cette fonction dans les céréales."
+    },
+    {
+      "question": "Des experts ont examiné les effets possibles sur les hormones et la thyroïde. Le BHT est toujours autorisé. Que signifie cela ?",
+      "answer": "Cela signifie que le BHT reste autorisé selon ses conditions d'utilisation. En parallèle, les experts examinent les données disponibles. Des effets ont été observés chez les animaux à fortes doses. Une activité hormonale a été observée en laboratoire. Cela ne prouve pas les mêmes effets lorsqu'on mange un produit précis."
+    }
+  ],
+  "cadmium": [
+    {
+      "question": "Le cadmium ne figure pas dans la liste des ingrédients. Pourquoi peut-il alors être une source de préoccupation ?",
+      "answer": "Le cadmium n'est pas un ingrédient ajouté. C'est un contaminant issu de l'environnement. Il peut entrer dans les aliments par le sol. La liste peut montrer les aliments qui peuvent contribuer à l'apport en cadmium. Mais elle ne prouve pas que ce produit contient du cadmium. Et elle ne mesure pas la quantité."
+    },
+    {
+      "question": "Pourquoi les limites légales du cadmium varient-elles selon l'aliment ?",
+      "answer": "La loi fixe une limite différente pour chaque type d'aliment. Chaque produit doit donc être comparé à sa propre limite. Pour le vérifier, il faut mesurer le cadmium du produit. La liste des ingrédients ne donne pas cette quantité."
+    }
+  ],
+  "caffeine": [
+    {
+      "question": "Pourquoi une étiquette peut-elle mentionner la caféine sans sa quantité ?",
+      "answer": "La liste des ingrédients peut indiquer que l'aliment contient de la caféine. Elle n'a pas à dire combien. Le café, le thé ou le guarana peuvent être indiqués sans quantité exacte. BOTIA ne peut alors pas calculer la caféine qu'ils apportent."
+    },
+    {
+      "question": "Un adulte a une quantité de caféine acceptable. Pourquoi est-elle différente pendant la grossesse ?",
+      "answer": "Pendant la grossesse, le développement du bébé est aussi pris en compte. Une consommation élevée est liée à une perte de grossesse. Elle est aussi liée à un faible poids de naissance. La quantité d'un produit ne représente pas toute la caféine de la journée."
+    }
+  ],
+  "carbohydrate": [
+    {
+      "question": "Pourquoi les glucides totaux, les « glucides nets », les fibres et les polyols ne semblent-ils pas toujours correspondre lorsqu'on les additionne ?",
+      "answer": "Toutes les étiquettes n'incluent pas les mêmes éléments dans les « glucides ». Et les « glucides nets » peuvent être calculés d'une autre façon. Les fibres et les polyols ne sont pas forcément indiqués séparément. BOTIA ne peut alors pas calculer les chiffres."
+    },
+    {
+      "question": "Pourquoi les règles obligatoires sur les glucides indiqués sur l'étiquette varient-elles selon le pays ?",
+      "answer": "Chaque marché détermine ce que la valeur comprend. Il détermine aussi quels champs doivent apparaître séparément. Deux chiffres appelés « glucides » peuvent donc ne pas être comparables. Il faut d'abord vérifier leurs définitions."
+    },
+    {
+      "question": "Pour calculer les glucides « nets », faut-il soustraire tous les polyols ? Ou cela dépend-il du polyol ?",
+      "answer": "Cela dépend du polyol. Ils ne sont pas tous absorbés ou utilisés de la même façon. Ils ne devraient donc pas tous être soustraits de la même manière. De plus, les « glucides nets » peuvent suivre des règles différentes. Il faut donc vérifier comment ce chiffre a été calculé."
+    }
+  ],
+  "carmine": [
+    {
+      "question": "Le carmin/E120 vient d'insectes. Comment un produit étiqueté végane peut-il alors en contenir ?",
+      "answer": "L'étiquette peut indiquer E120. Elle indique alors un colorant qui vient d'insectes. Cela contredit l'allégation végane. BOTIA peut signaler cette contradiction. Mais il ne peut pas dire à partir de l'étiquette comment cela s'est produit."
+    },
+    {
+      "question": "C'est un colorant autorisé. Pourquoi existe-t-il alors des questions d'allergie et de classement halal ?",
+      "answer": "L'autorisation alimentaire, les règles sur les allergies et les règles halal répondent à des questions différentes. Le carmin peut conserver des protéines de l'insecte qui causent des allergies. La norme halal suivie par BOTIA le classe comme non halal. Cela reste vrai même si certains usages alimentaires sont autorisés."
+    }
+  ],
+  "carmoisine": [
+    {
+      "question": "L'Europe autorise la carmoisine avec un avertissement pour les enfants. Les États-Unis ne l'autorisent pas comme colorant alimentaire. Pourquoi ?",
+      "answer": "Les autorisations varient d'un marché à l'autre. Un marché est un pays ou une région qui a ses propres règles. L'UE autorise certains usages, avec un avertissement. Les États-Unis ne l'autorisent pas dans les aliments. L'avertissement européen vient d'études sur des mélanges. Elles ne prouvent pas un effet de la carmoisine seule."
+    },
+    {
+      "question": "Un produit rose ou rouge contient déjà des fruits. Pourquoi peut-il avoir besoin d'un colorant ?",
+      "answer": "Les fruits ne donnent pas toujours une couleur assez forte. Elle peut ne pas être assez stable après la transformation et le stockage. Un colorant peut être ajouté pour uniformiser l'apparence. Ou pour la rendre plus intense. Mais l'étiquette ne dit pas pourquoi le fabricant l'a choisi."
+    }
+  ],
+  "pork": [
+    {
+      "question": "Un bonbon indique « sans gélatine ». Cela signifie-t-il qu'il ne contient aucun dérivé du porc ?",
+      "answer": "Non. Cette allégation exclut seulement la gélatine. Elle n'exclut pas les autres dérivés du porc. Certains termes confirment la présence de porc. Les ingrédients génériques ne montrent pas leur origine sur l'étiquette. Il faut distinguer ces deux types."
+    },
+    {
+      "question": "L'étiquette indique « sans gélatine ». Peut-il encore y avoir d'autres dérivés du porc ?",
+      "answer": "Oui. Il peut encore y avoir de la graisse, du collagène ou des protéines de porc. Ils peuvent être présents même sans gélatine. Mais un nom générique ne prouve pas une origine porcine. Par exemple E471 ou « graisse animale »."
+    }
+  ],
+  "beeswax": [
+    {
+      "question": "Un bonbon semble végane. Comment peut-il alors contenir de la cire d'abeille dans sa liste des ingrédients ?",
+      "answer": "La cire d'abeille est un ingrédient qui vient des animaux. Cela reste vrai même si le reste du produit semble végétal. Elle sert de revêtement et d'agent de brillance. Un bonbon peut donc contenir E901. La cire d'abeille n'ajoute pas de goût."
+    },
+    {
+      "question": "La cire d'abeille n'ajoute pas de goût. Pourquoi en mettre sur les bonbons ou les fruits ?",
+      "answer": "Elle peut servir de revêtement protecteur et brillant. Elle ajoute de la brillance. Elle réduit l'adhérence. Elle peut aider à limiter la perte d'humidité. Elle n'est pas là pour ajouter du goût."
+    }
+  ],
+  "cholesterol": [
+    {
+      "question": "L'étiquette indique 0 mg de cholestérol. Cela signifie-t-il que E471 ou E481 viennent de plantes ?",
+      "answer": "Non. La valeur de 0 mg décrit l'information nutritionnelle de l'étiquette. Elle ne dit rien sur l'origine de chaque additif. E471 ou E481 peuvent venir de différentes matières premières. Le chiffre du cholestérol ne peut pas vous dire cette origine."
+    },
+    {
+      "question": "Certains pays exigent le cholestérol dans le tableau nutritionnel. D'autres non. Pourquoi ?",
+      "answer": "Chaque système d'étiquetage décide quels nutriments doivent être indiqués. Dans certains pays, le cholestérol doit figurer sur l'étiquette. Dans d'autres, il ne fait pas partie du tableau nutritionnel standard."
+    }
+  ],
+  "collagen": [
+    {
+      "question": "Un produit indique qu'il est végane. Ou c'est un smoothie aux fruits. Comment peut-il contenir du collagène ?",
+      "answer": "L'apparence d'un produit ne change pas l'origine d'un ingrédient. Une allégation sur le devant de l'emballage non plus. Le collagène vient de tissus animaux. S'il est indiqué, cela contredit une allégation végane. Vérifiez toute l'étiquette."
+    },
+    {
+      "question": "L'étiquette ne nomme pas l'animal. Le collagène d'un complément peut-il venir du porc ?",
+      "answer": "Oui. Le collagène peut venir de tissus de porc, de vache, d'un animal marin ou d'autres animaux. L'étiquette peut ne pas nommer l'espèce. L'étiquette seule ne confirme alors pas l'origine. Il faut des informations du fabricant. Ou une certification applicable."
+    }
+  ],
+  "curcumin": [
+    {
+      "question": "La curcumine est un colorant autorisé. Pourquoi n'est-elle permise que dans certains aliments ? Et seulement sous certaines conditions ?",
+      "answer": "L'autorisation comme colorant est limitée. Elle ne permet pas son utilisation dans n'importe quel aliment. Elle ne permet pas non plus n'importe quelle quantité. E100 ne peut être utilisé que dans certaines catégories d'aliments. Et seulement selon les conditions autorisées par les règles applicables."
+    },
+    {
+      "question": "La curcumine sert de colorant. Le curcuma sert d'épice. Est-ce la même chose ?",
+      "answer": "La curcumine est l'un des principaux pigments du curcuma. Mais le curcuma est l'épice entière. Il contient de nombreuses autres substances. E100 peut être une préparation de curcumine. Cette préparation sert spécifiquement de colorant. Ce n'est pas l'épice elle-même."
+    }
+  ],
+  "diphosphates": [
+    {
+      "question": "Pourquoi les phosphates sont-ils aussi examinés en groupe ? Pourquoi pas seulement le E450 sur l'étiquette ?",
+      "answer": "Parce que différents phosphates apportent tous du phosphore. Le total que vous absorbez ne dépend pas d'un seul numéro E. L'étiquette montre E450. Mais pour évaluer le total, il faut compter toutes les sources. Cela signifie tous les phosphates et tout le phosphore."
+    },
+    {
+      "question": "Les diphosphates sont des phosphates. Pourquoi sont-ils alors dans la couche Texture ?",
+      "answer": "Parce qu'ils ont une fonction technique dans l'aliment. Ils aident les pâtes à lever et gardent les mélanges stables. Leur teneur en phosphate est évaluée séparément. Elle compte dans l'apport total du groupe."
+    }
+  ],
+  "e171": [
+    {
+      "question": "Certains pays interdisent le dioxyde de titane dans les aliments. Pourquoi d'autres l'autorisent-ils encore ?",
+      "answer": "Parce que les autorités ne sont pas arrivées à la même conclusion. Elles divergent sur la science ou sur les règles. L'Union européenne n'a pas pu écarter la génotoxicité. Elle a donc retiré E171. Le JECFA et d'autres marchés autorisent encore ses usages."
+    },
+    {
+      "question": "E171 n'ajoute pas de goût et ne conserve pas les aliments. À quoi sert-il alors ?",
+      "answer": "Le dioxyde de titane servait surtout de colorant blanc. Il servait aussi d'opacifiant (il rend les aliments moins transparents). Sa fonction concernait l'apparence. Il rendait les aliments plus blancs, plus brillants ou plus opaques. Il n'ajoutait pas de goût et ne les conservait pas."
+    }
+  ],
+  "endocrine-disruptors": [
+    {
+      "question": "La liste des ingrédients ne dit pas « perturbateurs endocriniens ». Comment peut-on alors y être exposé ?",
+      "answer": "L'exposition ne vient pas toujours d'un ingrédient indiqué. Elle peut aussi venir des matériaux en contact avec les aliments ou de l'environnement. La liste des ingrédients seule ne peut pas mesurer cette exposition."
+    },
+    {
+      "question": "Interagir avec les hormones est-il la même chose que les perturber ?",
+      "answer": "Non. Une substance peut interagir avec une voie hormonale. Cela seul ne prouve pas un effet nocif. La perturbation endocrinienne doit être évaluée pour chaque substance précise. L'exposition précise doit aussi être évaluée."
+    }
+  ],
+  "energy": [
+    {
+      "question": "Le tableau indique des glucides. Mais il indique 0 kcal, ou bien moins de calories que prévu. Comment est-ce possible ?",
+      "answer": "L'énergie est calculée à partir de plusieurs éléments de l'aliment. Chaque marché a ses propres règles de calcul et d'arrondi. La seule valeur des glucides ne peut pas donner les calories exactes de l'étiquette."
+    },
+    {
+      "question": "Une même valeur calorique peut déclencher un avertissement sur le devant de l'emballage. Un pays l'affiche, un autre non. Pourquoi ?",
+      "answer": "Les systèmes d'étiquetage sur le devant de l'emballage diffèrent selon les pays. Leurs seuils diffèrent aussi. Un seuil est le niveau qui déclenche l'avertissement. Le même chiffre peut déclencher un avertissement dans un marché. Un autre marché peut ne pas l'afficher."
+    },
+    {
+      "question": "Un produit contient des ingrédients qui apportent de l'énergie. Comment son étiquette peut-elle indiquer 0 calorie ?",
+      "answer": "« 0 » peut être une valeur arrondie. Cela ne signifie pas toujours qu'il n'y a aucune énergie. Une petite quantité par portion peut être inférieure à un seuil. En dessous de ce seuil, le système d'étiquetage ne demande pas de l'indiquer."
+    }
+  ],
+  "enumbers": [
+    {
+      "question": "Les numéros E ont-ils disparu des étiquettes, ou les additifs sont-ils simplement désormais indiqués par leur nom ?",
+      "answer": "Non. Un numéro E est une façon d'identifier un additif, mais l'étiquette peut indiquer son nom plutôt que le code. Donc, ne pas voir de « E » ne signifie pas qu'il n'y a pas d'additifs."
+    },
+    {
+      "question": "Un ingrédient sans numéro E signifie-t-il qu'il n'y a pas d'additif ?",
+      "answer": "Non. Un additif peut être déclaré par son nom au lieu de son code, et certaines substances à fonction technologique ne sont pas classées comme additifs. L'absence d'un « E » n'est pas l'absence d'additifs."
+    }
+  ],
+  "enzymes": [
+    {
+      "question": "L'étiquette indique seulement « enzymes ». Comment savoir si elles viennent d'animaux, de plantes ou de microbes ?",
+      "answer": "Vous ne pouvez pas le savoir avec le seul mot « enzymes ». Les enzymes peuvent venir d'animaux, de plantes, de microbes ou de la fermentation. Sans origine sur l'étiquette, celle-ci reste non confirmée."
+    },
+    {
+      "question": "Le reste de la liste semble végétal. Le terme « enzymes » peut-il quand même cacher une origine animale ?",
+      "answer": "Oui. D'autres ingrédients peuvent sembler végétaux. L'enzyme peut quand même venir d'un animal. Son nom ne montre souvent pas l'origine. Si l'étiquette ne donne pas l'origine, BOTIA la laisse non confirmée."
+    }
+  ],
+  "erythritol": [
+    {
+      "question": "J'additionne les grammes de glucides, de fibres et d'érythritol. Le total ne correspond pas à ce que j'attends. Pourquoi ?",
+      "answer": "Tous les systèmes ne comptent pas les glucides, les fibres et les polyols de la même façon. Ils ne les indiquent pas non plus tous de la même façon. L'érythritol peut être indiqué séparément. Vous pouvez additionner ou soustraire des chiffres sans connaître les règles du marché. Le résultat peut alors sembler ne pas correspondre."
+    },
+    {
+      "question": "Un produit contient beaucoup d'érythritol. Pourquoi peut-il devoir avertir d'effets laxatifs ?",
+      "answer": "L'érythritol est bien mieux absorbé que la plupart des polyols. Mais une grande quantité prise en une fois peut quand même causer une diarrhée. L'avertissement ne signifie pas qu'il est interdit. L'effet dépend de la quantité consommée."
+    },
+    {
+      "question": "Dois-je soustraire l'érythritol des glucides totaux pour obtenir les « glucides nets » ?",
+      "answer": "Cela dépend de la façon dont votre étiquette définit les glucides. L'érythritol est un polyol. Chaque marché peut l'indiquer ou le compter différemment. Une seule soustraction ne fonctionne donc pas pour toutes les étiquettes."
+    }
+  ],
+  "erythrosine": [
+    {
+      "question": "Les États-Unis ont retiré l'autorisation de l'érythrosine. Pourquoi existe-t-il encore une DJA internationale pour cette substance ?",
+      "answer": "Ce sont deux décisions différentes. Des tumeurs de la thyroïde ont été observées chez des rats. Après cela, la FDA a retiré son autorisation aux États-Unis. Elle l'a fait selon une règle légale précise. Le JECFA maintient sa DJA. Il la fonde sur sa propre évaluation."
+    },
+    {
+      "question": "Les États-Unis ont retiré l'érythrosine. Pourquoi se trouve-t-elle encore dans certains aliments ?",
+      "answer": "Le retrait américain est une décision des autorités d'un seul pays. Ce n'est pas une interdiction mondiale. D'autres pays ou régions peuvent encore autoriser l'érythrosine. Ils le font selon leurs propres règles et conditions."
+    }
+  ],
+  "fibre": [
+    {
+      "question": "Les formules de « glucides nets » soustraient les fibres des glucides. Mais l'étiquette indique toujours le total. Pourquoi ?",
+      "answer": "Les « glucides nets » sont un calcul différent. Ce n'est pas la valeur officielle des glucides dans le tableau. Certaines formules soustraient les fibres. Le corps ne les digère ni ne les absorbe comme les autres glucides. L'étiquette garde la valeur définie par les règles du pays."
+    },
+    {
+      "question": "Pourquoi les étiquettes de différents pays indiquent-elles les fibres différemment ?",
+      "answer": "La définition officielle des fibres varie selon les marchés. La manière de les indiquer sur l'étiquette varie aussi. Deux étiquettes peuvent donc montrer les fibres différemment. Aucune des deux n'est forcément erronée."
+    }
+  ],
+  "flavor": [
+    {
+      "question": "Que peut exactement dissimuler le terme générique « arôme » ou « arôme naturel » dans une liste d'ingrédients ?",
+      "answer": "« Arôme » ou « arôme naturel » peut représenter une ou plusieurs substances aromatisantes sans les nommer individuellement. Cela peut aussi inclure des supports ou des solvants qui aident à véhiculer l'arôme et n'apparaissent pas toujours séparément sur l'étiquette."
+    },
+    {
+      "question": "« Arôme » peut-il inclure des substances que les consommateurs s'attendent à voir nommées séparément ?",
+      "answer": "Oui. Une déclaration d'arôme générique peut inclure des substances auxiliaires ou des supports, comme l'éthanol ou le propylène glycol, sans que chacun apparaisse séparément. C'est pourquoi le mot « arôme » ne révèle pas sa composition complète."
+    }
+  ],
+  "phosphates": [
+    {
+      "question": "Pourquoi l'évaluation des phosphates nécessite-t-elle l'exposition totale de tout le groupe ? Pourquoi un seul numéro E sur l'étiquette ne suffit-il pas ?",
+      "answer": "Plusieurs numéros E différents peuvent apporter des phosphates. En voir seulement un sur l'étiquette ne suffit pas. Il ne peut pas montrer votre exposition totale aux phosphates ou au phosphore. L'exposition est la quantité que vous absorbez. Elle comprend aussi le reste de votre alimentation."
+    },
+    {
+      "question": "Pourquoi les phosphates apparaissent-ils dans la couche Texture ?",
+      "answer": "Ils retiennent l'eau. Ils gardent stables les émulsions (mélanges d'huile et d'eau). Ils empêchent les produits de se séparer. C'est leur fonction dans l'aliment. L'exposition totale au phosphore est une autre question."
+    }
+  ],
+  "free_sugars": [
+    {
+      "question": "Un produit indique « sans sucres ajoutés ». Comment peut-il quand même contenir des sucres libres ?",
+      "answer": "« Sans sucres ajoutés » ne signifie pas « sans sucres libres ». Pour l'OMS, les sucres libres comprennent aussi les sucres du miel, des sirops, des jus et des jus concentrés."
+    },
+    {
+      "question": "Certains pays placent des avertissements sur les sucres libres. D'autres donnent seulement des conseils sur la quantité à consommer. Pourquoi ?",
+      "answer": "Chaque pays fixe ses propres règles d'étiquetage. Il décide comment transformer les conseils nutritionnels en règles. Certains utilisent des avertissements sur le devant de l'emballage. D'autres gardent cette information sous forme de conseils sur la quantité à consommer."
+    }
+  ],
+  "fruit_juice_concentrate": [
+    {
+      "question": "Un produit indique « sans sucre ajouté ». Comment un jus concentré peut-il le sucrer ?",
+      "answer": "Concentrer un jus retire de l'eau. Cela concentre davantage ses sucres. La liste peut l'appeler concentré de fruits, pas « sucre ». Il peut quand même apporter un goût sucré."
+    },
+    {
+      "question": "L'étiquette présente le jus concentré comme un fruit. Pourquoi peut-il quand même compter comme sucre libre ?",
+      "answer": "Le groupe ne dépend pas du nom de l'ingrédient. Le fait de l'appeler fruit ne change donc rien. Retirer l'eau du jus concentre ses sucres. L'OMS inclut ces sucres parmi les sucres libres."
+    }
+  ],
+  "gelatine": [
+    {
+      "question": "Un produit est étiqueté végane ou végétarien. Comment peut-il contenir de la gélatine ?",
+      "answer": "La liste peut indiquer de la gélatine. Cela contredit alors une allégation végane ou végétarienne. La gélatine vient du collagène des tissus animaux. L'apparence du produit ne change pas cette origine. Le message sur le devant de l'emballage non plus."
+    },
+    {
+      "question": "Le mot « gélatine » peut-il être utilisé pour une matière végétale ? Ou faut-il un autre nom ?",
+      "answer": "Non. « Gélatine » signifie une protéine qui vient du collagène animal. Les gélifiants végétaux, comme l'agar ou la pectine, sont des ingrédients différents. Ils doivent être indiqués sous leurs propres noms."
+    }
+  ],
+  "glycerol": [
+    {
+      "question": "L'étiquette indique glycérine ou glycérol. Vient-il d'animaux ou de plantes ?",
+      "answer": "Dans l'Union européenne, une règle s'applique depuis 2023. Le E422 de qualité alimentaire peut venir uniquement d'huiles et de graisses végétales. D'autres marchés autorisent d'autres méthodes de production. Dans ces marchés, l'étiquette ne dit pas quelle méthode a été utilisée. Seul le fabricant peut donc confirmer l'origine."
+    },
+    {
+      "question": "Un produit « sans produits laitiers » peut-il contenir du glycérol d'origine animale ?",
+      "answer": "En dehors de l'Union européenne, oui. « Sans produits laitiers » signifie sans ingrédients laitiers. Cela ne signifie pas toujours sans ingrédients d'origine animale. Dans l'UE, une règle s'applique depuis 2023. Le E422 de qualité alimentaire doit venir d'huiles et de graisses végétales."
+    }
+  ],
+  "arabic_gum": [
+    {
+      "question": "Pourquoi y a-t-il de la gomme arabique dans ce produit ? À quoi sert-elle ?",
+      "answer": "La gomme arabique peut agir comme émulsifiant, stabilisant, support ou épaississant. Elle est souvent utilisée lorsqu'un produit doit rester stable. Elle le fait sans trop épaissir le produit."
+    },
+    {
+      "question": "Pourquoi un produit étiqueté « sans additifs » peut-il contenir de la gomme arabique ?",
+      "answer": "« Sans additifs » n'a pas de définition légale unique. Chaque marque décide ce que cette expression comprend. La gomme arabique est un additif autorisé, E414. Cela reste vrai même si elle vient d'une résine d'arbre."
+    }
+  ],
+  "cassia_gum": [
+    {
+      "question": "La spécification du JECFA est encore provisoire. Il demande plus de données. Comment l'additif peut-il alors être autorisé ?",
+      "answer": "L'autorisation d'utilisation est une chose. Une spécification technique définitive en est une autre. Ce n'est pas exactement la même chose. Le JECFA peut garder une spécification provisoire. Il peut en même temps demander plus de données. Malgré cela, certains pays ou régions autorisent certains usages."
+    },
+    {
+      "question": "Pourquoi la gomme de cassia est-elle beaucoup moins utilisée que la gomme de guar ou la farine de graines de caroube ?",
+      "answer": "Ses usages autorisés sont plus limités. Son évaluation technique est encore ouverte. La gomme de guar et la farine de graines de caroube ont été autorisées bien plus tôt. Elles sont aussi autorisées dans davantage de catégories d'aliments."
+    }
+  ],
+  "gellan_gum": [
+    {
+      "question": "Pourquoi y a-t-il de la gomme gellane dans ce produit ? Quel est son effet sur la texture ?",
+      "answer": "La gomme gellane est un polysaccharide, une longue chaîne d'unités de sucre. Elle est fabriquée par fermentation. Elle gélifie et stabilise en très petites quantités. Par exemple, elle peut maintenir des particules ou des minéraux répartis uniformément. Elle le fait sans épaissir le produit."
+    },
+    {
+      "question": "Les boissons végétales contiennent de la gomme gellane. Pourquoi le lait n'en a-t-il pas besoin ?",
+      "answer": "Dans les boissons végétales, les particules et les minéraux ont tendance à se déposer. Ils tombent au fond. La gomme gellane les maintient répartis. Le lait n'en a pas besoin. Sa propre composition les empêche déjà de se déposer."
+    }
+  ],
+  "guar_gum": [
+    {
+      "question": "Certaines listes d'ingrédients ne montrent pas clairement la gomme de guar. Comment quelqu'un peut-il alors y réagir ?",
+      "answer": "Elle peut apparaître comme E412 ou « gomme de guar ». Les personnes ne savent pas toujours qu'il s'agit du même ingrédient. Quelqu'un peut chercher seulement l'une de ces formes. Il peut alors ne pas la remarquer sur l'étiquette."
+    },
+    {
+      "question": "L'UE a retiré certains usages pour les nourrissons et les jeunes enfants. Pourquoi la gomme de guar reste-t-elle autorisée dans de nombreux aliments ?",
+      "answer": "Les usages généraux sont évalués d'une manière. Les aliments pour nourrissons et jeunes enfants peuvent être évalués différemment. Le niveau de preuve n'est pas toujours le même. L'UE a maintenu de nombreux usages de E412. Mais elle a retiré certains usages pour les nourrissons et les jeunes enfants. Elle a considéré les données disponibles insuffisantes pour ces catégories."
+    }
+  ],
+  "karaya_gum": [
+    {
+      "question": "Que fait la gomme karaya ? Pourquoi est-elle présente dans si peu de produits ?",
+      "answer": "La gomme karaya est une gomme végétale qui absorbe l'eau. Elle sert d'épaississant, de stabilisant ou d'émulsifiant. Elle est utilisée en petites quantités. Aujourd'hui, elle apparaît beaucoup moins souvent que d'autres gommes alimentaires."
+    },
+    {
+      "question": "Pourquoi la gomme karaya a-t-elle été remplacée par des gommes moins chères ?",
+      "answer": "Elle vient d'une résine d'arbre. Son approvisionnement est limité et irrégulier. D'autres gommes ont une fonction similaire. Leur coût et leur disponibilité sont plus stables."
+    }
+  ],
+  "shellac": [
+    {
+      "question": "Que signifie « gomme laque » ou « glaçage de confiserie » ? Et pourquoi le nom ne montre-t-il pas son origine d'insecte ?",
+      "answer": "La « gomme laque » ou le « glaçage de confiserie » est une résine produite par des insectes. Elle sert à donner de la brillance. Le nom commercial décrit le revêtement. Il ne rend pas claire l'origine animale."
+    },
+    {
+      "question": "Pourquoi un bonbon brillant ou une pomme luisante peuvent-ils contenir de la gomme laque ?",
+      "answer": "La gomme laque forme une fine couche. Celle-ci donne de la brillance et réduit la perte d'humidité. La gomme laque sert de revêtement. Elle peut donc être à la surface, mais pas à l'intérieur du produit."
+    }
+  ],
+  "tara_gum": [
+    {
+      "question": "Que fait la gomme tara ? En quoi diffère-t-elle de la gomme de guar ou de la farine de graines de caroube ?",
+      "answer": "Les gommes tara, guar et de caroube sont toutes végétales. Elles épaississent en retenant l'eau. Mais elles viennent de graines différentes. Et elles ne se comportent pas exactement de la même façon. La gomme tara est souvent mélangée à d'autres gommes. Elles peuvent mieux fonctionner ensemble."
+    },
+    {
+      "question": "La gomme tara peut-elle remplacer le guar dans un produit sans guar ?",
+      "answer": "Elle peut épaissir de façon similaire. Mais elle ne se comporte pas de la même façon. Elles viennent de graines différentes. Elles donnent une épaisseur (viscosité) et une texture différentes. Vous évitez peut-être le guar pour une raison précise. Vérifiez alors que l'alternative convient à cette raison."
+    }
+  ],
+  "xanthan_gum": [
+    {
+      "question": "Les étiquettes ne disent pas à partir de quoi la gomme xanthane est fabriquée. Comment savoir si elle convient à un régime végane ?",
+      "answer": "Vous ne pouvez pas le confirmer à partir du seul nom. C'est important si la matière à partir de laquelle elle a fermenté compte pour vous. La gomme xanthane est fabriquée en faisant fermenter un glucide. L'étiquette ne dit normalement pas lequel."
+    },
+    {
+      "question": "Pourquoi la gomme xanthane apparaît-elle dans tant de produits sans gluten ?",
+      "answer": "Le gluten rend la pâte élastique et lui donne sa structure. Lorsque le gluten est retiré, autre chose doit remplir cette fonction. La gomme xanthane aide à lier la pâte. Elle empêche aussi le produit de s'effriter."
+    }
+  ],
+  "halal": [
+    {
+      "question": "La lecture des ingrédients suffit-elle pour savoir si un produit est halal ?",
+      "answer": "Lire les ingrédients montre ce qui est écrit sur l'étiquette. Cela ne montre pas ce qui manque. Par exemple : l'origine de certains additifs, les procédés utilisés, les contaminations croisées ou la méthode d'abattage. La certification halal vérifie aussi ces éléments. Ils vont au-delà de la liste des ingrédients."
+    },
+    {
+      "question": "Quels ingrédients peuvent avoir différentes origines, de sorte que la liste ne suffit pas ?",
+      "answer": "Certains ingrédients peuvent venir de différentes sources. Par exemple : E471, E472, les lécithines, les enzymes ou les arômes. Si l'étiquette ne précise pas l'origine, la liste seule ne peut pas confirmer les critères halal."
+    }
+  ],
+  "haram": [
+    {
+      "question": "Un ingrédient au nom neutre peut-il quand même être haram ?",
+      "answer": "Oui. Un nom comme E471, « enzymes » ou « arômes » ne montre pas toujours son origine. Il ne montre pas toujours comment il a été fabriqué. Si la source ou le procédé est interdit, le résultat change. Le nom neutre ne change rien."
+    },
+    {
+      "question": "Que manque-t-il lorsqu'un ingrédient peut être halal ou haram ?",
+      "answer": "Son origine exacte manque. Parfois, la façon dont il a été fabriqué manque aussi. Si l'étiquette ne donne pas ces informations, BOTIA ne le qualifie ni de halal ni de haram. Il le laisse comme mashbooh."
+    }
+  ],
+  "locust_bean_gum": [
+    {
+      "question": "Pourquoi un produit biologique peut-il contenir de la farine de graines de caroube et d'autres gommes ?",
+      "answer": "« Biologique » ne signifie pas « sans additifs ». La farine de graines de caroube vient d'une graine végétale. Elle peut servir à épaissir ou à stabiliser un produit. Les règles du lieu où le produit est vendu doivent l'autoriser."
+    },
+    {
+      "question": "La farine de graines de caroube est utilisée comme épaississant depuis des années. Pourquoi les autorités l'évaluent-elles encore ?",
+      "answer": "De nombreuses années d'utilisation ne remplacent pas une évaluation de sécurité. Les autorités examinent aussi sa pureté et les quantités utilisées. Elles examinent l'exposition totale (la quantité totale consommée par les personnes). Cela confirme que les conditions autorisées restent appropriées."
+    }
+  ],
+  "bha": [
+    {
+      "question": "Le CIRC classe le BHA comme peut-être cancérogène. Comment peut-il alors rester autorisé ?",
+      "answer": "Le classement du CIRC indique un danger possible. Il ne donne pas le risque lié à une quantité précise dans l'alimentation. Les autorisations examinent aussi la dose. Elles examinent la quantité consommée par les personnes. Et elles examinent les conditions d'utilisation autorisées."
+    },
+    {
+      "question": "Des céréales peuvent contenir du BHA/BHT dans un pays. Dans un autre pays, les mêmes céréales peuvent être fabriquées différemment. Pourquoi ?",
+      "answer": "Les règles sur les antioxydants varient selon les pays. Elles indiquent quels antioxydants peuvent être utilisés et en quelles quantités. Une entreprise peut changer la recette d'un même produit. Elle le fait pour respecter les règles de chaque marché."
+    }
+  ],
+  "indigotine": [
+    {
+      "question": "Pourquoi l'indigotine n'est-elle autorisée que pour certains usages et certaines quantités ?",
+      "answer": "L'autorisation ne permet pas d'utiliser un colorant dans n'importe quel aliment. Elle ne permet pas non plus n'importe quelle quantité. Chaque ensemble de règles fixe les catégories d'aliments et les quantités. L'indigotine ne peut être utilisée que dans ces limites."
+    },
+    {
+      "question": "Des colorants naturels existent. Pourquoi un produit bleu peut-il alors contenir de l'indigotine ?",
+      "answer": "Les colorants bleus naturels sont peu nombreux et coûteux. Ils sont aussi peu stables à la lumière, à la chaleur et à l'acidité. L'indigotine donne un bleu uniforme. Ce bleu reste stable pendant toute la durée de conservation du produit."
+    }
+  ],
+  "soy_isoflavones": [
+    {
+      "question": "L'étiquette ne dit pas quelle quantité d'isoflavones est présente. Combien un produit à base de soja en apporte-t-il alors ?",
+      "answer": "Vous ne pouvez pas le savoir simplement en voyant « soja » dans la liste. La quantité dépend de l'ingrédient. Elle dépend aussi de la façon dont il a été transformé. L'étiquette ne la montre normalement pas."
+    },
+    {
+      "question": "Tous les produits à base de soja apportent-ils des isoflavones ? Ou cela dépend-il de la transformation ?",
+      "answer": "Cela dépend de l'ingrédient et de la transformation. Les produits à base de soja moins raffinés gardent davantage d'isoflavones. Les produits très transformés, comme l'huile raffinée, peuvent en garder très peu. L'étiquette ne montre généralement pas la quantité."
+    }
+  ],
+  "isomalt": [
+    {
+      "question": "L'isomalt et le maltitol sont-ils identiques ? Comment affectent-ils les calculs de glucides ?",
+      "answer": "Non. L'isomalt et le maltitol sont des polyols différents. Les deux peuvent apparaître séparément des sucres. Ou ils peuvent être inclus dans le calcul des glucides. Cela dépend du marché. Ils ne doivent donc pas être considérés comme le même chiffre."
+    },
+    {
+      "question": "Pourquoi un aliment contenant de l'isomalt peut-il nécessiter un avertissement laxatif ?",
+      "answer": "Une partie de l'isomalt n'est pas absorbée par le corps. Elle peut attirer l'eau dans l'intestin. Dans l'UE, un avertissement est exigé au-dessus de 10 % de polyols ajoutés. Il indique « une consommation excessive peut avoir des effets laxatifs »."
+    }
+  ],
+  "glucose_syrup": [
+    {
+      "question": "Les ingrédients comprennent du sirop de glucose. Comment peut-il alors être indiqué 0 g de sucres ajoutés ?",
+      "answer": "Cela dépend du lieu où l'aliment est étiqueté. Dans certains endroits, les sucres ajoutés sont indiqués dans le tableau. Une très petite quantité par portion peut être arrondie. Le tableau indique alors 0 g. Dans l'Union européenne, le tableau n'a pas ce champ. « Sans sucres ajoutés » est une allégation sur l'emballage. Elle ne peut pas être utilisée si du sirop de glucose a été ajouté."
+    },
+    {
+      "question": "L'étiquette ne dit pas « sucre ». Pourquoi le sirop de glucose est-il un sucre libre ?",
+      "answer": "Le nom d'un ingrédient ne change pas ce qu'il est. Le sirop de glucose est composé de sucres issus de l'amidon. C'est pourquoi l'OMS le classe comme sucre libre."
+    }
+  ],
+  "ginger": [
+    {
+      "question": "L'étiquette indique seulement « épices ». Comment savoir s'il y a du gingembre ?",
+      "answer": "Vous ne pouvez pas le savoir à partir de ce seul mot. « Épices » peut regrouper plusieurs épices sans nommer chacune d'elles. Le mélange peut donc contenir du gingembre. Il peut ne pas apparaître séparément."
+    },
+    {
+      "question": "Le mot « épices » peut-il cacher du gingembre important pour une allergie ?",
+      "answer": "Oui. L'étiquette peut indiquer seulement « épices ». Elle ne peut alors pas exclure du gingembre dans le mélange. Vous devez peut-être éviter le gingembre. Le fabricant peut alors confirmer la composition exacte."
+    }
+  ],
+  "konjac": [
+    {
+      "question": "Un produit au konjac indique 6 g de glucides, 6 g de fibres et 0 glucide net. Comment est-ce possible ?",
+      "answer": "Les « glucides nets » sont généralement calculés ainsi. On prend les glucides totaux et on soustrait les fibres. Supposons que les 6 g de glucides soient des fibres de konjac. Le résultat peut alors être de 0 g net. Mais le tableau indique toujours 6 g de glucides."
+    },
+    {
+      "question": "Le konjac est autorisé dans de nombreux aliments. Pourquoi est-il interdit dans certaines mini-coupelles de gelée ?",
+      "answer": "Le problème est physique, pas chimique. Le konjac peut former un gel très ferme. Ce gel ne se décompose pas facilement dans la bouche. Dans les petites gelées qui se mangent en une bouchée, il augmente le risque d'étouffement."
+    }
+  ],
+  "l_cysteine": [
+    {
+      "question": "La L-cystéine de mon pain est-elle d'origine animale, microbienne ou synthétique ? Comment le savoir ?",
+      "answer": "Vous ne pouvez pas le savoir à partir de la seule étiquette. La L-cystéine peut être fabriquée par fermentation ou par synthèse. Elle peut aussi venir de matières premières riches en kératine. Si l'origine compte, seul le fabricant peut la confirmer."
+    },
+    {
+      "question": "La loi européenne dit que la L-cystéine ne peut pas venir de cheveux humains. Pourquoi le précise-t-elle si clairement ?",
+      "answer": "Par le passé, la L-cystéine était aussi fabriquée à partir de cheveux humains. Les règles européennes excluent clairement cette origine. D'autres méthodes de fabrication approuvées restent autorisées."
+    }
+  ],
+  "lactitol": [
+    {
+      "question": "Un produit contient beaucoup de lactitol. Pourquoi doit-il avertir des effets laxatifs possibles ?",
+      "answer": "Très peu de lactitol est absorbé. La majeure partie atteint le côlon. Là, il attire l'eau et fermente. Son nom ressemble à celui du lactose. Mais le lactitol est un composé différent. Ce n'est pas du lactose."
+    },
+    {
+      "question": "Le lactitol contient-il du lactose parce que leurs noms sont si semblables ?",
+      "answer": "Non. Le lactitol est fabriqué à partir de lactose. Mais le résultat est un composé différent. Ce n'est plus du lactose. La ressemblance tient au nom et à l'origine. Elle ne tient pas à ce que contient le produit final."
+    }
+  ],
+  "lecithins": [
+    {
+      "question": "Le mot « lécithines » indique-t-il si elles viennent du soja, de l'œuf ou d'une autre source ?",
+      "answer": "Non. « Lécithines » nomme l'ingrédient. Il ne nomme pas toujours la source. Elles peuvent venir du soja, du tournesol, de l'œuf ou d'autres sources. Si l'étiquette ne le dit pas, on ne peut pas savoir laquelle a été utilisée."
+    },
+    {
+      "question": "« Lécithine de soja » indique-t-il l'origine ? Ou reste-t-il des doutes sur le procédé ?",
+      "answer": "Oui, cela indique la matière première. La lécithine vient du soja. Mais l'étiquette ne donne pas tous les détails. Elle ne dit pas comment la lécithine a été extraite ou transformée."
+    }
+  ],
+  "maltitol": [
+    {
+      "question": "Un produit contient du maltitol. Sa mention « 4 g de glucides nets » peut-elle être trompeuse ?",
+      "answer": "Oui, c'est possible. Cela arrive si tout le maltitol est soustrait. C'est-à-dire comme s'il ne comptait pas. Le corps n'absorbe qu'une partie du maltitol. Et le maltitol apporte quand même de l'énergie. Les « glucides nets » dépendent donc de la formule de la marque. Ce n'est pas un chiffre universel."
+    },
+    {
+      "question": "Pourquoi les maltitols peuvent-ils nécessiter un avertissement sur les effets laxatifs ?",
+      "answer": "Le corps n'absorbe qu'une partie du maltitol. Le reste atteint le gros intestin. Il peut y causer des gaz ou un effet laxatif. Le maltitol est très courant dans les chocolats et les bonbons « sans sucre ». Il apparaît aussi souvent dans les produits qui mettent en avant de faibles « glucides nets »."
+    },
+    {
+      "question": "Peut-on soustraire tout le maltitol des glucides pour calculer les « glucides nets » ?",
+      "answer": "Aucune règle universelle ne permet de le soustraire entièrement pour chaque étiquette. Le corps n'absorbe qu'une partie du maltitol. De plus, les « glucides nets » ne sont pas calculés de la même façon partout. Cela dépend du lieu de vente et de la marque."
+    }
+  ],
+  "maltodextrin": [
+    {
+      "question": "Un produit contient de la maltodextrine. Comment peut-il indiquer « sans sucre » ou 0 g de glucides ?",
+      "answer": "« Sans sucre » et « 0 g de glucides » ne signifient pas la même chose. Selon la définition européenne, la maltodextrine ne compte pas comme « sucres ». Mais c'est un glucide. Le tableau peut quand même indiquer 0 g. Cela dépend de la quantité par portion. Cela dépend aussi des règles d'arrondi du lieu de vente du produit."
+    },
+    {
+      "question": "La maltodextrine est parmi les premiers ingrédients. Comment l'étiquette peut-elle indiquer 0 g de glucides ?",
+      "answer": "La liste classe les ingrédients par poids. Le tableau nutritionnel est différent. Il donne des quantités pour une base donnée ou par portion. Il peut aussi arrondir les chiffres. La maltodextrine est-elle parmi les premiers ingrédients ? Vérifiez alors la taille de la portion. Vérifiez aussi les règles du lieu où le produit est vendu. Faites-le avant de tirer des conclusions de ce 0 g."
+    }
+  ],
+  "mannitol": [
+    {
+      "question": "Le mannitol est un additif autorisé. Pourquoi un produit qui en contient peut-il nécessiter un avertissement particulier ?",
+      "answer": "Le corps absorbe mal le mannitol. Il peut donc avoir un effet laxatif à des quantités assez faibles. Dans les aliments, on le trouve surtout dans les chewing-gums, les bonbons et les produits similaires. Mais il peut aussi avoir d'autres usages techniques."
+    },
+    {
+      "question": "Pourquoi le mannitol apparaît-il dans les chewing-gums et les bonbons, mais pas dans d'autres confiseries ?",
+      "answer": "Le mannitol n'absorbe pas l'humidité. Il aide donc à empêcher les chewing-gums et les bonbons de coller entre eux. D'autres confiseries n'ont pas besoin de cette propriété. Des polyols moins chers y sont donc utilisés."
+    }
+  ],
+  "mashbooh": [
+    {
+      "question": "Qu'est-ce qui fait qu'un ingrédient est classé comme mashbooh plutôt que halal ou haram ?",
+      "answer": "Des informations manquantes nécessaires pour décider, généralement son origine ou son procédé. Si l'étiquette ne peut pas confirmer qu'il est halal ou démontrer qu'il est haram, BOTIA le laisse comme mashbooh."
+    },
+    {
+      "question": "Que se passe-t-il pour un produit lorsque BOTIA classe un ingrédient comme mashbooh ?",
+      "answer": "BOTIA montre quel ingrédient déclaré laisse la question ouverte et pourquoi. Il ne la résout pas à ta place : seul le fabricant ou une certification applicable peut confirmer l'origine."
+    }
+  ],
+  "honey": [
+    {
+      "question": "Comment un produit étiqueté végane peut-il contenir du miel ?",
+      "answer": "Les abeilles produisent le miel. Le miel est donc d'origine animale. Du miel dans les ingrédients contredit une allégation végane. Cela reste vrai même si le reste est végétal."
+    },
+    {
+      "question": "Pourquoi le miel est-il un sucre libre ? Et pourquoi n'est-il pas recommandé aux enfants de moins d'un an ?",
+      "answer": "Le miel est un aliment naturel. Mais ses sucres comptent quand même comme sucres libres. On évite d'en donner aux enfants de moins d'un an. C'est pour une autre raison. Cette raison est le risque de botulisme infantile."
+    }
+  ],
+  "monk_fruit": [
+    {
+      "question": "Un produit est appelé « édulcorant au fruit du moine ». Pourquoi peut-il être composé presque entièrement d'érythritol ?",
+      "answer": "L'extrait de fruit du moine est extrêmement sucré. Une très petite quantité suffit donc. L'érythritol donne du volume au produit. Cela permet de le doser comme un édulcorant de table. Mais l'érythritol n'est pas l'ingrédient qui donne tout le goût sucré."
+    },
+    {
+      "question": "Le fruit du moine est utilisé comme édulcorant. Pourquoi le JECFA a-t-il fixé une limite temporaire ?",
+      "answer": "L'évaluation n'est pas encore terminée. Le JECFA a fait une estimation concernant les enfants. Supposons que le fruit du moine soit utilisé aux niveaux maximaux proposés. Les enfants pourraient alors absorber environ quatre fois cette limite. C'est une préoccupation concernant cette situation. Elle ne concerne pas tous les produits qui contiennent du fruit du moine."
+    }
+  ],
+  "e471": [
+    {
+      "question": "E471 peut venir de graisses animales ou végétales. Comment connaître son origine sur l'étiquette ?",
+      "answer": "En général, vous ne pouvez pas le savoir à partir de « E471 » ou « mono- et diglycérides » seuls. L'étiquette nomme l'additif. Elle ne nomme pas l'origine de ses acides gras. Si cela compte, une confirmation est nécessaire. Elle doit venir du fabricant ou d'une certification pertinente."
+    },
+    {
+      "question": "Un produit indique 0 g de graisses. Comment peut-il contenir des mono- et diglycérides comme E471 ?",
+      "answer": "Parce que E471 peut être présent en petite quantité. Cette quantité peut ne pas changer la valeur des graisses dans le tableau. La liste des ingrédients montre qu'il est présent. Le tableau nutritionnel montre les quantités. Selon le marché, ces quantités peuvent être arrondies."
+    },
+    {
+      "question": "E471 a une certification halal. Cela signifie-t-il qu'il est aussi végane ?",
+      "answer": "Non. E471 d'origine animale peut respecter les exigences halal. Il peut alors être certifié halal. Mais il n'est toujours pas végane. Halal et végane suivent des règles différentes."
+    }
+  ],
+  "neohesperidin_dc": [
+    {
+      "question": "Pourquoi le JECFA maintient-il une limite temporaire pour la néohespéridine DC ? Et pourquoi demande-t-il encore des études ?",
+      "answer": "L'évaluation n'est pas encore terminée. Le JECFA a fixé une limite temporaire. Il attend plus de données. Cela comprend une étude sur la toxicité pour la reproduction."
+    },
+    {
+      "question": "Son nom fait penser aux agrumes. D'où vient la néohespéridine ?",
+      "answer": "Précisément de là. Elle est fabriquée à partir d'un composé présent dans l'orange amère. Un procédé chimique transforme ce composé en édulcorant. Le produit final n'est plus le composé d'origine du fruit."
+    }
+  ],
+  "neotame": [
+    {
+      "question": "Deux versions d'un même produit utilisent des édulcorants différents. L'une utilise du néotame. Qu'est-ce qui change réellement ?",
+      "answer": "La recette change. Chaque édulcorant a une puissance et un goût différents. Ils ne sont donc pas utilisés dans la même quantité. Et ils ne donnent pas exactement le même résultat. La liste des ingrédients indique lequel a été utilisé. Mais normalement, elle ne dit pas quelle quantité."
+    },
+    {
+      "question": "L'aspartame nécessite un avertissement sur la phénylalanine. Pourquoi le néotame n'en nécessite-t-il pas ?",
+      "answer": "Le néotame est chimiquement apparenté à l'aspartame. Mais il est utilisé en quantités bien plus petites. En usage normal, il ne peut donner que très peu de phénylalanine. Cette quantité est considérée comme insignifiante."
+    }
+  ],
+  "nutrition": [
+    {
+      "question": "Pourquoi les valeurs pour différentes portions dans un même tableau nutritionnel ne sont-elles pas toujours des multiples exacts ?",
+      "answer": "Parce que chaque valeur peut être calculée et arrondie séparément. Multiplier des valeurs déjà arrondies peut ne pas donner exactement la valeur déclarée pour l'autre portion."
+    },
+    {
+      "question": "Les différences entre les portions sont-elles des erreurs, ou peuvent-elles être dues aux règles d'arrondi ?",
+      "answer": "Ce ne sont pas nécessairement des erreurs. Deux valeurs peuvent sembler incohérentes parce que la réglementation autorise l'arrondi des quantités avant leur affichage sur l'étiquette."
+    }
+  ],
+  "omega_3": [
+    {
+      "question": "Un produit « oméga-3 végétarien » contient un arôme naturel. Est-il forcément végane ?",
+      "answer": "Non. « Végétarien » ne signifie pas « végane ». Un arôme naturel peut venir de sources animales ou végétales. Il peut aussi venir de la fermentation. L'étiquette peut ne pas indiquer l'origine. Elle ne peut alors pas confirmer que le produit est végane."
+    },
+    {
+      "question": "Les oméga-3 d'un produit viennent-ils du poisson ou des algues ? Comment le savoir ?",
+      "answer": "L'étiquette peut nommer la source : huile de poisson, d'algues ou de lin. Elle vous le dit alors. Si elle indique seulement « oméga-3 », vous ne pouvez pas le savoir. Le type est important. Le lin apporte de l'ALA. Le poisson ou les algues apportent de l'EPA et du DHA."
+    }
+  ],
+  "packaging-migrants": [
+    {
+      "question": "Des substances peuvent passer de l'emballage dans les aliments. Mais elles n'apparaissent jamais comme ingrédients. Comment est-ce possible ?",
+      "answer": "Elles ne sont pas ajoutées comme ingrédients. Elles passent dans les aliments depuis leur emballage. C'est le matériau qui contient ou touche les aliments. Cette migration dépend de trois choses : la substance, l'emballage et les conditions d'utilisation. Elle n'apparaît pas dans la liste des ingrédients."
+    },
+    {
+      "question": "BOTIA n'a trouvé aucun ingrédient sur l'étiquette. Pourquoi montre-t-il quand même des informations ?",
+      "answer": "Certains sujets ne dépendent pas d'un ingrédient indiqué. Par exemple : la migration depuis l'emballage, certains contaminants persistants ou l'exposition provenant de l'environnement qui concerne le système endocrinien (le système hormonal). BOTIA les présente comme contexte. Il ne les présente pas comme prouvés dans ce produit."
+    }
+  ],
+  "pectins": [
+    {
+      "question": "La pectine et la gélatine servent toutes deux à donner de la texture. Quelle est la différence ?",
+      "answer": "Les deux peuvent former des gels. Mais elles ne sont pas identiques. La pectine est un polysaccharide végétal (un type de glucide). Elle est extraite principalement des fruits. La gélatine est une protéine. Elle vient du collagène animal."
+    },
+    {
+      "question": "Les pectines viennent des plantes. Pourquoi ne sont-elles alors autorisées que sous certaines conditions ?",
+      "answer": "Un additif peut venir des plantes. Cela ne signifie pas qu'il peut être utilisé sans limites. L'autorisation détermine aussi dans quels aliments il peut entrer. Et sous quelles conditions."
+    }
+  ],
+  "lead": [
+    {
+      "question": "Le plomb n'est pas indiqué comme ingrédient. Comment peut-il alors se trouver dans les aliments ?",
+      "answer": "Le plomb est un contaminant, pas un ingrédient ajouté. Il peut entrer dans les aliments par le sol, l'eau ou certains matériaux. Il peut aussi y entrer pendant la production. C'est pourquoi il n'apparaît pas dans la liste des ingrédients."
+    },
+    {
+      "question": "Aucun apport en plomb n'est plus considéré comme tolérable. Pourquoi les lois fixent-elles alors des limites différentes selon les aliments ?",
+      "answer": "Aucune exposition au plomb sans effet n'a été trouvée. Les limites légales ne signifient pas une « quantité sûre ». Elles visent à réduire la contamination. Chaque type d'aliment peut accumuler une quantité différente de plomb. Les limites en tiennent compte. Elles tiennent aussi compte de la quantité consommée."
+    }
+  ],
+  "polyols": [
+    {
+      "question": "Dois-je soustraire les polyols des glucides pour calculer les « glucides nets » ?",
+      "answer": "Une seule soustraction ne fonctionne pas pour tous les produits. Les règles des « glucides nets » varient selon les pays. De plus, le corps n'absorbe pas tous les polyols de la même façon."
+    },
+    {
+      "question": "Pourquoi l'étiquette nutritionnelle peut-elle montrer les « polyols » séparément des sucres ?",
+      "answer": "Les polyols sont des glucides. Mais ils ne sont pas classés comme des sucres. Certaines règles d'étiquetage permettent de les montrer séparément. Certaines l'exigent même. Cela les exclut de la valeur des sucres."
+    },
+    {
+      "question": "Tous les polyols se comportent-ils de la même façon dans le calcul des glucides ?",
+      "answer": "Non. L'érythritol, le maltitol, le sorbitol, l'isomalt et les autres polyols ne sont pas identiques. Le corps ne les absorbe pas de la même façon. Ils ne donnent pas non plus la même énergie. Les traiter tous de la même manière pose donc un problème. Cela peut donner un chiffre trompeur de « glucides nets »."
+    }
+  ],
+  "ponceau_4r": [
+    {
+      "question": "L'Europe autorise le Ponceau 4R avec un avertissement pour les enfants. Les États-Unis n'autorisent pas ce colorant alimentaire. Pourquoi ?",
+      "answer": "L'Europe et les États-Unis ont pris des décisions différentes pour ce colorant. Dans l'UE, il peut être utilisé sous certaines conditions. Il doit aussi porter un avertissement précis. Les États-Unis ne l'ont pas autorisé pour colorer les aliments."
+    },
+    {
+      "question": "Le même produit est vendu dans deux pays. Pourquoi peut-il utiliser un colorant différent dans chacun ?",
+      "answer": "Chaque pays autorise des colorants différents. Chaque pays exige aussi des avertissements différents. Un fabricant peut changer la recette du produit. Cela lui permet de suivre ces règles ou d'éviter un avertissement. Le produit garde le même nom commercial."
+    }
+  ],
+  "protein": [
+    {
+      "question": "Un produit affiche en grand « protéines » sur le devant. Il contient quand même beaucoup de calories. Que signifie cette allégation ?",
+      "answer": "Elle signifie que le produit respecte les règles du marché. Ce sont les règles pour mettre en avant la teneur en protéines. Cela ne dit pas combien il contient de calories. L'énergie totale dépend aussi des graisses et des glucides. Elle dépend aussi du reste de la recette."
+    },
+    {
+      "question": "Pourquoi les pays calculent-ils et présentent-ils les protéines différemment sur les étiquettes ?",
+      "answer": "Le système de chaque pays fixe ses propres règles. Elles concernent le calcul, l'arrondi et la présentation du chiffre. Une même composition alimentaire peut donc donner des chiffres légèrement différents. Cela dépend du marché où le produit est étiqueté."
+    }
+  ],
+  "saccharin": [
+    {
+      "question": "Beaucoup de personnes pensent que la saccharine est interdite. Comment peut-elle alors apparaître sur une étiquette ?",
+      "answer": "La saccharine n'est pas interdite de manière générale. Elle reste autorisée comme édulcorant dans différents marchés. Il existe des conditions d'utilisation fixées. Il existe aussi des limites d'apport."
+    },
+    {
+      "question": "L'EFSA et le JECFA utilisent actuellement des limites quotidiennes différentes pour la saccharine. Pourquoi ?",
+      "answer": "Leurs évaluations sont indépendantes. Elles n'ont pas été mises à jour au même moment. Elles n'ont pas non plus utilisé exactement les mêmes données. L'EFSA a réévalué la saccharine en 2024 et a augmenté sa limite. Le JECFA garde sa propre limite."
+    }
+  ],
+  "salt": [
+    {
+      "question": "Dois-je additionner le sel et le sodium sur une même étiquette ?",
+      "answer": "Non. Ce sont généralement deux façons de montrer des informations liées. Ce ne sont pas deux quantités à additionner. Pour convertir le sodium en sel, multipliez le sodium par 2,5."
+    },
+    {
+      "question": "Le sel et le sodium sont liés. Pourquoi certaines étiquettes indiquent-elles « sel » et d'autres « sodium » ?",
+      "answer": "Chaque système d'étiquetage décide lequel indiquer. Le sodium est le minéral. Le sel est calculé à partir de lui, environ sodium × 2,5."
+    }
+  ],
+  "blood": [
+    {
+      "question": "Que signifie un produit sanguin sur une étiquette ? Comment connaître son origine ?",
+      "answer": "Il peut apparaître comme plasma, protéine plasmatique ou hémoglobine. Ces noms n'utilisent pas le mot « sang ». L'espèce animale peut être importante pour vous. L'étiquette doit alors la préciser. Ou le fabricant doit la confirmer. BOTIA ne déduit pas l'espèce à partir du nom général."
+    },
+    {
+      "question": "Quels produits peuvent contenir un produit sanguin sous un autre nom ?",
+      "answer": "Il peut apparaître comme plasma, protéine plasmatique ou hémoglobine. On peut le trouver dans les saucisses, les pâtés et les produits carnés transformés. Aucun de ces noms ne contient le mot « sang ». Mais ils viennent tous du sang."
+    }
+  ],
+  "sodium": [
+    {
+      "question": "Le sodium est indiqué en milligrammes. Quel est le rapport avec les grammes de sel que je mange réellement ?",
+      "answer": "Pour estimer le sel, multipliez le sodium par 2,5. Par exemple, 400 mg de sodium correspondent à environ 1 g de sel."
+    },
+    {
+      "question": "Pourquoi les limites déclenchant un avertissement sur le sodium diffèrent-elles selon les pays ?",
+      "answer": "Chaque pays fixe ses propres limites et son propre système d'avertissement. Une même quantité de sodium peut donc dépasser la limite dans un marché. Dans un autre marché, elle peut être inférieure à la limite."
+    }
+  ],
+  "soy": [
+    {
+      "question": "L'huile de soja peut figurer dans les ingrédients. Pourquoi le « soja » n'est-il pas toujours indiqué comme allergène ?",
+      "answer": "Certaines huiles de soja sont très raffinées. Le procédé peut retirer presque toutes les protéines qui provoquent la réaction. Ces huiles peuvent alors ne pas nécessiter une mention spécifique comme allergène. Voir « huile de soja » ne suffit donc pas à lui seul. Toutes les règles ne la traitent pas comme les protéines de soja."
+    },
+    {
+      "question": "Le soja doit être mis en évidence dans la liste des ingrédients. Pourquoi certains produits issus du soja sont-ils alors exemptés ?",
+      "answer": "La règle concerne les ingrédients qui peuvent apporter les protéines responsables de l'allergie. Certains produits issus du soja sont très raffinés. Le raffinage peut retirer ces protéines. Les règles fixent un niveau requis. En dessous, le produit peut être exempté."
+    }
+  ],
+  "potassium_sorbate": [
+    {
+      "question": "C'est un conservateur autorisé. Pourquoi existe-t-il aussi des règles légales de pureté ?",
+      "answer": "L'autorisation d'un additif répond à une question. Définir sa pureté répond à une autre. Les règles ne disent pas seulement où E202 peut être utilisé. Elles fixent aussi ce qu'il doit contenir. Et elles fixent quelles impuretés sont acceptables."
+    },
+    {
+      "question": "Un produit est conservé au froid. Pourquoi a-t-il quand même besoin d'un conservateur ?",
+      "answer": "Le froid ralentit la croissance des moisissures et des levures. Mais il ne l'arrête pas. Un conservateur comme le sorbate de potassium couvre toute la durée de conservation. Cela comprend le temps pendant lequel le produit reste ouvert à la maison."
+    }
+  ],
+  "sorbitol": [
+    {
+      "question": "Certains produits contenant du sorbitol avertissent qu'un excès est laxatif. Pourquoi ?",
+      "answer": "Le corps n'absorbe qu'une petite partie du sorbitol. En grandes quantités, il attire l'eau dans l'intestin. Le sorbitol ne se trouve pas seulement dans les chewing-gums. Il est aussi utilisé dans les bonbons, les pâtisseries, les garnitures et d'autres produits. Beaucoup de personnes ne s'attendent pas à trouver un polyol dans ces produits."
+    },
+    {
+      "question": "À partir de quelle quantité de sorbitol un avertissement laxatif est-il nécessaire ?",
+      "answer": "Dans l'Union européenne, la limite est de 10 % de polyols ajoutés. Au-dessus, l'aliment nécessite l'avertissement. Celui-ci concerne tous les polyols ensemble, pas seulement le sorbitol. L'étiquette ne montre pas la part apportée par chaque polyol."
+    }
+  ],
+  "starch": [
+    {
+      "question": "Un produit indique « sans gluten ». Pourquoi l'amidon est-il alors indiqué ? Et d'où vient-il ?",
+      "answer": "L'amidon n'est pas du gluten. Il peut venir du maïs, de la pomme de terre, du tapioca, du riz ou du blé traité. Si l'étiquette ne dit pas l'origine, vous ne pouvez pas la connaître. Le seul mot « amidon » ne suffit pas."
+    },
+    {
+      "question": "L'amidon peut apparaître comme information nutritionnelle supplémentaire. Pourquoi n'est-il pas obligatoire sur chaque étiquette ?",
+      "answer": "L'amidon fait partie des glucides. Mais tous les systèmes n'exigent pas qu'il soit indiqué séparément. Certaines étiquettes l'ajoutent comme information supplémentaire. D'autres montrent seulement les glucides totaux."
+    }
+  ],
+  "sucralose": [
+    {
+      "question": "L'étiquette montre quelle quantité de sucre est présente. Pourquoi peut-elle ne pas montrer la quantité de sucralose ?",
+      "answer": "Le sucre fait partie des informations nutritionnelles. Il est indiqué en grammes sur l'étiquette. Le sucralose est utilisé en très petites quantités. Normalement, le nommer dans la liste des ingrédients suffit. L'étiquette n'a pas besoin de dire combien de milligrammes sont présents."
+    },
+    {
+      "question": "Le sucralose est considéré comme sûr pour ses usages autorisés. Pourquoi l'EFSA n'a-t-elle pas confirmé certains usages à forte chaleur ?",
+      "answer": "Ce sont des usages différents. L'EFSA a considéré comme sûrs les usages autorisés aujourd'hui. Elle n'a pas confirmé un nouvel usage : la cuisson longue à haute température. Dans ce cas, d'autres composés peuvent se former."
+    }
+  ],
+  "sugar": [
+    {
+      "question": "Comment le sucre peut-il apparaître dans les ingrédients et 0 g de sucres ajoutés dans le tableau nutritionnel ?",
+      "answer": "Parce que la liste des ingrédients montre la présence, tandis que le tableau déclare une quantité par portion. Sur les marchés qui indiquent les « sucres ajoutés », une très petite quantité peut être arrondie à 0 g même si du sucre reste dans les ingrédients."
+    },
+    {
+      "question": "Quels ingrédients BOTIA compte-t-il dans la couche Sucre ?",
+      "answer": "Ceux qui apportent des sucres libres selon la définition de l'OMS : sucre, sirops, miel, concentrés de jus et ingrédients similaires. La couche montre lesquels sont déclarés, pas combien de grammes ils représentent."
+    }
+  ],
+  "sunset_yellow": [
+    {
+      "question": "Pourquoi les aliments contenant E110 peuvent-ils nécessiter un avertissement ? Cet avertissement concerne l'activité et l'attention des enfants.",
+      "answer": "Les règles européennes exigent cet avertissement pour certains aliments contenant E110. C'est une règle d'étiquetage fondée sur les données disponibles. Elle ne prédit pas que cela arrivera à chaque enfant."
+    },
+    {
+      "question": "Un produit semble avoir un goût d'orange ou de citron. Pourquoi peut-il contenir un colorant jaune ?",
+      "answer": "Après transformation, les fruits donnent peu de couleur. Ce qui reste s'estompe avec la lumière et le temps. Le colorant donne une teinte uniforme qui dure. Mais il ne montre pas quelle quantité de fruits est présente."
+    }
+  ],
+  "sweetener": [
+    {
+      "question": "Si le produit est sucré, pourquoi l'étiquette peut-elle ne pas indiquer clairement quels édulcorants composent le mélange ?",
+      "answer": "Parce que le recto de l'emballage peut utiliser un nom commercial ou générique pour le mélange. La liste des ingrédients doit révéler les édulcorants que la réglementation exige d'identifier, mais pas nécessairement leurs proportions."
+    },
+    {
+      "question": "Un « mélange d'édulcorants propriétaire » peut-il vous empêcher de savoir quels édulcorants spécifiques contient un produit ?",
+      "answer": "Il peut dissimuler la formule et les proportions du mélange, mais il ne rend pas invisible tout ce qui est légalement obligatoire à déclarer. Si l'étiquette n'identifie pas un composant spécifique, BOTIA ne peut pas non plus le déduire."
+    }
+  ],
+  "tartrazine": [
+    {
+      "question": "L'Europe autorise la tartrazine avec des avertissements. La Californie l'exclura de certains aliments scolaires. Pourquoi cette différence ?",
+      "answer": "Chaque pays ou région fixe ses propres règles. Une même substance peut donc être traitée différemment. En Europe, elle peut être utilisée sous conditions et avec des avertissements. La Californie a décidé de l'exclure de certains aliments. Ce sont les aliments servis dans les écoles publiques."
+    },
+    {
+      "question": "Certains colorants sont souvent liés à des réactions. Pourquoi la tartrazine en fait-elle toujours partie ?",
+      "answer": "Elle est étudiée depuis des décennies. Elle a aussi été largement utilisée. Davantage de cas ont donc été signalés que pour d'autres colorants. Les réactions signalées sont peu fréquentes. En Europe, les aliments qui en contiennent doivent porter un avertissement. Cet avertissement concerne l'activité et l'attention des enfants."
+    }
+  ],
+  "texture": [
+    {
+      "question": "Quel ingrédient spécifique donne à ce produit sa texture : gomme, amidon, carraghénane, gélatine ou autre chose ?",
+      "answer": "Vous devez regarder quels modificateurs de texture apparaissent réellement dans la liste. S'il y en a plusieurs, comme une gomme, de l'amidon et du carraghénane, l'étiquette ne peut pas vous dire dans quelle mesure chacun contribue au résultat final."
+    },
+    {
+      "question": "Pourquoi BOTIA regroupe-t-il gommes, amidons et émulsifiants dans une seule couche ?",
+      "answer": "Parce qu'ils partagent un but : construire ou tenir la structure de l'aliment plutôt que te nourrir. Les regrouper montre quelle part de la texture d'un produit est formulée et non inhérente."
+    }
+  ],
+  "thaumatin": [
+    {
+      "question": "Le JECFA ne fixe pas de chiffre pour l'apport quotidien. Pourquoi la thaumatine n'est-elle autorisée que pour certains usages ?",
+      "answer": "La DJA est la quantité qu'une personne peut consommer chaque jour pendant toute sa vie. Pour la thaumatine, le JECFA l'a indiquée comme « non spécifiée ». Cela ne signifie pas qu'elle peut être utilisée librement dans n'importe quel aliment. Les règles précisent toujours quels produits peuvent contenir de la thaumatine. Elles précisent aussi pour quelles fonctions elle peut être utilisée."
+    },
+    {
+      "question": "Les protéines ne sont pas sucrées. Comment une protéine peut-elle alors avoir un goût sucré ?",
+      "answer": "Le goût sucré dépend de la forme de la molécule. Il dépend aussi de la manière dont elle s'adapte aux récepteurs de la langue. La famille chimique de la molécule n'a pas d'importance. La thaumatine s'adapte à ces récepteurs. Nous la percevons donc comme très sucrée."
+    }
+  ],
+  "total_fat": [
+    {
+      "question": "L'étiquette indique certains types de graisses. Pourquoi leur somme ne correspond-elle pas toujours au total ?",
+      "answer": "Tous les types de graisses ne sont pas toujours indiqués séparément. Chaque chiffre peut aussi être arrondi. Le tableau indique les graisses saturées, trans, mono-insaturées et polyinsaturées. Ensemble, elles peuvent ne pas correspondre exactement au total."
+    },
+    {
+      "question": "Dans certains pays, les graisses totales peuvent déclencher un avertissement sur le devant de l'emballage. Dans d'autres, c'est seulement une information nutritionnelle. Pourquoi ?",
+      "answer": "Chaque pays décide comment les informations nutritionnelles deviennent un avertissement sur le devant de l'emballage. Une même quantité de graisses peut dépasser la limite d'un système. Dans un autre système, elle apparaît simplement dans le tableau."
+    },
+    {
+      "question": "Un produit contient de petites quantités d'ingrédients gras. Comment son étiquette peut-elle indiquer 0 g de graisses ?",
+      "answer": "« 0 g » peut être une valeur arrondie. Cela ne signifie pas toujours qu'il n'y a aucune graisse. Chaque marché fixe un minimum pour afficher une valeur. En dessous de ce minimum par portion, le tableau peut afficher zéro. Une petite quantité peut quand même être présente."
+    }
+  ],
+  "total_sugars": [
+    {
+      "question": "Dois-je additionner les sucres totaux et les sucres ajoutés ?",
+      "answer": "Non. Les sucres ajoutés font déjà partie des sucres totaux. Les « sucres totaux » comprennent les sucres naturellement présents dans l'aliment. Ils comprennent aussi les sucres ajoutés pendant la fabrication."
+    },
+    {
+      "question": "La teneur en sucre est la même. Pourquoi l'avertissement sur le devant de l'emballage est-il différent dans chaque pays ?",
+      "answer": "Les systèmes d'avertissement n'utilisent pas toujours les mêmes limites. Ils ne calculent pas non plus toujours de la même façon. Un pays peut donc afficher un avertissement pour une même quantité de sucre. Un autre pays peut ne pas le faire."
+    }
+  ],
+  "tragacanth": [
+    {
+      "question": "Que fait la gomme adragante ? Pourquoi est-elle si peu utilisée aujourd'hui ?",
+      "answer": "Elle épaissit et stabilise. Elle aide aussi à garder un mélange homogène. Elle est moins utilisée que d'autres gommes. C'est parce qu'elle coûte cher à l'achat. Elle a donc tendance à être réservée à des produits précis."
+    },
+    {
+      "question": "Pourquoi la gomme adragante est-elle encore utilisée dans la décoration de gâteaux et les confiseries ?",
+      "answer": "Elle forme des pâtes faciles à modeler. Les pâtes durcissent et gardent leur forme. Elle sert à fabriquer des personnages et des fleurs en sucre. Rien d'autre ne fonctionne exactement de la même façon. On continue donc à l'utiliser, malgré son prix."
+    }
+  ],
+  "fast_green": [
+    {
+      "question": "Le JECFA a vérifié la sécurité du vert solide. Pourquoi n'est-il alors pas un colorant alimentaire autorisé dans l'UE ?",
+      "answer": "Une évaluation internationale de sécurité est une chose. L'autorisation légale de l'UE en est une autre. Le JECFA a évalué le vert solide. L'UE ne l'a pas autorisé comme colorant alimentaire."
+    },
+    {
+      "question": "Pourquoi un produit vert peut-il ne contenir aucun ingrédient vert ?",
+      "answer": "La couleur peut venir d'un colorant ajouté. Elle peut ne pas venir de l'ingrédient que le produit suggère. L'étiquette indique quel colorant il contient. Elle ne dit pas quelle quantité de matière première verte est présente. Il peut ne pas y en avoir."
+    }
+  ],
+  "vinegar": [
+    {
+      "question": "Que recouvre le mot « vinaigre » dans un produit ? L'étiquette doit-elle dire tout ce qui entre dans sa fabrication ?",
+      "answer": "Le « vinaigre » est fabriqué en transformant l'éthanol en acide acétique. L'étiquette peut simplement indiquer « vinaigre ». Elle peut ne pas dire à partir de quoi il a été fabriqué. Elle peut ne pas dire quelle quantité d'alcool reste. La liste ne peut donc pas toujours donner ces détails."
+    },
+    {
+      "question": "Pourquoi un produit peut-il contenir du vinaigre sans avoir le goût du vinaigre ?",
+      "answer": "Dans le pain, les sauces et les produits transformés, le vinaigre est utilisé en petites quantités. Il agit comme conservateur, pas pour le goût. À ces petites quantités, l'acide ralentit les moisissures et les bactéries. Mais on ne peut pas le goûter."
+    }
+  ],
+  "woman_cards": [
+    {
+      "question": "Quels éléments de preuve spécifiques déclenchent l'affichage d'informations Femme dans BOTIA : un ingrédient, un contaminant, un emballage ou une réglementation ?",
+      "answer": "Cela peut être déclenché par des preuves liées à un ingrédient déclaré ou à des informations contextuelles pertinentes sur les contaminants, l'emballage ou la réglementation. BOTIA doit indiquer clairement ce qu'il montre et ne doit pas transformer un contexte général en présence démontrée."
+    },
+    {
+      "question": "Les preuves à l'origine des informations Femme sont-elles liées au produit spécifique ou seulement à l'ingrédient en général ?",
+      "answer": "Cela dépend des preuves. Si elles proviennent d'un ingrédient détecté, elles sont liées à cet ingrédient ; si elles proviennent de l'emballage, de contaminants ou de la réglementation, elles ne sont liées au produit que s'il existe un lien vérifiable avec ce produit, ce lot, ce marché, ce matériau ou ce fabricant. Sinon, elles sont présentées comme contexte général."
+    }
+  ],
+  "woman_safefood": [
+    {
+      "question": "Qu'est-ce qui pousse BOTIA à signaler un problème comme Femme SafeFood, et quelles preuves publiques l'étayent ?",
+      "answer": "BOTIA le signale lorsque l'étiquette déclare un ingrédient avec des preuves documentées spécifiquement pertinentes pour les femmes, la grossesse, le développement fœtal ou la reproduction. BOTIA doit vous permettre d'accéder à la source publique qui soutient ce lien."
+    },
+    {
+      "question": "Les informations Femme SafeFood proviennent-elles de la réglementation, d'études, de rappels ou de preuves liées à l'emballage ?",
+      "answer": "Cela dépend de ce qui est montré. Elles peuvent provenir d'études ou de la réglementation sur un ingrédient et, lorsqu'il existe un lien vérifiable avec un produit spécifique, également de rappels ou de preuves liées à l'emballage ; BOTIA doit préciser le type de preuve."
+    }
+  ],
+  "xylitol": [
+    {
+      "question": "L'étiquette indique sucre de bouleau, sucre de bois ou E967. Comment savoir que c'est du xylitol ?",
+      "answer": "E967 et le xylitol sont le même polyol. « Sucre de bouleau » et « sucre de bois » sont des noms commerciaux ou courants. Mais ils ne prouvent pas que le xylitol vient du bouleau."
+    },
+    {
+      "question": "Le xylitol bénéficie d'une allégation dentaire autorisée. Pourquoi nécessite-t-il aussi un avertissement sur les effets laxatifs ?",
+      "answer": "Ce sont deux effets différents. Sous certaines conditions, le xylitol peut aider à réduire la plaque dentaire. Mais une grande quantité peut atteindre l'intestin. Elle y attire l'eau. Cela peut avoir un effet laxatif."
+    },
+    {
+      "question": "Le xylitol peut-il se trouver dans des produits où l'on ne s'attend pas à un édulcorant ?",
+      "answer": "Oui. Le xylitol fait plus que sucrer. Il donne aussi du volume. Il peut aussi agir comme humectant. Un humectant garde les aliments humides. Certains produits l'utilisent donc pour d'autres raisons que le goût sucré."
+    }
+  ],
+  "cyclamates": [
+    {
+      "question": "De nombreux pays autorisent les cyclamates. Pourquoi les États-Unis les interdisent-ils dans les aliments ?",
+      "answer": "Parce que les autorités n'ont pas toutes décidé de la même façon. Le Codex et plusieurs pays autorisent les cyclamates sous certaines conditions. Les États-Unis ne les autorisent pas dans les aliments."
+    },
+    {
+      "question": "Un produit contient des cyclamates en Europe. Pourquoi pas le même produit aux États-Unis ?",
+      "answer": "Parce que les règles sont différentes. L'Union européenne autorise les cyclamates pour certains usages et certaines quantités. Les États-Unis ont retiré leur autorisation. Ils ne les autorisent pas dans les aliments."
+    }
+  ],
+  "e472": [
+    {
+      "question": "Pourquoi « E472 » ne dit-il pas exactement de quel additif il s'agit ? Et pourquoi ne dit-il pas d'où viennent ses acides gras ?",
+      "answer": "E472 est une famille, pas une seule substance. Les lettres a, b, c, d, e et f désignent des composés différents. Les acides gras peuvent aussi venir de plantes ou d'animaux. C'est comme pour E471. L'étiquette peut ne pas préciser lequel."
+    },
+    {
+      "question": "Pourquoi existe-t-il autant de E472 (a, b, c, d, e, f) ? Qu'est-ce qui les différencie ?",
+      "answer": "Chaque lettre désigne un composé différent. La différence est l'acide lié aux mono- et diglycérides. Cet acide peut être acétique, lactique, citrique, tartrique ou diacétyltartrique. Leur fonction dans les aliments est différente. Leur évaluation est différente aussi. Ils ne peuvent donc pas être traités comme le même additif."
+    }
+  ],
+  "saturated_fat": [
+    {
+      "question": "Les graisses totales sont de 14 g. Les graisses saturées sont de 4 g. Qu'est-ce qui constitue le reste des graisses ?",
+      "answer": "Vous ne pouvez pas le savoir à partir de ces deux chiffres seuls. Le reste peut comprendre des graisses mono-insaturées, polyinsaturées et trans. Il peut aussi comprendre des différences dues aux arrondis. Si l'étiquette ne les détaille pas, vous ne pouvez pas les calculer."
+    },
+    {
+      "question": "Une même quantité de graisses saturées peut entraîner un avertissement sur le devant de l'emballage dans un pays. Dans un autre, non. Pourquoi ?",
+      "answer": "Chaque système d'étiquetage sur le devant de l'emballage a ses propres limites. Il a aussi ses propres règles de calcul. Une même quantité peut donc dépasser la limite d'un pays, mais pas celle d'un autre."
+    }
+  ],
+  "polyglycitol_syrup": [
+    {
+      "question": "Pourquoi le sirop de polyglycitol peut-il nécessiter un avertissement sur les effets laxatifs ?",
+      "answer": "Ce n'est pas un seul polyol. C'est un mélange. Il contient surtout du maltitol et du sorbitol. Il contient aussi d'autres glucides hydrogénés. Une partie n'est pas absorbée. Cette partie peut attirer l'eau dans l'intestin. Cela peut causer un effet laxatif."
+    },
+    {
+      "question": "Quelle est la différence entre le sirop de polyglycitol et le sirop de maltitol ?",
+      "answer": "Le sirop de maltitol contient surtout du maltitol. Le sirop de polyglycitol est un mélange. Il contient une grande quantité de sorbitol. Il contient aussi d'autres glucides hydrogénés. Les deux sont des sirops de polyols. Mais ce sont des additifs différents avec des codes différents."
+    }
+  ],
+  "lysozyme": [
+    {
+      "question": "Un fromage contient du lysozyme. Est-il présent dans tout le fromage ou seulement dans la croûte ? Et quel est son lien avec l'œuf ?",
+      "answer": "La liste des ingrédients ne peut pas dire où se trouve le lysozyme. Il peut être présent dans tout le fromage. Il peut être utilisé seulement dans une partie du procédé. Ou il peut se trouver seulement à la surface. Dans l'UE, nous connaissons son origine. E1105 vient du blanc d'œuf de poule. L'œuf est donc important comme allergène."
+    },
+    {
+      "question": "Pourquoi le lysozyme doit-il être lié à l'œuf dans l'étiquetage des allergènes ?",
+      "answer": "E1105 vient du blanc d'œuf de poule. C'est ainsi que l'Union européenne le définit. Il sert de conservateur. Mais cela ne change pas son origine. Les personnes allergiques à l'œuf ont toujours besoin de cette information."
+    }
+  ],
+  "parabens": [
+    {
+      "question": "Pourquoi une marque remplace-t-elle les parabènes par un autre conservateur ? Et qu'est-ce qui change réellement dans la formule ?",
+      "answer": "Le conservateur qui arrête les moisissures et les levures change. La liste ne dit pas pourquoi la marque l'a remplacé. BOTIA ne connaît pas le nouveau conservateur ni sa quantité. Il ne peut donc pas non plus dire que la nouvelle formule est plus sûre."
+    },
+    {
+      "question": "Les parabènes alimentaires sont évalués en groupe. Pourquoi ne sont-ils alors pas tous traités de la même façon ?",
+      "answer": "Appartenir à la même famille chimique ne signifie pas se comporter de la même façon. Le méthylparabène et l'éthylparabène gardent une limite de groupe. Le propylparabène a été retiré du groupe. Cela s'est produit après l'observation d'effets différents chez les animaux."
+    }
+  ],
+  "natural_flavourings": [
+    {
+      "question": "Que signifie vraiment « arômes naturels » ? Et pourquoi l'étiquette ne nomme-t-elle pas chaque substance ?",
+      "answer": "C'est une catégorie légale d'arômes. Ils sont fabriqués à partir de matières premières naturelles au moyen de procédés autorisés. Le terme n'est pas une liste de leur contenu. Le terme général ne montre pas chaque substance. Il ne garantit pas non plus que l'arôme vient de l'aliment dont il a le goût."
+    },
+    {
+      "question": "Les « arômes naturels » peuvent-ils cacher un ingrédient important pour les allergies ?",
+      "answer": "Les « arômes naturels » peuvent regrouper des arômes de différentes matières premières. L'étiquette peut ne pas énumérer chaque élément. Si vous avez une allergie précise, vérifiez les informations sur les allergènes sur l'étiquette. Demandez au fabricant ce qui n'est pas nommé. « Naturel » ne garantit pas l'absence d'allergènes."
+    }
+  ],
+  "sorbitan_esters": [
+    {
+      "question": "Le JECFA a remplacé la limite permanente des esters de sorbitane par une limite temporaire. Pourquoi ?",
+      "answer": "Une question de génotoxicité concernant le monostéarate de sorbitane reste ouverte. La même valeur de groupe, 0-25 mg/kg de poids corporel, a été maintenue pour le moment. Des données ont été demandées entre-temps. Cela ne montre pas de dommage dans un produit."
+    },
+    {
+      "question": "Pourquoi les esters de sorbitane apparaissent-ils surtout dans les glaces et les enrobages au chocolat ?",
+      "answer": "Ils aident à maintenir les graisses et l'eau mélangées. Ils contrôlent aussi la façon dont les graisses cristallisent. Dans les glaces, cela affecte la texture lorsqu'elles fondent. Dans un enrobage, cela aide à le garder brillant. Cela évite aussi le blanchiment."
+    }
+  ],
+  "yeast_extract": [
+    {
+      "question": "Un produit indique « sans MSG ajouté ». Pourquoi peut-il quand même contenir de l'extrait de levure avec du glutamate libre ?",
+      "answer": "« Sans MSG ajouté » signifie que E621 n'a pas été ajouté séparément. Mais l'extrait de levure peut quand même apporter son propre glutamate libre. Cette expression ne signifie pas « sans glutamate ». Elle ne dit pas non plus quelle quantité de glutamate l'extrait ajoute."
+    },
+    {
+      "question": "Le MSG est ajouté directement. L'extrait de levure apporte du glutamate libre. Quelle est la différence ?",
+      "answer": "Le glutamate est chimiquement identique dans les deux cas. Ce qui change est la façon dont il entre dans l'aliment. Le MSG est ajouté comme ingrédient distinct. L'extrait de levure apporte plutôt un mélange. Ce mélange peut contenir du glutamate et des nucléotides."
+    }
+  ],
+  "phthalates": [
+    {
+      "question": "Les phtalates viennent des emballages ou de la transformation. Ils ne sont pas indiqués comme ingrédients. Comment peuvent-ils alors se trouver dans les aliments ?",
+      "answer": "Ils peuvent passer dans les aliments depuis les matériaux qui les touchent. Ils ne sont pas ajoutés comme ingrédients. Cela explique une voie possible. Cela ne montre pas qu'un produit précis contient des phtalates."
+    },
+    {
+      "question": "Comment établit-on l'exposition aux phtalates ? Quel lien avec un produit, un emballage ou un lot est nécessaire ?",
+      "answer": "Il faut une preuve applicable au produit et à son périmètre. Cela signifie une analyse ou un document lié au produit. Le lien peut aussi concerner le GTIN (numéro du code-barres), le lot, le marché, le matériau ou le fabricant, selon le cas. Sans ce lien, la présence reste : non vérifiée dans les sources consultées."
+    }
+  ],
+  "monounsaturated_fat": [
+    {
+      "question": "Les graisses totales dépassent la somme des graisses saturées et trans. Quel type de graisse constitue le reste ?",
+      "answer": "Le reste peut comprendre des graisses mono-insaturées et polyinsaturées. Il peut aussi comprendre des différences dues aux arrondis. L'étiquette peut ne pas détailler les graisses par type. BOTIA ne peut alors pas attribuer toute la différence à un seul type."
+    },
+    {
+      "question": "Les graisses mono-insaturées peuvent apparaître volontairement dans le tableau nutritionnel. Pourquoi ne sont-elles pas toujours obligatoires ?",
+      "answer": "Chaque marché décide quelle répartition est obligatoire. Chaque marché décide aussi quelles informations supplémentaires peuvent être indiquées. Un aliment peut ne pas montrer les graisses mono-insaturées séparément. Cela ne signifie pas qu'il n'en contient pas."
+    }
+  ],
+  "potassium_nitrate": [
+    {
+      "question": "Pourquoi compter le nitrate de potassium dans l'apport total de nitrates ?",
+      "answer": "Le nitrate de potassium s'ajoute à l'apport total de nitrates. C'est aussi le cas des autres sources de nitrates. Une seule étiquette ne peut pas toutes les additionner. Mais cela ne rend pas toutes les données scientifiques identiques. Le lien avec le cancer du sein concerne le nitrate de potassium ajouté comme conservateur. Il ne concerne pas le nitrate naturel des légumes."
+    },
+    {
+      "question": "Pourquoi la viande salée artisanale peut-elle contenir du nitrate de potassium, comme la viande industrielle ?",
+      "answer": "Le nitrate est utilisé dans la salaison depuis des siècles. C'est bien avant la production industrielle. Il remplit la même fonction dans les deux cas. Il conserve la viande et empêche le botulisme. « Artisanal » ne dit pas s'il contient du nitrate. Cela ne dit pas non plus quelle quantité."
+    }
+  ],
+  "alitame": [
+    {
+      "question": "Certains pays autorisent l'alitame. Pourquoi l'Union européenne ne l'autorise-t-elle pas ?",
+      "answer": "Chaque marché décide quels édulcorants autoriser. L'Australie et la Nouvelle-Zélande, la Chine et le Mexique autorisent certains usages de l'alitame. L'UE ne l'autorise pas. Une évaluation internationale ne remplace pas cette autorisation locale. Un code INS non plus."
+    },
+    {
+      "question": "Certains édulcorants ont une évaluation internationale. Pourquoi n'atteignent-ils jamais le marché européen ?",
+      "answer": "Une évaluation internationale n'est pas une autorisation. Dans l'Union européenne, le fabricant doit déposer une demande. Une évaluation distincte est aussi requise. Il est possible qu'aucune demande ne soit déposée. Ou qu'elle ne soit pas approuvée. L'édulcorant n'entre alors pas sur le marché. Cela reste vrai même s'il est autorisé ailleurs."
+    }
+  ],
+  "added_sugars": [
+    {
+      "question": "Les ingrédients comprennent du sucre ou du sirop de glucose. Comment l'étiquette peut-elle indiquer 0 g de sucres ajoutés ?",
+      "answer": "Certains pays utilisent une ligne « sucres ajoutés » sur l'étiquette. Dans ces pays, 0 g peut être le résultat d'un arrondi. Cela peut aussi dépendre de la base utilisée, par exemple pour 100 g ou par portion. Dans l'UE, « sans sucres ajoutés » est une chose différente. C'est une allégation du fabricant. Les fabricants ne peuvent pas l'utiliser après avoir ajouté du sucre ou du sirop de glucose."
+    },
+    {
+      "question": "Certains pays exigent une valeur pour les sucres ajoutés sur l'étiquette. D'autres exigent aussi un avertissement sur le devant. Pourquoi ?",
+      "answer": "Le tableau nutritionnel donne une quantité. L'avertissement sur le devant de l'emballage indique qu'une limite locale a été dépassée. Le Brésil exige les deux pour les sucres ajoutés. Cela s'applique à certains produits et sous certaines conditions. Ces règles ne s'appliquent pas automatiquement dans les autres pays."
+    },
+    {
+      "question": "Un produit utilise un concentré de fruits pour sucrer. Comment peut-il indiquer « sans sucres ajoutés » ?",
+      "answer": "Un concentré de fruits peut être utilisé pour sucrer. Dans ce cas, sa fonction est de sucrer. Son origine fruitière ne change rien. L'UE a une règle pour l'allégation « sans sucres ajoutés ». Les aliments ajoutés pour sucrer ne sont pas autorisés non plus. La liste seule peut ne pas montrer pourquoi il a été utilisé."
+    }
+  ],
+  "caramel_colours": [
+    {
+      "question": "Pourquoi le « colorant caramel » est-il mis en évidence sur l'étiquette ? Et quelle est la différence entre les types de E150 ?",
+      "answer": "L'étiquette l'indique parce que c'est un colorant brun. E150a, b, c et d sont fabriqués avec différents procédés et réactifs. L'étiquette peut indiquer seulement « colorant caramel ». Elle ne dit alors pas quelle classe a été utilisée. Elle ne dit pas non plus pourquoi la marque l'a mis en évidence."
+    },
+    {
+      "question": "Les quatre colorants caramel partagent le numéro E150. Pourquoi ne sont-ils pas évalués comme une seule substance ?",
+      "answer": "Ce sont quatre classes, chacune fabriquée d'une manière différente. Chaque classe a sa propre composition et sa propre évaluation. Les lettres de E150 sont importantes. Les classes ne peuvent pas toutes être traitées comme une seule substance. Elles ne peuvent pas toutes recevoir la même limite."
+    }
+  ],
+  "celluloses": [
+    {
+      "question": "Pourquoi y a-t-il de la cellulose dans le fromage et d'autres aliments transformés ? À quoi sert-elle ?",
+      "answer": "Elle sert à épaissir ou à stabiliser les aliments. Elle empêche aussi les ingrédients de former des paquets. Dans le fromage râpé, elle aide à garder les morceaux séparés. C'est une fibre végétale. Le corps ne la digère pas. Ses formes modifiées peuvent avoir des fonctions différentes."
+    },
+    {
+      "question": "Pourquoi y a-t-il de la cellulose dans le fromage râpé ? À quoi sert-elle ?",
+      "answer": "Elle empêche les morceaux de se coller dans le sachet. C'est une fibre végétale. Le corps ne la digère pas. Elle est ajoutée à la surface du fromage râpé. Elle agit comme agent antiagglomérant. Elle ne fait pas partie du fromage lui-même."
+    }
+  ],
+  "methylmercury": [
+    {
+      "question": "Le méthylmercure ne figure pas dans la liste des ingrédients. Pourquoi est-il alors une source de préoccupation dans le poisson ?",
+      "answer": "Le méthylmercure n'est pas un ingrédient ajouté. C'est un contaminant : une substance que personne n'ajoute volontairement. Il s'accumule dans la chaîne alimentaire des rivières et des mers. Les grands poissons qui vivent longtemps peuvent en accumuler davantage. Mais l'étiquette ne mesure pas le méthylmercure présent dans ce poisson précis."
+    },
+    {
+      "question": "Pourquoi le méthylmercure est-il si grave pour un système nerveux en développement ?",
+      "answer": "Le méthylmercure atteint le système nerveux. Un cerveau encore en développement est particulièrement exposé. Le méthylmercure traverse aussi le placenta. Ce que la mère absorbe peut donc atteindre le bébé avant sa naissance. Une étiquette ne peut pas calculer quelle quantité."
+    }
+  ],
+  "traceability": [
+    {
+      "question": "D'où vient cet ingrédient, et peut-il être tracé jusqu'à un fabricant, un lot ou une certification ?",
+      "answer": "Il ne peut être confirmé que si une source identifie l'origine et le relie au fabricant, au lot ou au certificat applicable. Sans cette documentation, le nom de l'ingrédient ne suffit pas : Non vérifié dans les sources consultées."
+    },
+    {
+      "question": "L'origine de cet ingrédient peut-elle être vérifiée par produit, fabricant, marché ou lot ?",
+      "answer": "Oui, lorsque la documentation identifie l'ingrédient et correspond au produit, au fabricant, au marché ou au lot auquel il s'applique. Les preuves provenant d'une autre marque, usine ou marché ne s'étendent pas automatiquement à celui-ci : sans correspondance, Non vérifié dans les sources consultées."
+    }
+  ],
+  "milk_derivatives": [
+    {
+      "question": "Comment un produit peut-il indiquer « non laitier » et contenir des dérivés du lait ?",
+      "answer": "Le sens autorisé de « non laitier » dépend du marché. Ne supposez donc pas que cela signifie une absence totale de dérivés du lait. La liste peut indiquer de la caséine, des caséinates ou des protéines de lactosérum. Ce sont toujours des dérivés du lait, même si l'emballage indique « non laitier »."
+    },
+    {
+      "question": "Certains dérivés du lait ont des noms sans le mot « lait ». Pourquoi doivent-ils quand même être clairement identifiés ?",
+      "answer": "Des noms comme caséine, caséinate ou lactosérum ne font pas forcément penser au lait. Mais ce sont des protéines du lait. Elles sont importantes pour les personnes allergiques. « Sans lactose » ne signifie pas non plus que ces protéines ont disparu."
+    }
+  ],
+  "polyglycerol_esters": [
+    {
+      "question": "Les esters de polyglycérol sont utilisés pendant la fabrication. Doivent-ils toujours apparaître sur l'étiquette ?",
+      "answer": "Parfois, ils agissent comme additifs dans l'aliment fini. Les règles du marché exigent alors leur présence sur l'étiquette. Certains usages peuvent être exemptés : comme auxiliaires technologiques ou par transfert. Le transfert signifie qu'ils arrivent dans l'aliment à l'intérieur d'un autre ingrédient. S'ils ne sont pas indiqués, l'étiquette seule ne peut pas le dire. Elle ne peut pas dire s'ils ont été utilisés pendant la fabrication."
+    },
+    {
+      "question": "Ces émulsifiants sont autorisés dans les aliments. Pourquoi ont-ils une dose journalière admissible ?",
+      "answer": "L'autorisation ne signifie pas qu'on peut en manger n'importe quelle quantité. La limite concerne une exposition régulière. L'exposition est la quantité qu'une personne consomme. De plus, E475 et E476 sont des additifs différents. Ils ont des limites distinctes. Certains résultats viennent d'animaux ayant reçu de fortes doses. Ils ne montrent pas un dommage chez une personne précise."
+    }
+  ],
+  "sucrose_esters": [
+    {
+      "question": "Une estimation a largement dépassé la dose journalière admissible. Pourquoi le JECFA a-t-il demandé de meilleures données sur l'apport ?",
+      "answer": "L'estimation était prudente. Elle devait donc être rendue plus précise. Une estimation prudente a tendance à être élevée. L'apport élevé calculé chez les enfants atteignait 113 mg/kg par jour. La limite de groupe est de 30. Cela ne prouve pas que chaque produit dépasse la limite. Cela ne le prouve pas non plus pour une personne précise."
+    },
+    {
+      "question": "Les esters de saccharose sont fabriqués à partir de sucre. Pourquoi sont-ils alors dans la couche Texture ?",
+      "answer": "Le sucre sert à fabriquer un émulsifiant. Il n'est pas là pour sucrer. Leur fonction est de maintenir les graisses et l'eau mélangées. Ils ne donnent pas de goût sucré perceptible."
+    }
+  ],
+  "polyunsaturated_fat": [
+    {
+      "question": "Les graisses totales ne correspondent pas aux graisses saturées plus les graisses trans. Puis-je supposer que le reste est constitué de graisses mono-insaturées ou polyinsaturées ?",
+      "answer": "La différence peut comprendre des graisses mono-insaturées et polyinsaturées. Elle peut aussi comprendre des arrondis. L'étiquette peut ne pas donner les quantités séparées. On ne peut alors pas être sûr que toute la différence correspond à ces graisses."
+    },
+    {
+      "question": "Les graisses polyinsaturées ne sont pas obligatoires dans tous les tableaux nutritionnels. Pourquoi peuvent-elles quand même apparaître sur une étiquette ?",
+      "answer": "Chaque pays a ses propres règles d'étiquetage. Ces règles fixent un minimum obligatoire. Elles permettent aussi d'indiquer des informations supplémentaires. Une valeur manquante ne signifie pas zéro. Et une valeur totale ne permet pas de séparer les oméga-3 des oméga-6."
+    }
+  ],
+  "polysorbates": [
+    {
+      "question": "Un polysorbate figure sur l'étiquette. Vient-il de matières premières animales ou végétales ? Comment le savoir ?",
+      "answer": "Le fabricant peut confirmer la matière première. Il le fait avec les documents de ce produit. Le nom ou le code du polysorbate identifie l'additif. Mais à lui seul, il ne montre pas l'origine. C'est-à-dire animale ou végétale."
+    },
+    {
+      "question": "Les polysorbates sont déjà autorisés. Pourquoi le JECFA demande-t-il plus de données sur les impuretés de fabrication ?",
+      "answer": "Vérifier les impuretés du procédé est une chose. Évaluer seulement l'additif principal en est une autre. Demander de meilleures données ne change pas deux choses. L'autorisation ne garantit toujours pas n'importe quelle composition. La composition est ce dont l'additif est fait. Et la demande ne prouve pas la présence d'impuretés dans ce produit précis."
+    }
+  ],
+  "sulphites": [
+    {
+      "question": "Une bouteille indique « sans sulfites ». Une autre étiquette du même vin dit qu'il en contient. Pourquoi ?",
+      "answer": "« Contient des sulfites » indique seulement que des sulfites sont présents. Cela signifie qu'ils dépassent la limite applicable. Cela ne dit pas quelle quantité a été ajoutée. Cela ne dit pas d'où ils viennent. Une autre étiquette du même vin peut indiquer « sans sulfites ». Demandez alors au fabricant ce que couvre chaque étiquette. Ne considérez pas la contradiction comme résolue avant cela."
+    },
+    {
+      "question": "Au-dessus d'une limite, les étiquettes doivent indiquer les sulfites comme allergènes. Leurs usages sont aussi limités. Pourquoi les deux ?",
+      "answer": "Les sulfites peuvent provoquer des réactions respiratoires rapides chez les personnes sensibles. C'est pourquoi l'UE exige leur indication sur l'étiquette. Cela s'applique au-dessus de 10 mg/kg ou 10 mg/L. Les usages et quantités autorisés sont une obligation distincte. Respecter cette obligation ne supprime pas la nécessité d'informer."
+    },
+    {
+      "question": "La mention « contient des sulfites » dit-elle s'ils ont été ajoutés ou formés naturellement ?",
+      "answer": "Non. Elle dit seulement que les sulfites dépassent la limite applicable. Elle ne dit pas comment ils sont arrivés dans le vin. Elle ne donne pas non plus leur quantité exacte."
+    }
+  ],
+  "brominated_vegetable_oil": [
+    {
+      "question": "Que fait l'huile végétale bromée dans une boisson gazeuse ?",
+      "answer": "Elle maintenait les huiles d'arômes d'agrumes mélangées et stables. Sa fonction était de les empêcher de se séparer dans la boisson. Elle n'ajoutait aucune valeur nutritionnelle."
+    },
+    {
+      "question": "Pourquoi les États-Unis ont-ils retiré l'autorisation du BVO ?",
+      "answer": "Le retrait repose sur de nouvelles données de sécurité. Cela comprend l'accumulation de brome dans les tissus du corps. Cela comprend aussi des effets sur la thyroïde chez les animaux à fortes doses. Cela explique la décision américaine. Mais une étiquette ne peut pas montrer l'effet sur une personne."
+    }
+  ],
+  "dehydroacetic_acid": [
+    {
+      "question": "Une substance a un numéro INS. Cela signifie-t-il qu'elle est autorisée dans les aliments ?",
+      "answer": "Non. Un numéro INS identifie seulement une substance. Il ne signifie pas qu'elle est autorisée partout. L'acide déhydroacétique et son sel ont des codes INS. Mais le Codex n'autorise aucun usage alimentaire pour eux. Et chaque autorisation locale ne couvre que certains usages."
+    },
+    {
+      "question": "Un conservateur est autorisé dans les cosmétiques. Pourquoi pas dans les aliments ?",
+      "answer": "Parce que chaque usage est vérifié à sa manière. Mettre une substance sur la peau est une chose. La manger chaque jour en est une autre. Chaque usage a ses propres règles. L'autorisation pour un usage ne signifie pas une autorisation pour l'autre."
+    }
+  ],
+  "flavourings": [
+    {
+      "question": "L'étiquette indique seulement « arômes ». Comment savoir s'ils viennent d'animaux ?",
+      "answer": "Les informations du fabricant pour ce produit peuvent confirmer l'origine. « Arômes » peut regrouper plusieurs substances. Ce mot ne dit pas de quelles matières premières elles viennent. Ce mot seul ne permet donc pas de savoir si elles viennent d'animaux."
+    },
+    {
+      "question": "Un produit semble végane. Peut-il quand même contenir un arôme qui pourrait venir d'animaux ?",
+      "answer": "Oui. L'apparence d'un produit ne règle pas cette question. Son nom commercial ne la règle pas non plus. L'origine d'un arôme général reste incertaine. Cela laisse un doute sur la traçabilité. Cela ne prouve pas que l'arôme vient d'animaux."
+    }
+  ],
+  "azodicarbonamide": [
+    {
+      "question": "Pourquoi les États-Unis autorisent-ils l'azodicarbonamide ? Pourquoi l'Union européenne ne l'autorise-t-elle pas dans les aliments ?",
+      "answer": "Les États-Unis autorisent des usages précis de l'azodicarbonamide. L'UE ne l'autorise pas dans les aliments. Il n'existe pas d'autorisation unique pour le monde entier. Il se décompose pendant la cuisson. L'une des substances qu'il forme est la semicarbazide. La semicarbazide est à l'étude."
+    },
+    {
+      "question": "Pourquoi l'azodicarbonamide a-t-il été appelé « l'additif des tapis de yoga » ?",
+      "answer": "La même substance est utilisée dans l'industrie pour fabriquer des mousses plastiques. Certaines de ces mousses servent à fabriquer des tapis. Ce surnom vient d'une campagne aux États-Unis. Une substance peut avoir des usages industriels. Cela seul ne dit pas si son utilisation dans les aliments est sûre."
+    }
+  ],
+  "stearoyl_lactylates": [
+    {
+      "question": "L'étiquette indique stéaroyl-lactylate. Vient-il de graisse animale ou végétale ? Comment le savoir ?",
+      "answer": "Il vous faut l'une de deux choses. La première est une mention d'origine sur l'étiquette. La seconde est des documents du fabricant pour ce produit. Le nom « stéaroyl-lactylate » identifie seulement l'additif. Il ne montre pas si la matière première était animale ou végétale."
+    },
+    {
+      "question": "Pourquoi les stéaroyl-lactylates ont-ils des limites différentes selon les aliments ?",
+      "answer": "L'autorisation fixe des conditions pour des catégories précises d'aliments. Elle ne permet pas n'importe quelle quantité dans tous les aliments. La liste des ingrédients ne peut pas vérifier la limite. Pour cela, il faut connaître la catégorie d'aliment, le marché et la quantité utilisée."
+    }
+  ],
+  "nitrites_nitrates": [
+    {
+      "question": "Certaines viandes indiquent « sans nitrate ». Mais elles utilisent des ingrédients qui apportent des nitrates. Comment est-ce possible ?",
+      "answer": "D'autres ingrédients peuvent apporter des nitrates. C'est vrai même sans conservateur appelé « nitrate ». L'absence d'un code ne prouve pas l'absence de nitrates. La validité de « sans nitrate » dépend de deux choses. Elle dépend de la recette. Et elle dépend des règles du marché."
+    },
+    {
+      "question": "Les nitrites et les nitrates sont des conservateurs autorisés. Pourquoi existe-t-il alors des limites d'apport et des conditions d'utilisation ?",
+      "answer": "Ils aident à conserver la viande et à prévenir le botulisme. Mais le nitrite peut aussi participer à la formation de composés N-nitrosés. Les limites équilibrent ces usages et l'exposition. L'exposition est la quantité qu'une personne absorbe. La liste des ingrédients ne peut pas dire quelle quantité reste après la salaison."
+    },
+    {
+      "question": "Certaines viandes indiquent « non traitées en salaison ». Mais elles utilisent le céleri comme source de nitrates. Comment est-ce possible ?",
+      "answer": "Le céleri peut apporter les nitrates utilisés dans la salaison. Cela peut arriver sans conservateur indiqué sous son nom chimique. La mention « non traité en salaison » dépend des règles du marché. À lui seul, cela ne signifie pas sans nitrates. L'étiquette ne dit pas quelle quantité le céleri apporte."
+    }
+  ],
+  "quinoline_yellow": [
+    {
+      "question": "Pourquoi l'Europe autorise-t-elle le jaune de quinoléine avec des restrictions ? Et pourquoi les États-Unis ne l'autorisent-ils pas ?",
+      "answer": "Les marchés ne partagent pas une autorisation unique. L'UE a réduit les quantités et retiré des usages après de nouvelles données. Elle exige aussi un avertissement pour les enfants sur les aliments concernés. Les États-Unis ne l'autorisent pas comme colorant alimentaire."
+    },
+    {
+      "question": "Un colorant porte un avertissement pour les enfants. Pourquoi est-il toujours autorisé ?",
+      "answer": "Les données disponibles justifiaient d'informer les consommateurs. Elles ne justifiaient pas de retirer l'autorisation. L'avertissement européen vient d'études sur des mélanges de colorants. Il informe donc d'un effet possible. Il ne relie pas cet effet à une substance précise."
+    }
+  ],
+  "carrageenan": [
+    {
+      "question": "Pourquoi les carraghénanes se trouvent-ils dans tant de produits différents ? Que signifie leur présence sur l'étiquette ?",
+      "answer": "Ils épaississent, gélifient et maintiennent la texture. Ils peuvent donc apparaître dans des produits très différents. Voir E407 ou E407a confirme que l'ingrédient est présent. Cela ne dit pas quelle quantité l'aliment contient. Cela ne dit pas quelle part est décomposée en morceaux."
+    },
+    {
+      "question": "L'EFSA a demandé davantage de données. Pourquoi les carraghénanes sont-ils toujours autorisés ?",
+      "answer": "L'autorisation et une demande de données peuvent exister en même temps. Des doutes subsistent sur les petits morceaux et leur comportement. Le maintien de l'autorisation ne lève pas ces doutes. Il ne montre pas non plus de dommage lié à la consommation d'un produit précis."
+    },
+    {
+      "question": "Les carraghénanes sont autorisés dans de nombreux aliments. Pourquoi les règles sont-elles plus strictes pour les aliments pour nourrissons ?",
+      "answer": "Les aliments pour nourrissons ont leurs propres conditions d'autorisation. L'autorisation pour d'autres aliments est une chose distincte. Elle ne garantit pas le même usage dans les préparations pour nourrissons. Pour vérifier, il faut connaître la catégorie d'aliment, le marché et la quantité. Voir les carraghénanes dans les ingrédients ne suffit pas."
+    }
+  ],
+  "dioxins_pcbs": [
+    {
+      "question": "Les dioxines ou les PCB ne figurent pas dans la liste des ingrédients. Comment peuvent-ils alors se trouver dans les aliments ?",
+      "answer": "Parce que ce ne sont pas des ingrédients ajoutés. Ce sont des polluants persistants présents dans l'environnement. Ils entrent dans la chaîne alimentaire. Ils peuvent s'accumuler dans la graisse animale. Mais cette voie générale ne prouve pas qu'un aliment précis est contaminé."
+    },
+    {
+      "question": "Pourquoi aucune quantité de dioxines n'est-elle trop petite pour compter ? Et pourquoi les limites sont-elles si strictes ?",
+      "answer": "Parce que le corps les élimine très lentement. Ce que vous absorbez s'accumule au fil des années. Le total dans le corps compte donc, pas seulement un repas. Les limites réduisent cette accumulation. Mais elles ne permettent à personne de dire que le risque est nul. Et la quantité ne peut pas être calculée à partir de l'étiquette."
+    }
+  ],
+  "propylene_glycol_esters": [
+    {
+      "question": "Pourquoi la limite est-elle fondée sur le propylène glycol libéré ? Pourquoi pas sur la quantité totale de E477 ?",
+      "answer": "Pendant la digestion, ces esters peuvent se décomposer. Ils libèrent alors du propylène glycol. La limite concerne ce propylène glycol. Le E477 total n'est pas directement égal à la quantité libérée. La liste des ingrédients ne peut pas la calculer."
+    },
+    {
+      "question": "Pourquoi une substance fabriquée à partir de propylène glycol se trouve-t-elle dans les aliments ?",
+      "answer": "Elle agit comme un émulsifiant. Elle aide à maintenir les graisses et l'eau mélangées. Elle améliore aussi le volume et la texture. Elle le fait surtout dans les produits de boulangerie et les revêtements. Sa fonction est technologique, pas nutritionnelle."
+    }
+  ],
+  "glutamates": [
+    {
+      "question": "Un produit indique « sans MSG ajouté ». Pourquoi peut-il alors contenir du glutamate venant d'autres sources ?",
+      "answer": "Le fabricant n'a pas ajouté de MSG comme ingrédient distinct. Mais d'autres ingrédients peuvent quand même apporter du glutamate libre. L'extrait de levure en est un exemple. Ce glutamate est chimiquement identique. La liste n'indique pas la quantité totale."
+    },
+    {
+      "question": "L'EFSA fixe une limite quotidienne pour les glutamates. Pourquoi le JECFA dit-il autre chose ?",
+      "answer": "Les deux organismes ont fait des évaluations différentes. L'EFSA a utilisé une étude animale et appliqué un facteur de sécurité. Cela a donné 30 mg/kg par jour. Le JECFA maintient une dose journalière admissible « non spécifiée ». Cette expression ne signifie pas qu'on peut en consommer des quantités illimitées."
+    }
+  ],
+  "aspartame_acesulfame_salt": [
+    {
+      "question": "E962 n'est pas indiqué comme aspartame. Pourquoi faut-il alors un avertissement sur la phénylalanine ?",
+      "answer": "E962 contient de l'aspartame associé à l'acésulfame. C'est donc bien une source de phénylalanine. Un nom différent ne supprime pas cette information. Les personnes atteintes de phénylcétonurie en ont besoin."
+    },
+    {
+      "question": "Pourquoi BOTIA montre-t-il E962 dans la couche Édulcorants ? Pourquoi pas avec l'aspartame ?",
+      "answer": "E962 est un additif autorisé à part entière. C'est un sel qui associe les deux édulcorants. Il a son propre code et ses propres conditions d'utilisation. BOTIA le garde séparé. L'étiquette est ainsi lue telle qu'elle est écrite."
+    }
+  ],
+  "trans_fats": [
+    {
+      "question": "L'étiquette indique 0 g de graisses trans. Pourquoi les graisses ne correspondent-elles alors pas au total ?",
+      "answer": "Les étiquettes américaines peuvent indiquer 0 g de graisses trans. C'est autorisé en dessous de 0,5 g par portion. De plus, les graisses totales comprennent d'autres types de graisses. Les chiffres peuvent aussi être arrondis. Les graisses saturées plus les graisses trans ne donnent donc pas le total."
+    },
+    {
+      "question": "L'OMS veut supprimer les graisses trans industrielles. Pourquoi les règles d'étiquetage varient-elles encore selon les pays ?",
+      "answer": "Une recommandation mondiale de santé est une chose. Les obligations légales de chaque pays en sont une autre. L'UE limite la teneur. Elle n'exige aucune ligne pour les graisses trans dans le tableau nutritionnel. Les États-Unis les indiquent sur l'étiquette. Mais leur règle d'arrondi peut donner 0 g."
+    }
+  ],
+  "modified_starches": [
+    {
+      "question": "L'étiquette indique « amidon alimentaire modifié ». Comment connaître son origine ? Et contient-il du gluten ?",
+      "answer": "L'origine est confirmée par une mention sur ce produit. Ou par une information du fabricant. « Amidon alimentaire modifié » décrit seulement comment l'amidon a été traité. Cela ne dit pas de quelle plante il vient. Cela ne garantit pas l'absence de gluten."
+    },
+    {
+      "question": "De l'amidon modifié figure dans les ingrédients. Mais le tableau nutritionnel indique 0 g de glucides. Comment est-ce possible ?",
+      "answer": "Une petite quantité peut apparaître dans les ingrédients. Dans le tableau, elle peut être arrondie à 0 g. Cela dépend de la portion et des règles du marché. Pour savoir si cela explique ce cas, vérifiez deux choses. Vérifiez la base des chiffres du tableau. Vérifiez la quantité indiquée. 0 g ne prouve pas l'absence d'amidon."
+    }
+  ],
+  "smoke_flavourings": [
+    {
+      "question": "L'EFSA n'a pas pu écarter les préoccupations de génotoxicité. Pourquoi certains arômes de fumée ont-ils alors perdu leur autorisation européenne ?",
+      "answer": "Dans la nouvelle évaluation, les préoccupations de génotoxicité n'ont pas pu être écartées. L'UE a donc retiré les anciens produits primaires de sa liste autorisée. Il existe des périodes de transition. Elles dépendent de la catégorie d'aliment. Un nom générique sur l'étiquette ne dit pas de quel arôme il s'agit. Il ne dit pas non plus quelles sont ses caractéristiques précises."
+    },
+    {
+      "question": "Pourquoi les arômes de fumée apparaissent-ils dans la couche Arômes ?",
+      "answer": "Ils sont ajoutés pour donner un goût fumé. L'aliment lui-même n'est pas fumé. Le goût vient donc d'une formulation, un mélange préparé. L'étiquette peut l'appeler seulement par un terme générique d'arôme de fumée."
+    }
+  ],
+  "potassium_bromate": [
+    {
+      "question": "La farine est-elle bromatée ? Contient-elle du bromate de potassium ? Comment le savoir sur l'étiquette ?",
+      "answer": "Vous pouvez le trouver sur l'étiquette de deux façons. Il peut apparaître comme bromate de potassium. Ou sous son ancien code INS 924a. L'étiquette peut ne pas l'indiquer. BOTIA ne peut alors pas supposer que la farine est bromatée. Il ne peut pas non plus mesurer la quantité de bromate qui reste après la cuisson."
+    },
+    {
+      "question": "Des pays comme le Brésil interdisent le bromate de potassium. D'autres endroits autorisent certains usages. Pourquoi ?",
+      "answer": "Chaque pays prend ses propres décisions légales. C'est vrai même lorsqu'une évaluation internationale est négative. Il existe une préoccupation concernant des résidus qui peuvent rester. Ils peuvent alors causer des dommages génétiques. Certains endroits autorisent certains usages. Mais cela ne signifie pas une autorisation mondiale."
+    }
+  ],
+  "nucleotide_enhancers": [
+    {
+      "question": "Que sont l'inosinate, le guanylate et les autres exhausteurs de goût de type nucléotide ? Pourquoi apparaissent-ils comme exhausteurs de goût sur les étiquettes ?",
+      "answer": "Ce sont des substances qui renforcent la saveur umami. E627 est le guanylate. E631 est l'inosinate. E635 est un mélange des deux. Leur effet devient plus fort avec le glutamate. C'est pourquoi ils sont souvent utilisés ensemble."
+    },
+    {
+      "question": "Pourquoi l'inosinate et le guanylate sont-ils presque toujours associés au glutamate ?",
+      "answer": "Ensemble, ils renforcent beaucoup plus la saveur umami que séparément. Ainsi, combinés, une quantité plus faible de chacun donne le même effet."
+    }
+  ],
+  "steviol_glycosides": [
+    {
+      "question": "Un produit est vendu comme « stévia ». Pourquoi peut-il aussi contenir du lactose, des arômes et d'autres ingrédients ?",
+      "answer": "« Stévia » peut être le nom commercial d'un mélange. Ce n'est pas toujours un seul ingrédient sur l'étiquette. Les glycosides donnent le goût sucré. Il faut vérifier le reste dans la liste des ingrédients. Tous ces produits n'ont pas la même formule."
+    },
+    {
+      "question": "Les glycosides de stéviol ont une dose journalière admissible. Mais l'OMS déconseille les édulcorants pour contrôler le poids. Comment ces deux informations vont-elles ensemble ?",
+      "answer": "La limite examine la quantité d'édulcorant consommée. Le conseil sur le poids pose une question différente. Il demande si son utilisation aide à long terme. Ce sont des critères différents. Les usages autorisés ne prouvent pas son efficacité pour contrôler le poids."
+    }
+  ],
+  "aluminium_additives": [
+    {
+      "question": "Pourquoi le risque lié à l'aluminium tient-il compte de l'apport provenant de différents additifs et aliments ?",
+      "answer": "L'aluminium absorbé par le corps le quitte lentement. Il peut venir de plusieurs additifs et aliments. La limite concerne l'apport hebdomadaire total. Vous ne pouvez pas le calculer à partir d'une seule liste des ingrédients."
+    },
+    {
+      "question": "L'étiquette n'indique pas « aluminium ». Comment l'aliment peut-il quand même en contenir ?",
+      "answer": "Les additifs contenant de l'aluminium apparaissent sur l'étiquette sous leur nom ou leur numéro E. Par exemple le sulfate d'aluminium et de sodium, les silicates et E541. Ces noms ne placent pas toujours le mot « aluminium » en premier. L'étiquette les nomme. Mais elle ne montre pas quelle quantité d'aluminium ils ajoutent."
+    }
+  ],
+  "fat-accumulation": [
+    {
+      "question": "Tous les composés liposolubles s'accumulent-ils dans le corps ?",
+      "answer": "Ils s'accumulent lorsqu'ils entrent plus vite qu'ils ne sortent. Cela arrive avec des polluants persistants comme les dioxines et les PCB. Le seul fait d'être liposoluble ne prouve pas qu'un composé s'accumule."
+    },
+    {
+      "question": "Avoir plus de graisse corporelle signifie-t-il plus de risque ?",
+      "answer": "Le risque dépend de trois choses : le composé, la quantité consommée par une personne et la quantité qui s'est accumulée. Avoir plus de graisse corporelle ne prouve pas à lui seul un risque plus élevé. Une étiquette ne peut pas mesurer la quantité accumulée."
+    },
+    {
+      "question": "Ces composés sortent-ils pendant une perte de poids ou une grossesse ?",
+      "answer": "Les composés persistants peuvent rester dans la graisse corporelle pendant des années. Ce fait ne permet pas de supposer une libération concentrée. Cela s'applique à la perte de poids ou à la grossesse. Il ne permet pas non plus de prédire quand cela se produit. Ni en quelle quantité pour une personne."
+    }
+  ],
+  "evidence": [
+    {
+      "question": "Que signifie une Couche de preuves dans BOTIA ?",
+      "answer": "BOTIA n'utilise ni opinions ni tendances. Tout ce qu'il signale dans ces modules vient de recommandations publiées ou d'avis scientifiques. Les sources sont l'OMS, l'EFSA, la FDA, le CIRC ou le Codex Alimentarius. Parfois, les preuves sont encore à l'étude ou contestées. BOTIA le dit alors. L'incertitude fait partie de l'information."
+    },
+    {
+      "question": "Pourquoi les preuves restent-elles importantes si un ingrédient est autorisé ?",
+      "answer": "Une étiquette alimentaire est avant tout un document juridique. Elle n'est pas écrite pour vous expliquer les choses. Un ingrédient peut être autorisé et indiqué correctement. Il peut quand même avoir des effets sur la santé qui sont documentés. Ces effets ne figurent pas sur l'emballage. BOTIA relie ce que dit l'étiquette à ce que dit la science."
+    },
+    {
+      "question": "Que peut dire BOTIA à partir d'une étiquette et que ne peut-il pas dire ?",
+      "answer": "BOTIA montre qu'un ingrédient est présent. Il explique ce que disent les preuves. Il dit clairement ce que l'étiquette seule ne peut pas vous dire."
+    }
+  ],
+  "help": [
+    {
+      "question": "Pourquoi BOTIA commence-t-il par la liste des ingrédients plutôt que par le code-barres ?",
+      "answer": "Parce qu'un code-barres identifie un produit mais n'explique pas sa formulation. BOTIA commence par la liste réelle des ingrédients, car elle montre ce que le fabricant déclare que l'aliment contient."
+    },
+    {
+      "question": "Pourquoi BOTIA ne donne-t-il pas de score ni de verdict ?",
+      "answer": "Parce qu'un score unique mélangerait différentes questions et masquerait ce qui ne peut pas être connu à partir de l'étiquette. BOTIA sépare ce qui est déclaré, ce qui peut être identifié, ce qui est incertain et les preuves qui l'étayent."
+    },
+    {
+      "question": "Pourquoi la même étiquette soulève-t-elle des questions différentes selon qui la lit ?",
+      "answer": "Parce que la même liste peut avoir de l'importance pour des raisons nutritionnelles, religieuses ou éthiques, ou en raison de l'origine animale, de la grossesse ou de l'exposition. BOTIA garde ces questions séparées plutôt que de les réduire à une seule réponse."
+    }
+  ],
+  "ingredient_index": [
+    {
+      "question": "Pourquoi BOTIA commence-t-il par la liste des ingrédients plutôt que par le code-barres ?",
+      "answer": "Parce qu'un code-barres identifie un produit mais n'explique pas sa formulation. BOTIA commence par la liste réelle des ingrédients, car elle montre ce que le fabricant déclare que l'aliment contient."
+    },
+    {
+      "question": "Pourquoi BOTIA ne donne-t-il pas de score ni de verdict ?",
+      "answer": "Parce qu'un score unique mélangerait différentes questions et masquerait ce qui ne peut pas être connu à partir de l'étiquette. BOTIA sépare ce qui est déclaré, ce qui peut être identifié, ce qui est incertain et les preuves qui l'étayent."
+    },
+    {
+      "question": "Pourquoi la même étiquette soulève-t-elle des questions différentes selon qui la lit ?",
+      "answer": "Parce que la même liste peut avoir de l'importance pour des raisons nutritionnelles, religieuses ou éthiques, ou en raison de l'origine animale, de la grossesse ou de l'exposition. BOTIA garde ces questions séparées plutôt que de les réduire à une seule réponse."
+    }
+  ]
+}

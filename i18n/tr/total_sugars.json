@@ -1,0 +1,40 @@
+{
+  "name": "Toplam şeker",
+  "e_code": "",
+  "module_icon": "Sugar.png",
+  "aliases": "şekerler",
+  "what_is_title": "Nedir",
+  "what_is": "Toplam şekerler, bir gıdadaki tüm şekerlerin toplamı demektir. İçeriklerde doğal olarak bulunan şekerleri içerir. Gıda üretilirken eklenen şekerleri de içerir.",
+  "why_botia_title": "BOTIA neden işaretler",
+  "why_botia": "Bu sayı, bu şekerlerin nereden geldiğini göstermez. BOTIA etiketteki toplamı üç şeyden ayrı tutar. Biri eklenmiş şekerlerdir. Diğeri serbest şekerlerdir. Üçüncüsü şeker katabilecek içeriklerdir.",
+  "can_title": "BOTIA YAPABİLİR",
+  "can_1": "Beslenme tablosunda yazan toplam şeker değerini okumak. Birimini ve hesaplama temelini korumak.",
+  "can_2": "Toplam şekerleri eklenmiş şekerlerden ayrı tutmak. Etiketteki diğer şeker değerleri için de aynısını yapmak.",
+  "can_3": "Etiketteki değeri iki şeyle ilişkilendirmek. Biri geçerli kurallarla ilgili bilgidir. Diğeri belgelenmiş bilimsel bulgulardır.",
+  "cannot_title": "BOTIA YAPAMAZ",
+  "cannot_1": "Gıda yapılırken ne kadar şeker eklendiğini söylemek. Etiket bunu ayrı olarak söylemelidir.",
+  "cannot_2": "Toplam şeker değerinden serbest şekerleri hesaplamak.",
+  "cannot_3": "Her içerikten ne kadar şeker geldiğini söylemek.",
+  "cannot_4": "Eksik bir toplam şeker değerini sıfır kabul etmek.",
+  "sources_title": "Kaynaklar",
+  "back-button": "← Geri",
+  "title": "Toplam şeker",
+  "description": "Toplam şeker, bir gıdada bulunan şekerlerin birleşik miktarıdır; içeriklerde doğal olarak bulunan şekerler ve işleme sırasında eklenen şekerler dahil.",
+  "layers": [
+    "sugar"
+  ],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "WHO — Guideline: Sugars intake for adults and children (2015)",
+      "url": "https://www.who.int/publications/i/item/9789241549028"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    line-height: 1.55;
+    color: var(--botia-text);
+    background:
+        radial-gradient(circle at top, rgba(112, 18, 27, 0.42), transparent 36%),
+        linear-gradient(135deg, var(--botia-bg-2) 0%, var(--botia-surface-2) 48%, var(--botia-bg) 100%);
+    min-height: 100vh;
+    padding: 14px;
+}
+
+.botia-container {
+    max-width: 780px;
+    margin: 0 auto;
+    background: rgba(var(--botia-surface-rgb), 0.96);
+    border: 1px solid rgba(190, 122, 72, 0.42);
+    border-radius: 22px;
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.48);
+    overflow: hidden;
+}
+
+header {
+    background:
+        linear-gradient(135deg, rgba(92, 12, 24, 0.98), rgba(40, 10, 12, 0.98));
+    color: var(--botia-text-strong);
+    padding: 30px 22px;
+    text-align: center;
+    border-bottom: 1px solid rgba(214, 145, 87, 0.38);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* BOTIA Icon - controlled here, not inline HTML */
+.botia-icon {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    margin-bottom: 16px;
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.28));
+    animation: float 3s ease-in-out 1;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+header h1 {
+    font-size: 1.6875rem;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    color: var(--botia-text-soft);
+    letter-spacing: 0.01em;
+    font-weight: 700;
+}
+
+header .subtitle {
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--botia-text-muted);
+    opacity: 0.95;
+}
+
+/* Header trigger - ingredientes en el header */
+.botia-header-trigger {
+    font-size: 1.05rem;
+    color: var(--botia-text-muted);
+    margin-top: 6px;
+    opacity: 0.9;
+}
+
+main {
+    padding: 22px;
+}
+
+section {
+    margin-bottom: 18px;
+    padding: 17px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(190, 122, 72, 0.20);
+}
+
+section h2 {
+    font-size: 1.125rem;
+    line-height: 1.35;
+    color: var(--botia-accent);
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(230, 160, 107, 0.32);
+    padding-bottom: 8px;
+    font-weight: 700;
+}
+
+section p {
+    margin-bottom: 10px;
+    color: var(--botia-text);
+    line-height: 1.65;
+}
+
+section ul,
+section ol {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+section li {
+    margin-bottom: 8px;
+    color: var(--botia-text);
+    line-height: 1.55;
+}
+
+strong {
+    color: var(--botia-text-soft);
+}
+
+/* Lista de ingredientes con enlaces "Más información sobre X" */
+.botia-trigger-list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0 0;
+}
+
+.botia-trigger-list li {
+    margin-bottom: 6px;
+}
+
+.botia-trigger-list a {
+    color: var(--botia-text-soft);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.botia-trigger-list a:hover {
+    color: #ffffff;
+}
+
+.botia-note {
+    background:
+        linear-gradient(135deg, rgba(104, 13, 28, 0.96), rgba(74, 12, 18, 0.96));
+    border: 1px solid rgba(230, 160, 107, 0.58);
+    padding: 18px;
+    border-radius: 18px;
+    margin-top: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
+}
+
+.botia-note h3 {
+    color: var(--botia-text-soft);
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.botia-note p {
+    color: var(--botia-text-strong);
+    font-size: 1rem;
+    line-height: 1.62;
+}
+
+.botia-note a {
+    color: var(--botia-text-soft);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.botia-note a:hover {
+    color: #ffffff;
+}
+
+.botia-disclaimer {
+    font-size: 0.85rem;
+    color: var(--botia-text-muted, #c0a08c);
+    opacity: 1;
+    margin-top: 12px;
+    padding-top: 10px;
+    line-height: 1.5;
+    font-style: italic;
+    border-top: 1px solid rgba(190, 122, 72, 0.20);
+}
+
+footer {
+    background: rgba(var(--botia-bg-rgb), 0.9);
+    padding: 18px;
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--botia-text-muted);
+    border-top: 1px solid rgba(190, 122, 72, 0.24);
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .botia-container {
+        border-radius: 18px;
+    }
+
+    header {
+        padding: 26px 18px;
+    }
+
+    header h1 {
+        font-size: 1.4375rem;
+    }
+
+    header .subtitle {
+        font-size: 0.8125rem;
+    }
+
+    .botia-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 14px;
+    }
+
+    .botia-header-trigger {
+        font-size: 0.95rem;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 16px;
+    }
+
+    section h2 {
+        font-size: 1rem;
+    }
+
+    section p,
+    section li {
+        font-size: 0.96rem;
+    }
+
+    .botia-note {
+        padding: 16px;
+        border-radius: 16px;
+    }
+}
+
+/* Respect reduced motion when this template is reused without menu.css. */
+@media (prefers-reduced-motion: reduce) {
+    .botia-icon { animation: none !important; }
+}

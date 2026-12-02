@@ -1,0 +1,61 @@
+{
+  "eyebrow": "Identifică produsul",
+  "title": "Trasabilitatea produsului",
+  "lead": "Codul de bare identifică un produs. Sursele decid ce se poate verifica în mod real despre el.",
+  "identity_title": "Identificator de produs",
+  "product_label": "Produs",
+  "brand_label": "Marcă",
+  "market_label": "Piața de referință",
+  "gtin14_label": "Cod GTIN-14 (formă standard)",
+  "overall_label": "Stare generală de trasabilitate",
+  "records_title": "Informații verificate",
+  "empty_state": "Nu au fost trimise date de trasabilitate către această vizualizare.",
+  "consulted_title": "Surse consultate",
+  "warnings_title": "Note",
+  "principle": "Informațiile lipsă nu reprezintă un rezultat negativ. BOTIA arată doar ce confirmă sursa. Și doar pentru subiectul și domeniul exact menționate.",
+  "disclaimer": "Un cod de bare identifică produsul. Sursele verifică faptele. BOTIA nu completează informațiile care lipsesc.",
+  "runtime": {
+    "status": {
+      "VERIFIED_PRODUCT": "Verificat pentru acest produs",
+      "VERIFIED_SCOPE": "Verificat pentru un domeniu limitat",
+      "REGULATORY_CONTEXT": "Context juridic găsit",
+      "SELF_DECLARED": "Declarație a companiei găsită",
+      "SOURCE_CLASSIFICATION": "Clasificare a sursei găsită",
+      "CONFLICT": "Sursele nu sunt de acord",
+      "NOT_VERIFIED": "Neverificat în sursele consultate"
+    },
+    "symbol": {
+      "VERIFIED_PRODUCT": "✓",
+      "VERIFIED_SCOPE": "◎",
+      "REGULATORY_CONTEXT": "R",
+      "SELF_DECLARED": "D",
+      "SOURCE_CLASSIFICATION": "S",
+      "CONFLICT": "↔",
+      "NOT_VERIFIED": "?"
+    },
+    "domain": {
+      "identity": "Identitatea produsului",
+      "halal": "Trasabilitate halal",
+      "animal": "Trasabilitate animală / cruelty-free",
+      "market": "Context de piață / registru",
+      "packaging": "Trasabilitatea ambalajului",
+      "other": "Alte informații verificate"
+    },
+    "field_subject": "Subiect",
+    "field_scope": "Domeniu",
+    "field_market": "Piață",
+    "field_date": "Dată",
+    "field_source": "Sursă",
+    "field_authority": "Autoritate",
+    "field_certificate": "Certificat / înregistrare",
+    "field_validity": "Valabilitate",
+    "open_source": "Deschide sursa →",
+    "scope_warning": "Aceste dovezi se aplică doar domeniului afișat. BOTIA nu le aplică altui produs, brand, companie-mamă, piețe sau fabrici.",
+    "not_verified_note": "Acest rezultat nu înseamnă nimic negativ.",
+    "service_state": {
+      "SOURCE_UNAVAILABLE": "Sursa nu a putut fi consultată. Aceasta nu înseamnă că nu există dovezi.",
+      "INVALID_GTIN": "Codul nu este un GTIN valid. Prin urmare, nu a putut fi consultată nicio sursă."
+    },
+    "contract_error": "Acest element nu este afișat ca verificat. Au lipsit unele date de trasabilitate necesare."
+  }
+}

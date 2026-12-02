@@ -1,0 +1,46 @@
+{
+  "name": "Energia",
+  "e_code": "",
+  "module_icon": "energy.png",
+  "aliases": "quilojoules, quilocalorias, Calorias",
+  "what_is_title": "O que é",
+  "what_is": "A energia é a quantidade de energia que um alimento fornece. As declarações nutricionais costumam indicá-la em quilojoules, quilocalorias ou ambos.",
+  "why_botia_title": "Porque é que a BOTIA o sinaliza",
+  "why_botia": "O valor energético indica a quantidade total no rótulo. Não diz como essa energia está dividida. A energia pode vir de gordura, hidratos de carbono, proteína ou outras partes que fornecem energia. A BOTIA mantém o valor do rótulo separado de duas coisas. Uma são as regras oficiais usadas para calcular a energia. A outra são as provas usadas para interpretar o valor.",
+  "can_title": "A BOTIA PODE",
+  "can_1": "Ler o valor energético escrito na declaração nutricional. Manter a sua unidade e base (a quantidade a que se refere, como 100 g ou uma dose).",
+  "can_2": "Manter quilojoules e quilocalorias separados quando o rótulo apresenta ambos.",
+  "can_3": "Ligar o valor do rótulo à informação oficial aplicável. Ligá-lo também às provas documentadas, quando forem relevantes.",
+  "cannot_title": "A BOTIA NÃO PODE",
+  "cannot_1": "Calcular todos os nutrientes de um alimento. O valor energético, por si só, não os mostra.",
+  "cannot_2": "Dizer quanta energia uma pessoa precisa. A declaração nutricional não mostra isso.",
+  "cannot_3": "Considerar que a energia é zero quando o rótulo não indica um valor.",
+  "sources_title": "Fontes",
+  "back-button": "← Voltar",
+  "title": "Energia",
+  "description": "A energia é a quantidade de energia que um alimento fornece. Os rótulos nutricionais expressam-na habitualmente em quilojoules, quilocalorias ou ambas.",
+  "layers": [],
+  "sources": [
+    {
+      "label": "European Union — Regulation (EU) No 1169/2011 (consolidated 1 April 2025)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng"
+    },
+    {
+      "label": "US eCFR — 21 CFR 101.9 Nutrition labeling of food",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9"
+    },
+    {
+      "label": "Health Canada — Nutrition Labelling: Table of Daily Values",
+      "url": "https://www.canada.ca/en/health-canada/services/technical-documents-labelling-requirements/table-daily-values/nutrition-labelling.html"
+    },
+    {
+      "label": "China NHC — GB 28050-2025 nutrition labelling",
+      "url": "https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml"
+    }
+  ],
+  "robot_answers": [
+    "Porque a energia é calculada a partir de vários componentes segundo regras de cálculo e arredondamento específicas de cada mercado. O valor dos hidratos de carbono, por si só, não basta para reconstruir exatamente as calorias do rótulo.",
+    "Porque os sistemas de rotulagem frontal e os seus limiares variam de país para país. O mesmo valor pode provocar um aviso num mercado e não noutro.",
+    "Porque «0» pode ser um valor arredondado, não uma ausência completa de energia. Uma pequena quantidade por porção pode ficar abaixo do limiar que o sistema de rotulagem exige declarar."
+  ]
+}

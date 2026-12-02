@@ -1,0 +1,42 @@
+{
+  "name": "Carmine",
+  "e_code": "E120",
+  "aliases": "E120, INS 120, carmine, cochineal, carmines, cochineal extract, carminic acid, carmín, ácido carmínico, cochinilla, rouge de cochenille",
+  "module_icon": "botia_jar_512.png",
+  "layers": [
+    "animal",
+    "muslim",
+    "enumbers"
+  ],
+  "what_is": "Carmine (E120 / INS 120) is a red food colour made from cochineal insects. It is an animal-derived colour, not a synthetic red dye.",
+  "why_botia": "Carmine is made from the cochineal insect and contains animal proteins that can trigger allergic reactions in sensitised people. Because of its origin, BOTIA flags it for people choosing vegan or halal food: OIC/SMIIC 24:2020, the food-additive standard BOTIA follows, classifies carmine E120 as non-halal because it is insect-derived. JECFA set an acceptable daily intake of 0–5 mg/kg body weight and separately records the allergy concern.",
+  "can_1": "Detect E120, INS 120, carmine, cochineal, carminic acid and its other declared names in the ingredient list.",
+  "can_2": "Explain its insect origin, JECFA's allergy evidence and the non-halal classification for E120 in OIC/SMIIC 24:2020.",
+  "cannot_1": "Determine how much carmine or allergenic insect protein is present in a product from the ingredient list.",
+  "cannot_2": "Decide whether a person should regard a food as halal or permitted; BOTIA reports the classification in the technical standard it follows.",
+  "sources": [
+    {
+      "label": "JECFA — Cochineal Carmine, INS 120",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1508"
+    },
+    {
+      "label": "JECFA — Cochineal extract, carmine and carminic acid: allergenicity review",
+      "url": "https://www.inchem.org/documents/jecfa/jecmono/v46je03.htm"
+    },
+    {
+      "label": "OIC/SMIIC 24:2020 — General Requirements for Food Additives and Other Added Chemicals to Halal Food",
+      "url": "https://smiic.org/en/project/60"
+    },
+    {
+      "label": "SMIIC — WHS 2020 proceedings: E120 carmine and insect-origin food additives",
+      "url": "https://smiic.org/file/2020_WHS_Book.pdf"
+    }
+  ],
+  "title": "Carmine",
+  "description": "Carmine is made from cochineal insects, can retain allergenic insect proteins and is classified as non-halal by OIC/SMIIC 24:2020.",
+  "halal_context_text": "What is haram?",
+  "robot_answers": [
+    "If the label declares E120, it declares a colouring derived from insects, which contradicts the vegan claim. BOTIA can highlight the contradiction but cannot tell from the label how it arose.",
+    "Food authorisation, allergy and halal criteria answer different questions. Carmine can retain allergenic proteins from the insect, and the halal standard BOTIA follows classifies it as non-halal, even though it has authorised food uses."
+  ]
+}

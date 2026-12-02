@@ -1,0 +1,61 @@
+{
+  "eyebrow": "Het product herkennen",
+  "title": "Producttraceerbaarheid",
+  "lead": "De streepjescode identificeert een product. De bronnen bepalen wat er echt over kan worden gecontroleerd.",
+  "identity_title": "Productidentificatie",
+  "product_label": "Product",
+  "brand_label": "Merk",
+  "market_label": "Referentiemarkt",
+  "gtin14_label": "GTIN-14-code (standaardvorm)",
+  "overall_label": "Algemene traceerbaarheidsstatus",
+  "records_title": "Geverifieerde informatie",
+  "empty_state": "Er zijn geen traceerbaarheidsgegevens naar deze weergave gestuurd.",
+  "consulted_title": "Geraadpleegde bronnen",
+  "warnings_title": "Opmerkingen",
+  "principle": "Ontbrekende informatie is geen negatief resultaat. BOTIA toont alleen wat de bron bevestigt. En alleen voor het precies genoemde onderwerp en toepassingsgebied.",
+  "disclaimer": "Een streepjescode identificeert het product. Bronnen controleren de feiten. BOTIA vult ontbrekende informatie niet in.",
+  "runtime": {
+    "status": {
+      "VERIFIED_PRODUCT": "Geverifieerd voor dit product",
+      "VERIFIED_SCOPE": "Geverifieerd voor een beperkt toepassingsgebied",
+      "REGULATORY_CONTEXT": "Wettelijke context gevonden",
+      "SELF_DECLARED": "Verklaring van het bedrijf gevonden",
+      "SOURCE_CLASSIFICATION": "Classificatie van de bron gevonden",
+      "CONFLICT": "Bronnen spreken elkaar tegen",
+      "NOT_VERIFIED": "Niet geverifieerd in de geraadpleegde bronnen"
+    },
+    "symbol": {
+      "VERIFIED_PRODUCT": "✓",
+      "VERIFIED_SCOPE": "◎",
+      "REGULATORY_CONTEXT": "R",
+      "SELF_DECLARED": "D",
+      "SOURCE_CLASSIFICATION": "S",
+      "CONFLICT": "↔",
+      "NOT_VERIFIED": "?"
+    },
+    "domain": {
+      "identity": "Productidentiteit",
+      "halal": "Halal-traceerbaarheid",
+      "animal": "Dieren- / cruelty-free-traceerbaarheid",
+      "market": "Markt- / registercontext",
+      "packaging": "Verpakkingstraceerbaarheid",
+      "other": "Andere geverifieerde informatie"
+    },
+    "field_subject": "Onderwerp",
+    "field_scope": "Bereik",
+    "field_market": "Markt",
+    "field_date": "Datum",
+    "field_source": "Bron",
+    "field_authority": "Autoriteit",
+    "field_certificate": "Certificaat / registratie",
+    "field_validity": "Geldigheid",
+    "open_source": "Bron openen →",
+    "scope_warning": "Dit bewijs geldt alleen voor het getoonde toepassingsgebied. BOTIA past het niet toe op een ander product, merk, moederbedrijf, een andere markt of fabriek.",
+    "not_verified_note": "Dit resultaat betekent niets negatiefs.",
+    "service_state": {
+      "SOURCE_UNAVAILABLE": "De bron kon niet worden geraadpleegd. Dat betekent niet dat er geen bewijs bestaat.",
+      "INVALID_GTIN": "De code is geen geldige GTIN. Daarom kon geen bron worden geraadpleegd."
+    },
+    "contract_error": "Dit item wordt niet als geverifieerd getoond. Sommige verplichte traceerbaarheidsgegevens ontbraken."
+  }
+}
