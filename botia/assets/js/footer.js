@@ -6,10 +6,6 @@
   if (window[RUNTIME_KEY]?.bootstrapped) return;
   window[RUNTIME_KEY] = { bootstrapped: true };
 
-  const SUPPORTED_LANGUAGES = new Set([
-    "en", "es", "ar", "de", "fr", "nl", "it", "pt",
-    "pl", "ro", "ru", "tr", "zh", "id"
-  ]);
 
   const COMPANY = {
     name: "ServiceHub",
@@ -21,24 +17,7 @@
     year: "2026"
   };
 
-  const normaliseLanguage = value => {
-    const language = String(value || "").toLowerCase().split("-")[0];
-    return SUPPORTED_LANGUAGES.has(language) ? language : "en";
-  };
-
-  const currentLanguage = () => {
-    const queryLanguage = new URLSearchParams(window.location.search).get("lang");
-    if (queryLanguage) return normaliseLanguage(queryLanguage);
-
-    try {
-      const storedLanguage = localStorage.getItem("botia-lang");
-      if (storedLanguage) return normaliseLanguage(storedLanguage);
-    } catch (_) {
-      // localStorage can be unavailable in some WebViews.
-    }
-
-    return normaliseLanguage(document.documentElement.lang || navigator.language);
-  };
+  const currentLanguage = () => BotiaRoutes.language;
 
   const loadLabels = language => {
     const fetchLanguage = lang => fetch(`/i18n/${lang}/landing.json`)
@@ -53,11 +32,7 @@
 
   const t = (labels, key, fallback) => labels[key] || fallback;
 
-  const preserveLanguage = (path, language) => {
-    const url = new URL(path, window.location.origin);
-    url.searchParams.set("lang", language);
-    return `${url.pathname}${url.search}${url.hash}`;
-  };
+  const preserveLanguage = BotiaRoutes.href;
 
   const buildFooter = (labels, language) => {
     const footer = document.createElement("footer");

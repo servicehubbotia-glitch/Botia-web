@@ -77,9 +77,7 @@
   };
 
   const params = new URLSearchParams(location.search);
-  const lang = String(params.get("lang") || document.documentElement.lang || "en")
-    .trim()
-    .toLowerCase();
+  const lang = BotiaRoutes.language;
 
   let text = structuredClone ? structuredClone(DEFAULT_TEXT) : JSON.parse(JSON.stringify(DEFAULT_TEXT));
 

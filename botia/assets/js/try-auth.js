@@ -13,17 +13,7 @@
   let googleToken = "";
   let uid = "";
 
-  function lang() {
-    const q = new URLSearchParams(location.search).get("lang");
-    if (q) return q.toLowerCase().split("-")[0];
-
-    try {
-      const saved = localStorage.getItem("botia-lang");
-      if (saved) return saved;
-    } catch (_) {}
-
-    return (navigator.language || "en").toLowerCase().split("-")[0];
-  }
+  const lang = () => BotiaRoutes.language;
 
   function text() {
     if (lang() === "es") {
@@ -171,7 +161,7 @@
         // If the user has reached the free limit, redirect to subscription page
         if (data.reason === "free_limit_reached" || (data.es_premium === false && Number(data.contador_fotos || 0) >= 5)) {
           window.location.href =
-            `/subscription.html?lang=${encodeURIComponent(lang())}`;
+            BotiaRoutes.href("/subscription.html");
           return {
             allowed: false,
             uid: uid,

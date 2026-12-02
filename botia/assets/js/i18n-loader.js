@@ -239,21 +239,7 @@
     location.pathname.split("/").pop().replace(/\.html$/i, "") ||
     "landing";
 
-  const language = () => {
-    const query = new URLSearchParams(location.search).get("lang");
-    if (query) return normalise(query);
-    // The URL without ?lang= is the English x-default URL in the sitemap.
-    // Its content must not vary with browser or previously stored language.
-    return "en";
-  };
-
-  window.cambiarIdioma = lang => {
-    lang = normalise(lang);
-    storeLanguage(lang);
-    const url = new URL(location.href);
-    url.searchParams.set("lang", lang);
-    location.href = url.toString();
-  };
+  const language = () => BotiaRoutes.language;
 
   const setText = (id, value, html = false) => {
     const el = document.getElementById(id);
@@ -332,21 +318,11 @@
       document.querySelector('meta[property="og:title"]')?.setAttribute("content", pageTitle);
       document.querySelector('meta[name="twitter:title"]')?.setAttribute("content", pageTitle);
     }
-    const description = data.description || data.what_is;
+    const description = data.description || data.what_is || data.lead;
     if (description) {
       document.querySelector('meta[name="description"]')?.setAttribute("content", description);
       document.querySelector('meta[property="og:description"]')?.setAttribute("content", description);
       document.querySelector('meta[name="twitter:description"]')?.setAttribute("content", description);
-    }
-    const langParam = new URLSearchParams(location.search).get("lang");
-    if (langParam && LANGS.includes(normalise(langParam))) {
-      const canonicalPath = location.pathname.replace(/\/index\.html$/, "/");
-      const localised = new URL(canonicalPath, location.origin);
-      localised.searchParams.set("lang", normalise(langParam));
-      const localisedUrl = localised.toString();
-      const canonicalLink = document.querySelector('link[rel="canonical"]');
-      if (canonicalLink) canonicalLink.setAttribute("href", localisedUrl);
-      document.querySelector('meta[property="og:url"]')?.setAttribute("content", localisedUrl);
     }
     // Keep existing WebPage structured data in sync with the rendered variant.
     document.querySelectorAll('script[type="application/ld+json"]').forEach(script => {
@@ -384,7 +360,7 @@
   };
 
   const ensureIngredientIcon = data => {
-    if (!location.pathname.startsWith("/ingredients/") || location.pathname.endsWith("/ingredients/index.html")) return;
+    if (!BotiaRoutes.basePath(location.pathname).startsWith("/ingredients/") || location.pathname.endsWith("/ingredients/index.html")) return;
 
     const iconName = chooseIngredientIcon(data);
     if (!iconName) return;
@@ -420,7 +396,7 @@
           layer;
         if (route) {
           const href = new URL(route, location.origin);
-          href.searchParams.set("lang", lang);
+          href.href = BotiaRoutes.href(href, lang);
           badge.href = href.toString();
           badge.setAttribute("aria-label", `${layer}: BOTIA`);
         }
@@ -479,7 +455,7 @@
       const main = document.createElement("a");
       main.className = "ingredient-card-main";
       const ingredientHref = new URL(`/ingredients/${item.slug}.html`, location.origin);
-      ingredientHref.searchParams.set("lang", lang);
+      ingredientHref.href = BotiaRoutes.href(ingredientHref, lang);
       main.href = ingredientHref.toString();
       main.setAttribute("aria-label", [item.name, item.e_code].filter(Boolean).join(" — "));
 
@@ -515,7 +491,7 @@
             layer;
           if (route) {
             const layerHref = new URL(route, location.origin);
-            layerHref.searchParams.set("lang", lang);
+            layerHref.href = BotiaRoutes.href(layerHref, lang);
             badge.href = layerHref.toString();
             badge.setAttribute("aria-label", `${layer}: BOTIA`);
           }
@@ -581,9 +557,10 @@
       if (!raw || raw.startsWith('#') || raw.startsWith('mailto:') || raw.startsWith('tel:')) return;
       let url;
       try { url = new URL(raw, location.href); } catch (_) { return; }
-      if (url.origin !== location.origin) return;
-      url.searchParams.set('lang', lang);
-      anchor.href = url.toString();
+      if (anchor.closest("noscript, [data-botia-languages]")) return;
+      if (url.origin === location.origin && (url.pathname.endsWith(".html") || url.pathname.endsWith("/"))) {
+        anchor.href = BotiaRoutes.href(url, lang);
+      }
     });
   };
 
@@ -1058,10 +1035,7 @@
       slug
     );
 
-    href.searchParams.set(
-      "lang",
-      lang
-    );
+    href.href = BotiaRoutes.href(href, lang);
 
     if (isNutritionProfile) {
       href.searchParams.set(
@@ -1150,7 +1124,7 @@
       const fallbackLabel = displayTriggerName(item);
       const link = document.createElement("a");
       link.className = "botia-trigger-link";
-      link.href = `/ingredients/${slug}.html?lang=${encodeURIComponent(lang)}`;
+      link.href = BotiaRoutes.href(`/ingredients/${slug}.html`, lang);
       link.textContent = fallbackLabel;
       link.setAttribute("aria-label", `${ui.more_info} ${fallbackLabel}`);
       wrapper.appendChild(link);
@@ -1202,7 +1176,7 @@
       const fallbackLabel = displayTriggerName(item);
 
       const a = document.createElement("a");
-      a.href = `/ingredients/${slug}.html?lang=${encodeURIComponent(lang)}`;
+      a.href = BotiaRoutes.href(`/ingredients/${slug}.html`, lang);
       a.textContent = fallbackLabel;
       container.appendChild(a);
 
@@ -1231,7 +1205,7 @@
   const loadModule = async (module, requested) => {
     requested = normalise(requested);
     storeLanguage(requested);
-    document.documentElement.lang = requested;
+    if (!BotiaRoutes.published) document.documentElement.lang = requested;
     document.documentElement.dir = RTL.has(requested) ? "rtl" : "ltr";
     document.body.dir = RTL.has(requested) ? "rtl" : "ltr";
     const select = document.getElementById("lang-select");
@@ -1270,7 +1244,7 @@
 
     document.documentElement.dataset.botiaTranslation = loaded;
     if (loaded !== requested) {
-      document.documentElement.lang = loaded;
+      if (!BotiaRoutes.published) document.documentElement.lang = loaded;
       document.documentElement.dir = RTL.has(loaded) ? "rtl" : "ltr";
       document.body.dir = RTL.has(loaded) ? "rtl" : "ltr";
       applyWebViewLabels(loaded);
@@ -1279,7 +1253,7 @@
       renderIngredientLinks(loaded);
     }
 
-    applyMeta(data);
+    if (!BotiaRoutes.published || BotiaRoutes.queryPanel) applyMeta(data);
     applyObject(data);
     applyCollections(data, loaded);
     renderIngredientIndex(data, loaded);
@@ -1289,7 +1263,7 @@
   };
 
   const applyMainPageLayout = () => {
-    if (!location.pathname.startsWith("/pages/")) return;
+    if (!BotiaRoutes.basePath(location.pathname).startsWith("/pages/")) return;
 
     // Las 11 landings informativas conservan su icono temático.
     if (document.body.classList.contains("botia-info-page")) return;

@@ -5,16 +5,7 @@
   "use strict";
 
   const params = new URLSearchParams(location.search);
-  const storedLang = (() => {
-    try { return localStorage.getItem("botia-lang") || ""; } catch (_) { return ""; }
-  })();
-  const lang = String(
-    params.get("lang") ||
-    storedLang ||
-    document.documentElement.lang ||
-    navigator.language ||
-    "en"
-  ).trim().toLowerCase().split("-", 1)[0];
+  const lang = BotiaRoutes.language;
 
   const el = id => document.getElementById(id);
 
@@ -471,7 +462,7 @@
     if (!slug) return "";
 
     const url = new URL(`/ingredients/${slug}.html`, location.origin);
-    url.searchParams.set("lang", lang);
+    url.href = BotiaRoutes.href(url, lang);
     return url.toString();
   };
 

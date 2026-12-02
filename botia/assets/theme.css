@@ -159,3 +159,57 @@ input::placeholder, textarea::placeholder { color: var(--botia-text-subtle); opa
 @media (forced-colors: active) {
   :root { --botia-focus: CanvasText; --botia-border-control: CanvasText; }
 }
+
+.botia-app-invite, .botia-language-links {
+  box-sizing: border-box;
+  width: min(94%, 68rem);
+  margin: 1.5rem auto;
+  padding-block: 1rem;
+  border-block-start: 1px solid var(--botia-border);
+  color: var(--botia-text-muted);
+  font-size: .96rem;
+  line-height: 1.65;
+}
+html[data-botia-in-app] .botia-app-invite,
+html[data-botia-in-app] #android_cta {
+  display: none;
+}
+html[data-botia-in-app] .store-card-exact:has(#android_cta) {
+  display: none;
+}
+.botia-app-invite a, .botia-language-links a {
+  color: var(--botia-accent);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.botia-language-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+
+.botia-ios-install {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  width: min(94%, 68rem);
+  margin: 1rem auto;
+  padding: .35rem 1rem;
+  border: 1px solid var(--botia-border);
+  border-radius: .65rem;
+  background: var(--botia-surface);
+  color: var(--botia-text);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+.botia-ios-install[hidden], html[data-botia-in-app] .botia-ios-install { display: none; }
+.botia-ios-install button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: .4rem;
+  background: transparent;
+  color: var(--botia-accent);
+  border: 0;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.botia-ios-install button:focus-visible { outline: 2px solid var(--botia-focus); }

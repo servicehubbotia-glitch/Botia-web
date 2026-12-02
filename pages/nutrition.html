@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+<script src="/botia/assets/js/locale-routes.js"></script>
 <!-- Apply the saved/system theme before styles or body content can paint. -->
 <script>
 (function () {
@@ -473,9 +474,7 @@
         link.className =
           "nutrition-card";
 
-        link.href =
-          `/ingredients/${slug}.html` +
-          `?lang=${encodeURIComponent(lang)}`;
+        link.href = BotiaRoutes.href(`/ingredients/${slug}.html`, lang);
 
         link.textContent =
           item.name || slug;
