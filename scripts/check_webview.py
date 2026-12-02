@@ -33,6 +33,7 @@ def main():
     raw = "/ingredients/haram.html"
     pl = "/pl" + raw
     cases = [
+        (raw + "?lang=ko&" + product, "/ko" + raw + "?" + product, 1),
         (raw + "?lang=pl&" + product, pl + "?" + product, 1),
         (pl + "?lang=pl&gtin=8410000000000", pl + "?lang=pl&gtin=8410000000000", 0),
         (pl + "?lang=es&gtin=8410000000000", "/es" + raw + "?gtin=8410000000000", 1),

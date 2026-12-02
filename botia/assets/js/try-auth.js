@@ -16,6 +16,15 @@
   const lang = () => BotiaRoutes.language;
 
   function text() {
+    if (lang() === "ko") {
+      return {
+        "title": "Google 계정으로 계속",
+        "intro": "BOTIA를 이용하려면 로그인하세요.",
+        "checking": "이용 가능 여부를 확인하는 중…",
+        "denied": "스캔 한도에 도달했습니다.",
+        "error": "이용 권한을 확인할 수 없습니다. 다시 시도하세요."
+      };
+    }
     if (lang() === "es") {
       return {
         title: "Continuar con Google",
@@ -228,6 +237,7 @@
         size: "large",
         shape: "pill",
         text: "continue_with",
+        locale: lang(),
         width: 280
       }
     );

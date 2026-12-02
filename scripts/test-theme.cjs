@@ -76,7 +76,8 @@ assert.equal(chosen.root.dataset.theme, 'light');
 chosen.media.matches = true;
 chosen.events.storage({ key: null, newValue: null });
 assert.equal(chosen.root.dataset.theme, 'dark', 'Clearing storage resumes system preference');
-for (const lang of ['en','es','ar','de','fr','nl','it','pt','pl','ro','ru','tr','zh','id']) {
+const languages = Object.keys(JSON.parse(fs.readFileSync(path.join(base, 'i18n/static-locales.json'), 'utf8')));
+for (const lang of languages) {
   const e = environment({ lang });
   const label = e.button.attrs['aria-label'];
   assert.ok(label && (lang === 'en' || label !== 'Switch to dark mode'));
@@ -128,4 +129,4 @@ for (const [name, p] of Object.entries({ light, dark })) {
   }
   assert.ok(ratio(p['on-accent'],p.accent) >= 4.5);
 }
-console.log(`PASS: ${pages} pages; 14 languages; system, saved, blocked and cross-tab preferences; AA palette minimum ${min.toFixed(2)}:1.`);
+console.log(`PASS: ${pages} pages; ${languages.length} languages; system, saved, blocked and cross-tab preferences; AA palette minimum ${min.toFixed(2)}:1.`);

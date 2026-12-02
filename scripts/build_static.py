@@ -193,6 +193,14 @@ def finish(rendered, module, data, lang, install_url, base, paths, codes):
     store_parts = urlsplit(install_url)
     query = [(k,v) for k,v in parse_qsl(store_parts.query) if k!="hl"] + [("hl",loc.store)]
     install = store_parts._replace(query=urlencode(query)).geturl()
+    for select in doc.xpath('//select[@id="lang-select"]'):
+        existing = set(select.xpath("option/@value"))
+        for code, language in LOCALES.items():
+            if code not in existing:
+                option = etree.SubElement(select, "option", value=code)
+                option.text = language.name
+                if code == lang:
+                    option.set("selected", "selected")
     metadata(doc,module,data,lang,install,base)
     apply_codes(doc, module, codes)
     for a in doc.xpath("//a[@href]"):
@@ -283,7 +291,7 @@ def sitemap(site, indexed):
 
 
 def build(site, reports, browser_path):
-    shutil.copytree(ROOT,site,dirs_exist_ok=True,ignore=shutil.ignore_patterns(".git",".github",".venv","venv","node_modules","scripts","__pycache__","README.md","AGENTS.md"))
+    shutil.copytree(ROOT,site,dirs_exist_ok=True,ignore=shutil.ignore_patterns(".git",".github",".venv","venv","node_modules","scripts","docs","informes","__pycache__","README.md","AGENTS.md"))
     pages={}
     for file in sorted(site.rglob("*.html")):
         doc=html.document_fromstring(file.read_bytes())
@@ -301,6 +309,7 @@ def build(site, reports, browser_path):
     runner=(SCRIPT/"render_static.js").read_text()
     shared={f"/i18n/{lang}/{name}.json":dictionary(lang,name) for lang in LOCALES for name in
             ("landing","camera","ingredient_index","barcode_capture")}
+    shared["/i18n/template-labels.json"] = read_json("i18n/template-labels.json")
     shared["/i18n/en/regulatory.json"]=dictionary("en","regulatory")
     jsbase=ROOT/"botia/assets/js"
     scripts={name:path.read_text() for name,path in {"routes":jsbase/"locale-routes.js","loader":jsbase/"i18n-loader.js",
