@@ -8,14 +8,28 @@
   "theme_color": "#e6a06b",
   "icons": [
     {
-      "src": "/botia/assets/pwa/icon-192.png",
+      "src": "/botia/assets/pwa/robot-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/botia/assets/botia_jar_512.png",
+      "src": "/botia/assets/pwa/robot-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/botia/assets/pwa/robot-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/botia/assets/pwa/robot-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "related_applications": [
