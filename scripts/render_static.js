@@ -11,6 +11,14 @@ async ({source, path, language, tag, route, dictionaries}) => {
     const w = iframe.contentWindow;
     const d = w.document;
     const input = new DOMParser().parseFromString(source, "text/html");
+    // Images cannot load inside the build sandbox. Without this, every
+    // onerror="this.src=fallback" fires and the fallback (the jar) is
+    // written into the static page instead of the real icon. Park the
+    // handlers during rendering and put them back before serialising.
+    for (const node of input.querySelectorAll('[onerror]')) {
+      node.setAttribute('data-botia-build-onerror', node.getAttribute('onerror'));
+      node.removeAttribute('onerror');
+    }
     for (const [target, original] of [[d.documentElement,input.documentElement], [d.body,input.body]]) {
       for (const {name,value} of original.attributes) target.setAttribute(name,value);
     }
@@ -74,6 +82,10 @@ async ({source, path, language, tag, route, dictionaries}) => {
     if (module === 'regulatory' && !d.querySelector('#registry-body tr')) throw new Error('Registry is empty');
     if (module === 'nutrition_overview' && !d.querySelector('#nutrition-grid a')) throw new Error('Nutrition grid is empty');
     for (const node of d.querySelectorAll('[data-botia-back-bound]')) node.removeAttribute('data-botia-back-bound');
+    for (const node of d.querySelectorAll('[data-botia-build-onerror]')) {
+      node.setAttribute('onerror', node.getAttribute('data-botia-build-onerror'));
+      node.removeAttribute('data-botia-build-onerror');
+    }
     const select = d.getElementById('lang-select');
     if (select) for (const option of select.options) option.toggleAttribute('selected', option.value === language);
     return {html:d.documentElement.outerHTML, help:w.helpDictionary || null};
