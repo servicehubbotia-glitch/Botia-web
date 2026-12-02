@@ -326,7 +326,7 @@
 
       <!-- CAMERA SESSION: NUTRI ← INGREDIENTS → BARCODE. Ingredients default. -->
       <section id="capture-session">
-        <div class="capture-tabs" id="mode-grid" role="tablist" aria-label="Capture mode">
+        <div class="capture-tabs" id="mode-grid" role="tablist" data-botia-aria-label="capture_mode" aria-label="Capture mode">
           <button type="button" class="capture-tab" data-mode="nutrition">
             <span class="capture-tab-check" data-check="nutrition"></span>
             <span id="nutrition_short">Nutrition</span>
@@ -388,7 +388,7 @@
       <!-- ONE ResultsPage. Never partial results under each mode. -->
       <section class="results-screen" id="results-screen" hidden>
         <div class="results-topline">
-          <button type="button" class="results-back" id="results-back" aria-label="Back">←</button>
+          <button type="button" class="results-back" id="results-back" data-botia-aria-label="back" aria-label="Back">←</button>
           <h1 id="results_title">BOTIA RESULTS</h1>
         </div>
         <div id="general-result-content"></div>
@@ -407,7 +407,7 @@
 
     <section class="stores-exact">
       <article class="store-card-exact"><h3 id="store_android_short">Android · available now</h3><a href="https://play.google.com/store/apps/details?id=com.botia.safefood" target="_blank" rel="noopener" id="android_cta">Get BOTIA on Google Play</a></article>
-      <article class="store-card-exact coming"><h3 id="store_ios_short">iPhone · coming soon</h3><span class="coming-badge">COMING SOON</span></article>
+      <article class="store-card-exact coming"><h3 id="store_ios_short">iPhone · coming soon</h3><span class="coming-badge" data-botia-copy="coming_soon">COMING SOON</span></article>
     </section>
 
     <section class="principles">
@@ -868,6 +868,16 @@
 
   var LAYER_LABELS = {
     en:{animal:"Animal",woman:"Woman",muslim:"Muslim",sugar:"Sugar",sweetener:"Sweeteners",texture:"Texture",flavour:"Flavourings",enumbers:"E-numbers"},
+    ko: {
+      "animal": "동물 유래",
+      "woman": "여성",
+      "muslim": "무슬림의 식품 선택",
+      "sugar": "당류",
+      "sweetener": "감미료",
+      "texture": "식감",
+      "flavour": "향료",
+      "enumbers": "E 번호"
+    },
     es:{animal:"Animal",woman:"Mujer",muslim:"Musulmán",sugar:"Azúcar",sweetener:"Edulcorantes",texture:"Textura",flavour:"Aromas",enumbers:"Números E"},
     ar:{animal:"حيواني",woman:"المرأة",muslim:"مسلم",sugar:"سكر",sweetener:"المُحلّيات",texture:"قوام",flavour:"نكهات",enumbers:"أرقام E"},
     de:{animal:"Tierisch",woman:"Frau",muslim:"Muslim",sugar:"Zucker",sweetener:"Süßstoffe",texture:"Textur",flavour:"Aromen",enumbers:"E-Nummern"},

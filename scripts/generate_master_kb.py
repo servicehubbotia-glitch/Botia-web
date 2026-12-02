@@ -37,8 +37,8 @@ EXCLUDED_FILES = [
     "mashbooh.html"
 ]
 
-# Idiomas soportados (14)
-LANGUAGES = ["en", "es", "ar", "de", "fr", "nl", "it", "pt", "pl", "ro", "ru", "tr", "zh", "id"]
+# Idiomas soportados (15)
+LANGUAGES = ["en", "es", "ar", "de", "fr", "nl", "it", "pt", "pl", "ro", "ru", "tr", "zh", "id", "ko"]
 
 # ============================================================
 # FUNCIONES

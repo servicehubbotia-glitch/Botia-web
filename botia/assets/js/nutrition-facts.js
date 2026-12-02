@@ -42,6 +42,30 @@
       cholesterol: "Cholesterol", potassium: "Potassium", calcium: "Calcium",
       iron: "Iron", vitamin_d: "Vitamin D"
     },
+    ko: {
+      "energy_kj": "열량",
+      "energy_kcal": "열량",
+      "fat": "지방",
+      "saturated_fat": "포화지방",
+      "trans_fat": "트랜스지방",
+      "monounsaturated_fat": "단일불포화지방산",
+      "polyunsaturated_fat": "다가불포화지방산",
+      "carbohydrate": "탄수화물",
+      "starch": "전분",
+      "polyols": "당알코올",
+      "total_sugars": "당류",
+      "added_sugars": "첨가당",
+      "free_sugars": "유리당",
+      "fibre": "식이섬유",
+      "protein": "단백질",
+      "salt": "소금",
+      "sodium": "나트륨",
+      "cholesterol": "콜레스테롤",
+      "potassium": "칼륨",
+      "calcium": "칼슘",
+      "iron": "철",
+      "vitamin_d": "비타민 D"
+    },
     es: {
       energy_kj: "Energía", energy_kcal: "Energía", fat: "Grasas totales",
       saturated_fat: "Grasas saturadas", trans_fat: "Grasas trans",
@@ -382,6 +406,11 @@
 
   const BASIS_LABELS = {
     en: {per_100g:"per 100 g", per_100ml:"per 100 ml", per_serving:"per serving"},
+    ko: {
+      "per_100g": "100 g당",
+      "per_100ml": "100 ml당",
+      "per_serving": "1회 제공량당"
+    },
     es: {per_100g:"por 100 g", per_100ml:"por 100 ml", per_serving:"por porción"},
     ar: {per_100g:"لكل 100 غ", per_100ml:"لكل 100 مل", per_serving:"لكل حصة"},
     de: {per_100g:"pro 100 g", per_100ml:"pro 100 ml", per_serving:"pro Portion"},

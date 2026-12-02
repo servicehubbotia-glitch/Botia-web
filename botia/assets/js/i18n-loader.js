@@ -19,7 +19,7 @@
 
   const translationData = () => ({ ...currentTranslations });
 
-  const LANGS = ["en", "es", "ar", "de", "fr", "nl", "it", "pt", "pl", "ro", "ru", "tr", "zh", "id"];
+  const LANGS = ["en", "es", "ar", "de", "fr", "nl", "it", "pt", "pl", "ro", "ru", "tr", "zh", "id", "ko"];
   const RTL = new Set(["ar"]);
 
   const LAYER_ROUTES = {
@@ -43,6 +43,16 @@
       flavour: "Flavour",
       enumbers: "E-numbers",
       woman: "Woman"
+    },
+    ko: {
+      "muslim": "무슬림의 식품 선택",
+      "animal": "동물 유래",
+      "sugar": "당류",
+      "sweetener": "감미료",
+      "texture": "식감",
+      "flavour": "향",
+      "enumbers": "E 번호",
+      "woman": "여성"
     },
 
     es: {
@@ -192,6 +202,22 @@
   // Shared labels used by the Halal / Haram / Mashbooh WebViews.
   const UI_TEXT = {
     en: { detected: "What BOTIA detected", matters: "Why it matters", cannot: "Label limits", sources: "Context", note: "Note", disclaimer: "BOTIA informs based on the ingredients read from the label.", more_info: "More about", what_is: "What it is", why_botia: "Why BOTIA flags it", can: "BOTIA CAN", cannot_do: "BOTIA CANNOT", sources_title: "Sources", back: "← Back", select_language: "Select language" },
+    ko: {
+      "detected": "BOTIA가 찾은 내용",
+      "matters": "중요한 이유",
+      "cannot": "라벨로 알 수 있는 범위",
+      "sources": "관련 정보",
+      "note": "참고",
+      "disclaimer": "BOTIA는 라벨에서 읽은 원재료명을 바탕으로 정보를 제공합니다.",
+      "more_info": "자세히 보기",
+      "what_is": "어떤 원재료인가요?",
+      "why_botia": "BOTIA가 이 원재료를 표시하는 이유",
+      "can": "BOTIA가 할 수 있는 일",
+      "cannot_do": "BOTIA가 할 수 없는 일",
+      "sources_title": "출처",
+      "back": "← 뒤로",
+      "select_language": "언어 선택"
+    },
     es: { detected: "Qué ha detectado BOTIA", matters: "Por qué importa", cannot: "Límites de la etiqueta", sources: "Contexto", note: "Nota", disclaimer: "BOTIA informa a partir de los ingredientes leídos en la etiqueta.", more_info: "Más información sobre", what_is: "Qué es", why_botia: "Por qué BOTIA lo señala", can: "BOTIA PUEDE", cannot_do: "BOTIA NO PUEDE", sources_title: "Fuentes", back: "← Volver", select_language: "Seleccionar idioma" },
     fr: { detected: "Ce que BOTIA a détecté", matters: "Pourquoi c'est important", cannot: "Limites de l'étiquette", sources: "Contexte", note: "Remarque", disclaimer: "BOTIA informe à partir des ingrédients lus sur l'étiquette.", more_info: "En savoir plus sur", what_is: "Ce que c'est", why_botia: "Pourquoi BOTIA le signale", can: "BOTIA PEUT", cannot_do: "BOTIA NE PEUT PAS", sources_title: "Sources", back: "← Retour", select_language: "Sélectionner la langue" },
     de: { detected: "Was BOTIA erkannt hat", matters: "Warum es wichtig ist", cannot: "Grenzen des Etiketts", sources: "Kontext", note: "Hinweis", disclaimer: "BOTIA informiert auf Grundlage der auf dem Etikett gelesenen Zutaten.", more_info: "Mehr über", what_is: "Was es ist", why_botia: "Warum BOTIA es kennzeichnet", can: "BOTIA KANN", cannot_do: "BOTIA KANN NICHT", sources_title: "Quellen", back: "← Zurück", select_language: "Sprache auswählen" },
@@ -208,6 +234,12 @@
   };
   const NAV_TEXT = {
     en: { sources: "Sources:", back_to_botia: "← Back to BOTIA", back_to_evidence: "← Back to Evidence Layers", skip: "Skip to main content" },
+    ko: {
+      "sources": "출처",
+      "back_to_botia": "← BOTIA로 돌아가기",
+      "back_to_evidence": "← 근거 자료로 돌아가기",
+      "skip": "본문으로 건너뛰기"
+    },
     es: { sources: "Fuentes:", back_to_botia: "← Volver a BOTIA", back_to_evidence: "← Volver a Capas de evidencia", skip: "Saltar al contenido principal" },
     ar: { sources: "المصادر:", back_to_botia: "العودة إلى BOTIA →", back_to_evidence: "العودة إلى طبقات الأدلة →", skip: "الانتقال إلى المحتوى الرئيسي" },
     de: { sources: "Quellen:", back_to_botia: "← Zurück zu BOTIA", back_to_evidence: "← Zurück zu den Evidenzebenen", skip: "Zum Hauptinhalt springen" },
@@ -378,7 +410,7 @@
     }
 
     icon.src = `/botia/assets/${iconName}`;
-    icon.alt = data.name ? `BOTIA — ${data.name} ingredient icon` : "BOTIA ingredient icon";
+    icon.alt = data.name ? `BOTIA — ${data.name}` : "BOTIA";
   };
 
   const applyCollections = (data, lang) => {
@@ -398,7 +430,7 @@
           const href = new URL(route, location.origin);
           href.href = BotiaRoutes.href(href, lang);
           badge.href = href.toString();
-          badge.setAttribute("aria-label", `${layer}: BOTIA`);
+          badge.setAttribute("aria-label", `${badge.textContent}: BOTIA`);
         }
         return badge;
       }));
@@ -493,7 +525,7 @@
             const layerHref = new URL(route, location.origin);
             layerHref.href = BotiaRoutes.href(layerHref, lang);
             badge.href = layerHref.toString();
-            badge.setAttribute("aria-label", `${layer}: BOTIA`);
+            badge.setAttribute("aria-label", `${badge.textContent}: BOTIA`);
           }
           layers.appendChild(badge);
         });

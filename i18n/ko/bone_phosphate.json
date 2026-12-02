@@ -1,0 +1,37 @@
+{
+  "name": "Edible Bone Phosphate",
+  "e_code": "INS 542",
+  "aliases": "INS 542, edible bone phosphate, bone phosphate, bone meal phosphate, tribasic calcium phosphate from bone",
+  "module_icon": "animal.png",
+  "layers": [
+    "animal",
+    "texture",
+    "enumbers"
+  ],
+  "what_is": "이전에 뜨거운 물과 증기로 처리 된 동물 뼈를 분쇄하여 얻은 칼슘 phosphates의 미네랄 혼합물. JECFA는 그것을 INS 542로 식별합니다.",
+  "why_botia": "Edible bone phosphate은 동물의 뼈에서 얻어지고 칼슘과 인을 제공합니다. 만약 라벨에 “뼈인산염”이라고만 적혀 있다면, 그 라벨이 어느 동물 종에서 유래했는지는 명시되어 있지 않습니다. 그 인은 또한 다른 phosphates과 동일한 총계로 계산됩니다 : JECFA는 각 식품첨가물에 대한 별도의 한도가 아닌 모든 출처의 인에 대해 하루 kg 체중 당 인 70 mg의 MTDI 그룹을 적용합니다. 2026년에 JECFA는 높은 노출에서 쥐에서 관찰된 신칼로리증과 신포병증에 기초한 phosphates에 대한 그룹 접근법을 유지했다.",
+  "can_1": "INS 542, edible bone phosphate, 뼈 인산염 및 관련 선언 된 이름을 감지합니다.",
+  "can_2": "동물 뼈의 기원과 인이 JECFA의 그룹 인 섭취 제한에 기여한다고 설명하십시오.",
+  "cannot_1": "‘bone phosphate’라고만 표시된 경우 동물의 종을 알 수 없습니다.",
+  "cannot_2": "원재료명만으로 INS 542에서 유래한 인의 양이나 개인의 하루 총인 섭취량을 계산할 수 없습니다.",
+  "sources": [
+    {
+      "label": "JECFA — 뼈 인산염, INS 542, 화학 물질 1044 — 그룹 MTDI 70 mg/kg bw",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1044"
+    },
+    {
+      "label": "FAO/JECFA — 뼈 인산염 명세: 동물성 뼈, 칼슘 및 인 구성",
+      "url": "https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-057.pdf"
+    },
+    {
+      "label": "JECFA 102 (2026) - 인산염 그룹 MTDI 및 신장 종점",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/4023"
+    }
+  ],
+  "title": "Edible Bone Phosphate",
+  "description": "Edible bone phosphate INS 542는 동물 뼈에서 얻은 칼슘 phosphates의 혼합물이다. 이 제품의 인은 JECFA가 모든 원천에서 얻을 수 있는 인의 섭취 한도에 포함되어 있습니다.",
+  "robot_answers": [
+    "그것의 인이 다른 phosphates 및 음식에서 그것을 추가하기 때문에: 한계는 합계를 위해, 각 성분을 위한 새로운 것이 아닙니다 입니다. 라벨은 얼마나 많은 뼈 인산염이 기여하는지 또는 매일 섭취량을 계산할 수 없습니다.",
+    "이름은 인산 성분을 설명하지만 반드시 생물학적 출처는 아닙니다. Edible bone phosphate는 동물 뼈에서 얻어집니다, 그래서 성분 이름이 주로 그것의 화학 성분을 기술하더라도 근원은 사정할 수 있습니다."
+  ]
+}

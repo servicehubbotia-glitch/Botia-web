@@ -82,6 +82,9 @@ async ({source, path, language, tag, route, dictionaries}) => {
     if (module === 'regulatory' && !d.querySelector('#registry-body tr')) throw new Error('Registry is empty');
     if (module === 'nutrition_overview' && !d.querySelector('#nutrition-grid a')) throw new Error('Nutrition grid is empty');
     for (const node of d.querySelectorAll('[data-botia-back-bound]')) node.removeAttribute('data-botia-back-bound');
+    w.BotiaRoutes.applyTemplateLabels(lookup("/i18n/template-labels.json")[language] || {});
+    const menuButton = d.getElementById("menuBtn");
+    if (menuButton) menuButton.setAttribute("aria-label", lookup("/i18n/" + language + "/landing.json").menu_open_label);
     for (const node of d.querySelectorAll('[data-botia-build-onerror]')) {
       node.setAttribute('onerror', node.getAttribute('data-botia-build-onerror'));
       node.removeAttribute('data-botia-build-onerror');

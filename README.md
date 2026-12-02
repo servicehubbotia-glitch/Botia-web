@@ -7,7 +7,7 @@ scientific, regulatory and transparency sources — WHO, EFSA, FDA, IARC, JECFA 
 Codex Alimentarius. It explains what a label says, what it does not say, and what
 cannot be concluded from it.
 
-Operated by ServiceHub (Tilburg, Netherlands). Available in 14 languages.
+Operated by ServiceHub (Tilburg, Netherlands). Available in 15 languages.
 
 BOTIA does not certify food. It does not give medical, nutritional or religious
 advice. It does not tell anyone what to eat. Where the evidence is contested or
@@ -38,7 +38,7 @@ master_kb.json          Legacy export — not used by the current web robot
 
 pages/                  Long-form pages, read at home
 ingredients/            129 ingredient records + 10 layer WebViews
-i18n/{lang}/            All translatable content, 14 languages
+i18n/{lang}/            All translatable content, 15 languages
 i18n/glossary.json      Controlled terminology — the source of truth
 botia/assets/           CSS, JS, icons, menu.json
 
@@ -95,7 +95,7 @@ Language resolution order: ?lang= in the URL → localStorage → browser locale
 → English.
 
 When you change a text, change it in three places: the English JSON, the HTML
-fallback, and the 13 remaining JSON files.
+fallback, and the other languages’ JSON files.
 
 Rules learned the hard way
 
@@ -137,7 +137,7 @@ Generated from
 
 i18n/glossary.json → ingredient_names
 
-the 14 ingredient_index.json
+each language’s ingredient_index.json
 
 triggers-master.json
 
@@ -162,13 +162,13 @@ and EU regulations:
 
 Immutable — identifiers, E-codes, brands, institution acronyms
 
-Interface labels — can_title, cannot_title, sources-label in 14 languages
+Interface labels — can_title, cannot_title, sources-label in 15 languages
 
 Technical terms — halal, haram, mashbooh, ultra-processed, free sugars
 
 False friends — documented cases, with the actual error each one produced
 
-Ingredient names — 129 slugs × 14 languages
+Ingredient names — 129 slugs × 15 languages
 
 Any translation script must check it before sending anything to an API.
 
@@ -245,13 +245,13 @@ Create ingredients/{slug}.html — copy gelatine.html exactly
 
 Create i18n/en/{slug}.json — copy gelatine.json exactly
 
-Translate to the 13 remaining languages
+Translate to the other languages
 
-Add it to the 14 ingredient_index.json
+Add it to each language’s ingredient_index.json
 
 Regenerate the glossary, the triggers and the sitemap.
 
-Review botia/data/robot-faq/{lang}.json in all 14 languages.
+Review botia/data/robot-faq/{lang}.json in all 15 languages.
 
 Two sources minimum, with real URLs. WHO and JECFA take precedence over regional
 regulators.
@@ -286,7 +286,7 @@ master_kb.json and its historical generator are not part of this runtime path.
 
 Changes to E500, E440 and E450 must keep the English HTML body, meta description,
 og:description, twitter:description and JSON-LD in agreement with the English
-JSON. Each of the 14 JSON descriptions is also applied to those metadata fields
+JSON. Each of the localized JSON descriptions is also applied to those metadata fields
 by the shared i18n loader for the requested language. There are no separate
 per-language HTML copies for these profiles in main; the generator creates them
 in gh-pages (see "How the website is published" below).
@@ -311,6 +311,8 @@ Consequences:
 - The live website changes only when `gh-pages` is regenerated and pushed.
 - A change made by hand in `gh-pages` is lost the next time it is regenerated.
   If something must stay, change it in `main` or in the generator.
+
+Adding a language: [step-by-step guide in Spanish](docs/ANADIR_IDIOMA.md).
 
 ### How `gh-pages` is generated
 
@@ -353,10 +355,10 @@ cd - && git worktree remove ../botia-gh-pages
 
 What the generator adds on top of `main`:
 
-- One folder per language: `ar de es fr id it nl pl pt ro ru tr zh`
+- One folder per language: `ar de es fr id it ko nl pl pt ro ru tr zh`
   (English stays at the root). Each one has static pages in that language,
   with title, description, H1, Open Graph, canonical and hreflang in the HTML.
-- One `manifest.json` per language folder, plus the root one: 14 in total.
+- One `manifest.json` per language folder, plus the root one: 15 in total.
   They copy the root `manifest.json` of `main` and change only `start_url`,
   `description`, `lang` and `dir`.
 - `botia/assets/pwa/icon-192.png` (old jar icon, kept so old links work).
@@ -365,7 +367,7 @@ What the generator adds on top of `main`:
 - The "INS" codes next to the E numbers in additive pages (`scripts/ins_codes.py`,
   `scripts/codex_ins.json`, Codex CXG 36).
 
-What it leaves out: `README.md`, `AGENTS.md`, `scripts/`, `.git`, `.github`.
+What it leaves out: `README.md`, `AGENTS.md`, `scripts/`, `docs/`, `informes/`, `.git`, `.github`.
 
 Both branches must keep the `CNAME` file (`www.botia-safefood.com`) and
 `.nojekyll`. Without `CNAME` the custom domain is lost.
@@ -406,7 +408,7 @@ their sizes; it does not create them.
 | `botia/assets/pwa/robot-maskable-512.png` | 512×512, full square, extra margin | same, large |
 | `apple-touch-icon.png` (root) | 180×180, full square, no transparency | iPhone / iPad |
 
-All 14 `manifest.json` files list the same four `robot-*.png` icons, because
+All 15 `manifest.json` files list the same four `robot-*.png` icons, because
 the generator copies the `"icons"` block of the root `manifest.json` in `main`.
 To change the install icon, change those files and that block in `main`.
 `start_url` is different per language (`/try.html`, `/es/try.html`, …) and is
