@@ -15,33 +15,27 @@
 
   const lang = () => BotiaRoutes.language;
 
-  function text() {
-    if (lang() === "ko") {
-      return {
-        "title": "Google 계정으로 계속",
-        "intro": "BOTIA를 이용하려면 로그인하세요.",
-        "checking": "이용 가능 여부를 확인하는 중…",
-        "denied": "스캔 한도에 도달했습니다.",
-        "error": "이용 권한을 확인할 수 없습니다. 다시 시도하세요."
-      };
-    }
-    if (lang() === "es") {
-      return {
-        title: "Continuar con Google",
-        intro: "Identifícate para usar BOTIA.",
-        checking: "Comprobando acceso…",
-        denied: "Has alcanzado tu límite de escaneos.",
-        error: "No se ha podido comprobar el acceso. Inténtalo de nuevo."
-      };
-    }
+  // Sign-in panel texts, one entry per site language. BOTIA "reads" labels: never "scan".
+  const TEXTS = {
+    en: {title: "Continue with Google", intro: "Sign in to use BOTIA.", checking: "Checking access…", denied: "You have reached your reading limit.", error: "BOTIA could not verify access. Try again."},
+    es: {title: "Continuar con Google", intro: "Identifícate para usar BOTIA.", checking: "Comprobando acceso…", denied: "Has alcanzado tu límite de lecturas.", error: "No se ha podido comprobar el acceso. Inténtalo de nuevo."},
+    ar: {title: "المتابعة باستخدام Google", intro: "سجّل الدخول لاستخدام BOTIA.", checking: "جارٍ التحقق من الوصول…", denied: "لقد بلغت الحد الأقصى لعدد القراءات.", error: "تعذّر التحقق من الوصول. حاول مرة أخرى."},
+    de: {title: "Weiter mit Google", intro: "Melde dich an, um BOTIA zu nutzen.", checking: "Zugang wird geprüft…", denied: "Du hast dein Leselimit erreicht.", error: "Der Zugang konnte nicht geprüft werden. Versuche es erneut."},
+    fr: {title: "Continuer avec Google", intro: "Connectez-vous pour utiliser BOTIA.", checking: "Vérification de l’accès…", denied: "Vous avez atteint votre limite de lectures.", error: "Impossible de vérifier l’accès. Réessayez."},
+    nl: {title: "Doorgaan met Google", intro: "Log in om BOTIA te gebruiken.", checking: "Toegang controleren…", denied: "Je hebt je leeslimiet bereikt.", error: "De toegang kon niet worden gecontroleerd. Probeer het opnieuw."},
+    it: {title: "Continua con Google", intro: "Accedi per usare BOTIA.", checking: "Verifica dell’accesso…", denied: "Hai raggiunto il limite di letture.", error: "Impossibile verificare l’accesso. Riprova."},
+    pt: {title: "Continuar com o Google", intro: "Inicia sessão para usar o BOTIA.", checking: "A verificar o acesso…", denied: "Atingiste o teu limite de leituras.", error: "Não foi possível verificar o acesso. Tenta novamente."},
+    pl: {title: "Kontynuuj z Google", intro: "Zaloguj się, aby korzystać z BOTIA.", checking: "Sprawdzanie dostępu…", denied: "Osiągnięto limit odczytów.", error: "Nie udało się sprawdzić dostępu. Spróbuj ponownie."},
+    ro: {title: "Continuă cu Google", intro: "Conectează-te pentru a folosi BOTIA.", checking: "Se verifică accesul…", denied: "Ai atins limita de citiri.", error: "Accesul nu a putut fi verificat. Încearcă din nou."},
+    ru: {title: "Продолжить с Google", intro: "Войдите, чтобы пользоваться BOTIA.", checking: "Проверка доступа…", denied: "Лимит прочтений исчерпан.", error: "Не удалось проверить доступ. Попробуйте ещё раз."},
+    tr: {title: "Google ile devam et", intro: "BOTIA’yı kullanmak için oturum açın.", checking: "Erişim kontrol ediliyor…", denied: "Okuma sınırınıza ulaştınız.", error: "Erişim doğrulanamadı. Tekrar deneyin."},
+    zh: {title: "使用 Google 继续", intro: "登录后即可使用 BOTIA。", checking: "正在检查访问权限…", denied: "您已达到读取次数上限。", error: "无法验证访问权限，请重试。"},
+    id: {title: "Lanjutkan dengan Google", intro: "Masuk untuk menggunakan BOTIA.", checking: "Memeriksa akses…", denied: "Anda telah mencapai batas pembacaan.", error: "Akses tidak dapat diperiksa. Coba lagi."},
+    ko: {title: "Google 계정으로 계속", intro: "BOTIA를 이용하려면 로그인하세요.", checking: "이용 가능 여부를 확인하는 중…", denied: "읽기 한도에 도달했습니다.", error: "이용 권한을 확인할 수 없습니다. 다시 시도하세요."}
+  };
 
-    return {
-      title: "Continue with Google",
-      intro: "Sign in to use BOTIA.",
-      checking: "Checking access…",
-      denied: "You have reached your scan limit.",
-      error: "BOTIA could not verify access. Try again."
-    };
+  function text() {
+    return TEXTS[lang()] || TEXTS.en;
   }
 
   function setStatus(message, error = false) {
