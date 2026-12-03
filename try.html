@@ -108,7 +108,7 @@
       padding:26px;cursor:pointer;outline:none;transition:.18s ease;}
     #dropzone:hover,#dropzone:focus-visible,#dropzone.dragover{border-color:var(--accent);background:rgba(190,122,72,.08)}
     #dropzone.has-image{padding:10px;border-style:solid}
-    .dz-icon img{width:138px;height:138px;max-width:54vw;object-fit:contain;margin:0 auto 10px;display:block}
+    .dz-icon img{width:84px;height:84px;max-width:40vw;object-fit:contain;margin:0 auto 10px;display:block}
     .dz-main{color:var(--accent2);font-size:1rem;font-weight:700;margin-bottom:6px}
     .dz-sub{color:var(--soft);font-size:.84rem;line-height:1.5}
     #dz-preview{display:block;max-width:100%;max-height:430px;border-radius:14px;object-fit:contain}
@@ -116,105 +116,106 @@
     .btn-analyse{border:1px solid rgba(230,160,107,.58);background:var(--accent);color: var(--botia-on-accent)}
     .btn-analyse:disabled{opacity:.48;cursor:default}
     .btn-clear{border:1px solid rgba(190,122,72,.40);background:transparent;color:var(--muted)}
-    .principles{text-align:center;padding:26px 0 12px;color:var(--soft);
-      font-size:.78rem;line-height:1.6;}
-    .principles p{margin:6px auto;max-width:660px}
+    .principles{text-align:center;padding:18px 0 8px;color:var(--soft);
+      font-size:.72rem;line-height:1.5;}
+    .principles p{margin:3px auto;max-width:660px}
     .funding{margin-bottom:12px!important;color:var(--muted)!important}
     .try-closing{text-align:center;padding:18px 0 48px}
     .try-back-link{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(230,160,107,.38);
       padding-bottom:2px;font-weight:700}
     .try-panel{box-shadow:none}
-    .hero-exact{display:grid;
-      grid-template-columns:minmax(270px,.9fr) minmax(0,1.1fr);
-      gap:48px;
+    .hero-exact{display:flex;
       align-items:center;
-      padding:48px 0 34px;}
-    .hero-exact-icon{min-height:330px;
-      display:grid;
-      place-items:center;
-      border:1px solid var(--line);
-      border-radius:28px;
-      background:linear-gradient(145deg,rgba(var(--botia-surface-2-rgb), .88),rgba(var(--botia-bg-rgb), .72));
-      box-shadow:var(--shadow);
-      overflow:hidden;}
-    .hero-exact-icon img{width:min(300px,82%);
-      height:auto;
-      display:block;
-      filter:drop-shadow(0 20px 30px rgba(0,0,0,.38));}
-    .hero-exact-copy{padding:10px 0;}
-    .hero-exact-copy .app-brandline{font-size:clamp(2rem,5vw,4.2rem);
-      margin-bottom:18px;}
-    .hero-exact-copy .app-claim{font-size:clamp(1.08rem,2vw,1.36rem);
-      margin-bottom:8px;}
-    .hero-exact-copy .app-claim.alt{margin-bottom:0;}
-    .analysis-shell{margin:8px 0 22px;
+      gap:14px;
+      padding:18px 0 16px;}
+    .hero-exact-icon{width:56px;
+      height:56px;
+      flex:0 0 56px;
+      object-fit:contain;
+      filter:drop-shadow(0 6px 12px rgba(0,0,0,.30));}
+    .hero-exact-copy .app-claim{font-size:.92rem;
+      line-height:1.35;
+      margin:0;}
+    .analysis-shell{margin:0 0 18px;
       padding:0;
       background:transparent;
       border:0;
       border-radius:0;
       box-shadow:none;}
     .try-panel{box-shadow:none;}
-    .how-exact{padding:24px 0 12px;}
+    .capture-active-head{display:none}
+    /* How it works: one compact row of three steps. */
+    .how-exact{padding:14px 0 6px;}
+    .how-exact .section-kicker{margin-bottom:10px}
     .how-grid-exact{display:grid;
       grid-template-columns:repeat(3,minmax(0,1fr));
-      gap:10px;}
-    .how-card-exact{min-height:124px;
-      padding:13px;
-      border:1px solid rgba(190,122,72,.20);
-      border-radius:15px;
-      background:rgba(var(--botia-surface-rgb), .50);}
-    .how-card-exact .how-icon{width:31px;
-      height:31px;
-      margin-bottom:9px;
-      font-size:.8rem;}
-    .how-card-exact h3{margin:0 0 5px;
-      font-size:.88rem;}
+      gap:8px;}
+    .how-card-exact{padding:10px;
+      border:1px solid rgba(190,122,72,.18);
+      border-radius:13px;
+      background:rgba(var(--botia-surface-rgb), .40);}
+    .how-card-exact .how-icon{width:26px;
+      height:26px;
+      margin-bottom:6px;
+      font-size:.72rem;}
+    .how-card-exact h3{margin:0 0 4px;
+      font-size:.82rem;}
     .how-card-exact p{margin:0;
       color:var(--soft);
       font-size:.72rem;
       line-height:1.4;}
     .stores-exact{display:grid;
       grid-template-columns:1fr 1fr;
-      gap:10px;
-      padding:16px 0 22px;}
+      gap:8px;
+      padding:12px 0 8px;}
     .store-card-exact{min-height:0;
-      padding:12px 14px;
+      padding:10px 12px;
       border:1px solid var(--line);
-      border-radius:15px;
-      background:rgba(var(--botia-surface-rgb), .64);
+      border-radius:13px;
+      background:rgba(var(--botia-surface-rgb), .50);
       display:flex;
       align-items:center;
-      gap:12px;
+      gap:10px;
       justify-content:space-between;}
     .store-card-exact h3{margin:0;
       color:var(--accent2);
-      font-size:.84rem;}
+      font-size:.8rem;}
     .store-card-exact a{display:inline-flex;
       align-items:center;
-      min-height:34px;
-      padding:0 11px;
+      min-height:32px;
+      padding:0 10px;
       border:1px solid var(--lineStrong);
       border-radius:999px;
       color:var(--accent2);
       text-decoration:none;
-      font-size:.73rem;
+      font-size:.72rem;
       font-weight:800;
       white-space:nowrap;}
-    .store-card-exact .coming-badge{margin:0;
-      padding:6px 9px;
-      font-size:.66rem;
-      white-space:nowrap;}
     @media (max-width:760px){
-      .hero-exact{grid-template-columns:1fr;
-        gap:20px;
-        padding:34px 0 26px;}
-      .hero-exact-icon{min-height:250px;}
-      .hero-exact-icon img{width:min(250px,72vw);}
-      .hero-exact-copy{text-align:center;}
-      .how-grid-exact{grid-template-columns:1fr;}
+      .how-card-exact p{display:none;}
+      .how-card-exact{text-align:center;}
+      .how-card-exact .how-icon{margin:0 auto 6px;}
       .stores-exact{grid-template-columns:1fr;}
       .store-card-exact{flex-wrap:wrap;}
     }
+    /* Phones and the installed app: no drop area, just the camera and gallery buttons. */
+    @media (pointer:coarse){
+      #dropzone:not(.has-image){min-height:0;padding:0 4px 2px;border:0;cursor:default;background:transparent}
+      #dropzone:not(.has-image) .dz-icon,#dropzone:not(.has-image) #dz_main{display:none}
+      #dropzone:not(.has-image) .dz-sub{font-size:.86rem;color:var(--muted)}
+      .capture-source .btn-analyse,.capture-source .btn-clear{min-height:52px;flex:1 1 100%;font-size:1rem}
+    }
+    @media (max-width:540px){
+      .try-panel{padding:16px}
+      .try-label{margin-bottom:10px}
+      .capture-hint{font-size:.74rem;margin-bottom:12px}
+      .principles{padding:14px 0 6px}
+      .try-closing{padding:10px 0 120px}
+      body[data-botia-module="try"] #botia-toggle-btn .botia-robot-wrap,
+      body[data-botia-module="try"] #botia-toggle-btn img{width:76px!important;height:76px!important}
+    }
+    /* The store cards above already invite to the app; no second invitation on this page. */
+    .botia-app-invite{display:none}
     .capture-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;
       margin-bottom:8px;}
     .capture-tab{appearance:none;position:relative;min-height:48px;border:1px solid var(--line);
@@ -308,12 +309,11 @@
 <a href="/ko/try.html" lang="ko" hreflang="ko" dir="auto">한국어</a>
 </nav></noscript><main class="try-wrap" id="main-content">
 
+    <!-- Compact app header: the page opens like an app, the camera is the first thing to use. -->
     <section class="hero-exact">
-      <div class="hero-exact-icon" aria-hidden="true">
-        <img src="/botia/assets/camera.png" alt="">
-      </div>
+      <img class="hero-exact-icon" src="/botia/assets/camera.png" alt="" width="56" height="56">
       <div class="hero-exact-copy">
-        <div class="app-brandline" id="hero_kicker">BOTIA</div>
+        <div class="app-brandline" id="hero_kicker" hidden="">BOTIA</div>
         <p class="app-claim" id="hero_line1">Built with criteria.</p>
         <p class="app-claim alt" id="hero_line2">Backed by documentation.</p>
       </div>
@@ -411,7 +411,7 @@
 
     <section class="stores-exact">
       <article class="store-card-exact"><h3 id="store_android_short">Android · available now</h3><a href="https://play.google.com/store/apps/details?id=com.botia.safefood&amp;hl=en" target="_blank" rel="noopener" id="android_cta">Get BOTIA on Google Play</a></article>
-      <article class="store-card-exact coming"><h3 id="store_ios_short">iPhone · coming soon</h3><span class="coming-badge" data-botia-copy="coming_soon">COMING SOON</span></article>
+      <article class="store-card-exact coming"><h3 id="store_ios_short">iPhone · coming soon</h3></article>
     </section>
 
     <section class="principles">
