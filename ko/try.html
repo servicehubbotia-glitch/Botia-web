@@ -227,6 +227,7 @@
     .capture-active-head{margin-bottom:8px}
     .capture-active-head .section-kicker{margin:0}
     .preview-actions{display:flex;justify-content:center;gap:10px;margin-top:14px}
+    .capture-source{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:14px}
     .barcode-manual-fallback{margin-top:16px;padding:15px;border:1px solid var(--line);border-radius:15px;background:rgba(var(--botia-surface-rgb), .58)}
     .barcode-manual-fallback .try-label{margin-bottom:6px}
     .barcode-manual-help{margin:0 0 10px;color:var(--soft);font-size:.8rem;line-height:1.45}
@@ -357,6 +358,12 @@
           </div>
 
           <input type="file" id="file-input" accept="image/*" hidden="">
+          <input type="file" id="camera-input" accept="image/*" capture="environment" hidden="">
+          <!-- Phones and installed app: open the camera directly or the gallery. -->
+          <div class="capture-source" id="capture-source" hidden="">
+            <button type="button" class="btn-analyse" id="camera-btn"><span id="take_photo">사진 찍기</span></button>
+            <button type="button" class="btn-clear" id="gallery-btn"><span id="choose_photo">갤러리에서 선택</span></button>
+          </div>
 
           <!-- Preview actions: exactly Repetir / Aceptar. -->
           <div class="preview-actions" id="preview-actions" hidden="">
@@ -511,6 +518,9 @@
   var dzSub = document.getElementById("dz_sub");
   var preview = document.getElementById("dz-preview");
   var fileIn = document.getElementById("file-input");
+  var cameraIn = document.getElementById("camera-input");
+  var captureSource = document.getElementById("capture-source");
+  var isTouch = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
   var previewActions = document.getElementById("preview-actions");
   var repeatBtn = document.getElementById("repeat-btn");
   var acceptBtn = document.getElementById("accept-btn");
@@ -724,7 +734,9 @@
     dzEmpty.hidden = false;
     dropzone.classList.remove("has-image", "dragover");
     fileIn.value = "";
+    cameraIn.value = "";
     previewActions.hidden = true;
+    captureSource.hidden = !isTouch;
     hideBarcodeManualFallback();
     captureStatus.textContent = "";
   }
@@ -792,6 +804,7 @@
       dzEmpty.hidden = true;
       dropzone.classList.add("has-image");
       previewActions.hidden = false;
+      captureSource.hidden = true;
       repeatBtn.textContent = t("repeat", "Repeat");
       acceptBtn.textContent = t("accept", "Accept");
     };
@@ -1125,6 +1138,10 @@
     if (event.key === "Enter" || event.key === " ") { event.preventDefault(); fileIn.click(); }
   });
   fileIn.addEventListener("change", function () { setFile(fileIn.files && fileIn.files[0]); });
+  cameraIn.addEventListener("change", function () { setFile(cameraIn.files && cameraIn.files[0]); });
+  document.getElementById("camera-btn").addEventListener("click", function () { cameraIn.click(); });
+  document.getElementById("gallery-btn").addEventListener("click", function () { fileIn.click(); });
+  captureSource.hidden = !isTouch;
 
   ["dragenter","dragover"].forEach(function (name) {
     dropzone.addEventListener(name, function (event) { event.preventDefault(); event.stopPropagation(); dropzone.classList.add("dragover"); });
