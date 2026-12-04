@@ -351,7 +351,7 @@
           <div id="dropzone" tabindex="0" role="button" aria-labelledby="input_label">
             <div id="dz-empty">
               <div class="dz-icon"><img src="/botia/assets/camera.png" alt=""></div>
-              <div class="dz-main" id="dz_main">أفلت صورة هنا، أو الصقها، أو اضغط لاختيار واحدة</div>
+              <div class="dz-main" id="dz_main">أفلت صورة هنا، أو الصقها، أو انقر لاختيار واحدة</div>
               <div class="dz-sub" id="dz_sub">صورة واضحة لقائمة المكونات. JPG أو PNG.</div>
             </div>
             <img id="dz-preview" alt="" hidden="">
@@ -430,8 +430,8 @@
       <span id="selected_nutrition">القيم الغذائية</span>
       <span id="input_label_ingredients">صورة قائمة المكونات</span>
       <span id="input_label_nutrition">صورة جدول القيم الغذائية</span>
-      <span id="dz_main_ingredients">أفلت صورة قائمة المكونات هنا، أو الصقها، أو اضغط لاختيار واحدة</span>
-      <span id="dz_main_nutrition">أفلت صورة جدول القيم الغذائية هنا، أو الصقها، أو اضغط لاختيار واحدة</span>
+      <span id="dz_main_ingredients">أفلت صورة قائمة المكونات هنا، أو الصقها، أو انقر لاختيار واحدة</span>
+      <span id="dz_main_nutrition">أفلت صورة جدول القيم الغذائية هنا، أو الصقها، أو انقر لاختيار واحدة</span>
       <span id="dz_sub_ingredients">صورة واضحة لقائمة المكونات. JPG أو PNG.</span>
       <span id="dz_sub_nutrition">صورة واضحة لجدول القيم الغذائية. JPG أو PNG أو WEBP أو HEIC أو HEIF.</span>
       <span id="change_mode">تغيير الوضع</span>
@@ -752,7 +752,7 @@
     if (mode === "ingredients") {
       captureModeTitle.textContent = t("selected_ingredients", "Ingredients");
       inputLabel.textContent = t("input_label_ingredients", "Photo of the ingredient list");
-      dzMain.textContent = t("dz_main_ingredients", "Drop a photo of the ingredient list here, paste it, or tap to choose one");
+      dzMain.textContent = t("dz_main_ingredients", "Drop a photo of the ingredient list here, paste it, or click to choose one");
       dzSub.textContent = t("dz_sub_ingredients", "A clear photo of the ingredient list. JPG or PNG.");
       return;
     }
@@ -760,7 +760,7 @@
     if (mode === "nutrition") {
       captureModeTitle.textContent = t("selected_nutrition", "Nutritional facts");
       inputLabel.textContent = t("input_label_nutrition", "Photo of the nutrition table");
-      dzMain.textContent = t("dz_main_nutrition", "Drop a photo of the nutrition table here, paste it, or tap to choose one");
+      dzMain.textContent = t("dz_main_nutrition", "Drop a photo of the nutrition table here, paste it, or click to choose one");
       dzSub.textContent = t("dz_sub_nutrition", "A clear photo of the nutrition table. JPG, PNG, WEBP, HEIC or HEIF.");
       return;
     }
