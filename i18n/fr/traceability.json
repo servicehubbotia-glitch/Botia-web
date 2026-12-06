@@ -12,6 +12,9 @@
   "empty_state": "Aucune donnée de traçabilité n'a été envoyée à cet affichage.",
   "consulted_title": "Sources consultées",
   "warnings_title": "Remarques",
+  "halal_check_title": "Organisme de certification halal",
+  "halal_check_hint": "Si l’emballage porte un logo halal, saisissez le nom ou le sigle de l’organisme de certification qui y figure. BOTIA vérifie s’il apparaît dans les listes officielles de reconnaissance de la Malaisie, de la Turquie et de l’Indonésie. Cela vérifie qui certifie, pas ce produit.",
+  "halal_check_button": "Vérifier",
   "principle": "Une information manquante n'est pas un résultat négatif. BOTIA montre seulement ce que la source confirme. Et uniquement pour le sujet exact et le champ précis indiqués.",
   "disclaimer": "Un code-barres identifie le produit. Les sources vérifient les faits. BOTIA ne complète pas les informations manquantes.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "La source n'a pas pu être consultée. Cela ne signifie pas qu'il n'existe aucune preuve.",
       "INVALID_GTIN": "Le code n'est pas un GTIN valide. Aucune source n'a donc pu être consultée."
     },
-    "contract_error": "Cet élément n'est pas présenté comme vérifié. Certaines données de traçabilité obligatoires manquaient."
+    "contract_error": "Cet élément n'est pas présenté comme vérifié. Certaines données de traçabilité obligatoires manquaient.",
+    "halal_check_empty": "Saisissez le nom ou le sigle qui figure sur le logo halal.",
+    "halal_check_error": "La vérification n’a pas pu être effectuée. Cela ne dit rien sur le produit. Réessayez plus tard."
   }
 }

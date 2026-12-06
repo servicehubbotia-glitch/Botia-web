@@ -12,6 +12,9 @@
   "empty_state": "Bu görünüme izlenebilirlik verisi gönderilmedi.",
   "consulted_title": "Başvurulan kaynaklar",
   "warnings_title": "Notlar",
+  "halal_check_title": "Helal belgelendirme kuruluşu",
+  "halal_check_hint": "Ambalajda helal logosu varsa, üzerinde görünen belgelendirme kuruluşunun adını veya kısaltmasını yazın. BOTIA, kuruluşun Malezya, Türkiye ve Endonezya’nın resmî tanınma listelerinde yer alıp almadığını kontrol eder. Bu, ürünü değil belgelendireni kontrol eder.",
+  "halal_check_button": "Kontrol et",
   "principle": "Eksik bilgi olumsuz bir sonuç değildir. BOTIA yalnızca kaynağın doğruladığı bilgileri gösterir. Bunu sadece belirtilen konu ve kapsam için yapar.",
   "disclaimer": "Barkod ürünü tanımlar. Kaynaklar bilgileri doğrular. BOTIA eksik olanı kendisi doldurmaz.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "Kaynağa ulaşılamadı. Bu, kanıt bulunmadığı anlamına gelmez.",
       "INVALID_GTIN": "Kod geçerli bir GTIN değil. Bu yüzden hiçbir kaynağa başvurulamadı."
     },
-    "contract_error": "Bu öge doğrulanmış olarak gösterilmiyor. Gerekli bazı izlenebilirlik verileri eksikti."
+    "contract_error": "Bu öge doğrulanmış olarak gösterilmiyor. Gerekli bazı izlenebilirlik verileri eksikti.",
+    "halal_check_empty": "Helal logosunda görünen adı veya kısaltmayı yazın.",
+    "halal_check_error": "Kontrol yapılamadı. Bu, ürün hakkında hiçbir şey söylemez. Daha sonra tekrar deneyin."
   }
 }

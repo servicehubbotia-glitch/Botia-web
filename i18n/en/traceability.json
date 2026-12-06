@@ -12,6 +12,9 @@
   "empty_state": "No traceability verification data has been supplied to this view.",
   "consulted_title": "Sources consulted",
   "warnings_title": "Notes",
+  "halal_check_title": "Halal certification body",
+  "halal_check_hint": "If the pack carries a halal logo, type the name or initials of the certification body that appears on it. BOTIA checks whether it appears in the official recognition lists of Malaysia, Türkiye and Indonesia. This checks who certifies, not this product.",
+  "halal_check_button": "Check",
   "principle": "Absence is not a negative verdict. BOTIA only shows what the source supports for the exact subject and scope identified.",
   "disclaimer": "A barcode identifies. Sources verify. BOTIA does not fill the gaps.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "The source could not be consulted. This does not mean that no evidence exists.",
       "INVALID_GTIN": "The code read is not a valid GTIN, so no source could be consulted."
     },
-    "contract_error": "This item was not displayed as verified because required traceability fields were missing."
+    "contract_error": "This item was not displayed as verified because required traceability fields were missing.",
+    "halal_check_empty": "Type the name or initials that appear on the halal logo.",
+    "halal_check_error": "The check could not be completed. This does not mean anything about the product. Try again later."
   }
 }

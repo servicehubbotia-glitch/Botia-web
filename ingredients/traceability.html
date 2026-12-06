@@ -62,6 +62,12 @@ h1{font-size:1.85rem;margin:0 0 12px;line-height:1.2}
 .principle{margin-top:26px;padding:16px;border-left:3px solid var(--accent);background:rgba(230,160,107,.06);color:var(--muted);line-height:1.55;font-size:.86rem}
 .warning{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:13px;color:var(--muted);font-size:.82rem;line-height:1.5}
 .disclaimer{max-width:680px;margin:auto;padding:0 24px 34px;text-align:center;color:var(--soft);font-size:.75rem;line-height:1.5}
+.halal-form{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.halal-form input{flex:1 1 220px;min-width:0;padding:11px 12px;border-radius:12px;border:1px solid var(--lineStrong);background:var(--bg);color:var(--text);font:inherit;font-size:.92rem}
+.halal-form button{padding:11px 16px;border-radius:12px;border:1px solid var(--accent);background:transparent;color:var(--accent2);font:inherit;font-weight:800;font-size:.86rem;cursor:pointer}
+.halal-form button:disabled{opacity:.55;cursor:progress}
+.halal-hint{color:var(--muted);line-height:1.55;font-size:.86rem;margin:0}
+.halal-msg{margin-top:10px;color:var(--muted);font-size:.82rem}
 [hidden]{display:none!important}
 @media(max-width:520px){
   .identity-grid{grid-template-columns:1fr}
@@ -125,6 +131,16 @@ h1{font-size:1.85rem;margin:0 0 12px;line-height:1.2}
   <section id="warnings_section" hidden>
     <div class="section" id="warnings_title">Notes</div>
     <div id="warnings"></div>
+  </section>
+
+  <section class="card" id="halal_check" aria-labelledby="halal_check_title">
+    <div class="label" id="halal_check_title">Halal certification body</div>
+    <p class="halal-hint" id="halal_check_hint">If the pack carries a halal logo, type the name or initials of the certification body that appears on it. BOTIA checks whether it appears in the official recognition lists of Malaysia, Türkiye and Indonesia. This checks who certifies, not this product.</p>
+    <form class="halal-form" id="halal_form" novalidate>
+      <input id="halal_input" name="halal" type="text" maxlength="200" autocomplete="off" spellcheck="false" aria-labelledby="halal_check_title" placeholder="HQC, Halal Correct, HFCE…"/>
+      <button type="submit" id="halal_check_button">Check</button>
+    </form>
+    <div class="halal-msg" id="halal_msg" role="status" aria-live="polite" hidden></div>
   </section>
 
   <div class="principle" id="principle">
