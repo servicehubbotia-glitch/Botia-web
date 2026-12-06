@@ -12,6 +12,9 @@
   "empty_state": "Tidak ada data ketertelusuran yang dikirim ke tampilan ini.",
   "consulted_title": "Sumber yang dikonsultasikan",
   "warnings_title": "Catatan",
+  "halal_check_title": "Lembaga sertifikasi halal",
+  "halal_check_hint": "Jika kemasan memiliki logo halal, ketik nama atau singkatan lembaga sertifikasi yang tercantum di logo itu. BOTIA memeriksa apakah lembaga tersebut ada dalam daftar pengakuan resmi Malaysia, Turki, dan Indonesia. Ini memeriksa siapa yang menyertifikasi, bukan produk ini.",
+  "halal_check_button": "Periksa",
   "principle": "Informasi yang tidak ada bukanlah hasil negatif. BOTIA hanya menunjukkan apa yang dipastikan sumber. Hanya untuk hal dan cakupan yang disebutkan secara tepat.",
   "disclaimer": "Kode batang menunjukkan identitas produk. Sumber informasi memeriksa fakta. BOTIA tidak mengisi informasi yang tidak ada.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "Sumber tidak dapat dikonsultasikan. Ini tidak berarti bahwa tidak ada bukti.",
       "INVALID_GTIN": "Kode ini bukan GTIN yang valid. Karena itu, tidak ada sumber yang bisa diperiksa."
     },
-    "contract_error": "Item ini tidak ditampilkan sebagai terverifikasi. Sebagian data ketertelusuran yang diperlukan tidak ada."
+    "contract_error": "Item ini tidak ditampilkan sebagai terverifikasi. Sebagian data ketertelusuran yang diperlukan tidak ada.",
+    "halal_check_empty": "Ketik nama atau singkatan yang tercantum pada logo halal.",
+    "halal_check_error": "Pemeriksaan tidak dapat dilakukan. Ini tidak menyatakan apa pun tentang produk. Coba lagi nanti."
   }
 }

@@ -12,6 +12,9 @@
   "empty_state": "Nu au fost trimise date de trasabilitate către această vizualizare.",
   "consulted_title": "Surse consultate",
   "warnings_title": "Note",
+  "halal_check_title": "Organism de certificare halal",
+  "halal_check_hint": "Dacă ambalajul are un logo halal, scrie numele sau inițialele organismului de certificare care apare pe el. BOTIA verifică dacă figurează în listele oficiale de recunoaștere ale Malaysiei, Turciei și Indoneziei. Aceasta verifică cine certifică, nu acest produs.",
+  "halal_check_button": "Verifică",
   "principle": "Informațiile lipsă nu reprezintă un rezultat negativ. BOTIA arată doar ce confirmă sursa. Și doar pentru subiectul și domeniul exact menționate.",
   "disclaimer": "Un cod de bare identifică produsul. Sursele verifică faptele. BOTIA nu completează informațiile care lipsesc.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "Sursa nu a putut fi consultată. Aceasta nu înseamnă că nu există dovezi.",
       "INVALID_GTIN": "Codul nu este un GTIN valid. Prin urmare, nu a putut fi consultată nicio sursă."
     },
-    "contract_error": "Acest element nu este afișat ca verificat. Au lipsit unele date de trasabilitate necesare."
+    "contract_error": "Acest element nu este afișat ca verificat. Au lipsit unele date de trasabilitate necesare.",
+    "halal_check_empty": "Scrie numele sau inițialele care apar pe logoul halal.",
+    "halal_check_error": "Verificarea nu a putut fi efectuată. Asta nu spune nimic despre produs. Încearcă mai târziu."
   }
 }

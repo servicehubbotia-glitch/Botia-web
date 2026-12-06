@@ -73,8 +73,14 @@
       INVALID_GTIN:
         "The code read is not a valid GTIN, so no source could be consulted."
     },
-    contract_error: "This item was not displayed as verified because required traceability fields were missing."
+    contract_error: "This item was not displayed as verified because required traceability fields were missing.",
+    halal_check_empty: "Type the name or initials that appear on the halal logo.",
+    halal_check_error: "The check could not be completed. This does not mean anything about the product. Try again later."
   };
+
+  // Servicio de trazabilidad (Cloud Run). Solo acepta peticiones desde
+  // botia-safefood.com.
+  const SERVICE_URL = "https://botia-traceability-888782651551.europe-west1.run.app";
 
   const params = new URLSearchParams(location.search);
   const lang = BotiaRoutes.language;
@@ -460,8 +466,11 @@
     });
   };
 
+  let lastPayload = null;
+
   const renderPayload = data => {
     const payload = data && typeof data === "object" ? data : queryFallback();
+    lastPayload = payload;
 
     renderIdentity(payload);
 
@@ -523,9 +532,50 @@
   document.addEventListener("botia:traceability-ready", onRuntimeData);
   document.addEventListener("botia:traceability-updated", onRuntimeData);
 
+  // ── Certificador halal escrito por la persona ─────────────────────
+  // Consulta el servicio con el texto del logotipo y añade el resultado
+  // (registro "halal-certifier") a lo que ya se muestra, sin tocar el resto.
+  const checkHalal = async event => {
+    event.preventDefault();
+    const input = el("halal_input");
+    const button = el("halal_check_button");
+    const msg = el("halal_msg");
+    const typed = clean(input?.value).slice(0, 200);
+    msg.hidden = true;
+    if (!typed) {
+      msg.textContent = text.halal_check_empty;
+      msg.hidden = false;
+      return;
+    }
+    const halalText = /\b(halal|halaal|helal)\b|حلال/i.test(typed) ? typed : `halal ${typed}`;
+    const base = lastPayload && typeof lastPayload === "object" ? lastPayload : queryFallback();
+    const query = new URLSearchParams({ halal: halalText, halal_source: "typed", lang });
+    const gtin = clean(base.query?.gtin || params.get("gtin"));
+    if (gtin) query.set("gtin", gtin);
+    button.disabled = true;
+    try {
+      const response = await fetch(`${SERVICE_URL}/?${query.toString()}`, { cache: "no-store" });
+      if (!response.ok) throw new Error(`traceability ${response.status}`);
+      const result = await response.json();
+      const found = (result.records || []).filter(r => r && r.id === "halal-certifier");
+      const kept = (Array.isArray(base.records) ? base.records : []).filter(r => r && r.id !== "halal-certifier");
+      const seen = new Set((base.consulted_sources || []).map(c => c && c.name));
+      const consulted = [...(base.consulted_sources || []),
+        ...(result.consulted_sources || []).filter(c => c && !seen.has(c.name))];
+      renderPayload({ ...base, records: [...kept, ...found], consulted_sources: consulted });
+      el("records_title")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (_) {
+      msg.textContent = text.halal_check_error;
+      msg.hidden = false;
+    } finally {
+      button.disabled = false;
+    }
+  };
+
   const init = async () => {
     await ensureLabels();
     renderPayload(getPayload() || queryFallback());
+    el("halal_form")?.addEventListener("submit", checkHalal);
   };
 
   if (document.readyState === "loading") {
