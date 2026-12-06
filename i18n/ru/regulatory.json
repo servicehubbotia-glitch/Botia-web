@@ -44,8 +44,8 @@
   "_meta": {
     "module": "regulatory",
     "document_cutoff": "2026-09-12",
-    "records": 491,
-    "ingredients": 99,
+    "records": 494,
+    "ingredients": 100,
     "language": "ru",
     "record_revalidations": {
       "2026-10-27": {
@@ -57,6 +57,16 @@
         ],
         "source_celex": "02023R0915-20260819",
         "scope": "Citation update after M11 comparison; mercury terminology corrected. The global document_cutoff remains unchanged."
+      }
+    },
+    "record_additions": {
+      "2026-12-06": {
+        "record_ids": [
+          "REG-0492",
+          "REG-0493",
+          "REG-0494"
+        ],
+        "scope": "E424 curdlan: Regulation (EU) 2026/2298; Regulations (EC) 1333/2008 and (EU) 231/2012 consolidated 2026-11-08; EFSA 2024 opinion. The global document_cutoff remains unchanged."
       }
     }
   },
@@ -8901,6 +8911,60 @@
       "verification_status": "ПОЛНОСТЬЮ ПРОВЕРЕНО",
       "notes": null,
       "record_id": "REG-0491"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "Курдлан",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "Европейский союз",
+      "authority": "Европейский парламент и Совет / Европейская комиссия",
+      "measure_type": "Условное разрешение",
+      "measure_status": "Действует",
+      "scope": "Применение в продуктах по перечню ЕС",
+      "exact_measure": "Курдлан E424 включён в перечень ЕС только для категорий продуктов, максимальных уровней и других условий, указанных в Регламенте (EC) № 1333/2008 с изменениями, внесёнными Регламентом (ЕС) 2026/2298.",
+      "date": "Консолидированная версия 2026-11-08",
+      "official_source_title": "Регламент (EC) № 1333/2008 — E424 в перечне ЕС — консолидированная версия 8 ноября 2026",
+      "official_source_URL": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-11-08/eng",
+      "verification_status": "ПОЛНОСТЬЮ ПРОВЕРЕНО",
+      "notes": null,
+      "record_id": "REG-0492"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "Курдлан",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "Европейский союз",
+      "authority": "Европейская комиссия",
+      "measure_type": "Спецификация идентичности и чистоты",
+      "measure_status": "Действующая",
+      "scope": "Спецификации разрешённой добавки E424 курдлан",
+      "exact_measure": "Регламент (ЕС) № 231/2012 с изменениями, внесёнными Регламентом (ЕС) 2026/2298, устанавливает официальные спецификации подлинности и чистоты курдлана E424.",
+      "date": "Консолидированная версия 2026-11-08",
+      "official_source_title": "Регламент Комиссии (ЕС) № 231/2012",
+      "official_source_URL": "https://eur-lex.europa.eu/eli/reg/2012/231/2026-11-08/eng",
+      "verification_status": "ПОЛНОСТЬЮ ПРОВЕРЕНО",
+      "notes": null,
+      "record_id": "REG-0493"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "Курдлан",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "Европейский союз",
+      "authority": "Европейское агентство по безопасности продуктов питания (EFSA)",
+      "measure_type": "Официальная научная оценка",
+      "measure_status": "Опубликовано",
+      "scope": "Курдлан как новая пищевая добавка",
+      "exact_measure": "EFSA пришло к выводу, что при предложенных способах и уровнях применения курдлан не вызывает опасений по безопасности. Использован подход на основе предела безопасности (margin of exposure). Из-за ограничений данных ДСП установить не удалось.",
+      "date": "2024",
+      "official_source_title": "EFSA — Оценка безопасности курдлана как пищевой добавки, 2024 — DOI 10.2903/j.efsa.2024.8985",
+      "official_source_URL": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8985",
+      "verification_status": "ПОЛНОСТЬЮ ПРОВЕРЕНО",
+      "notes": null,
+      "record_id": "REG-0494"
     }
   ]
 }

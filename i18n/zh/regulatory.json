@@ -44,8 +44,8 @@
   "_meta": {
     "module": "regulatory",
     "document_cutoff": "2026-09-12",
-    "records": 491,
-    "ingredients": 99,
+    "records": 494,
+    "ingredients": 100,
     "language": "zh",
     "record_revalidations": {
       "2026-10-27": {
@@ -57,6 +57,16 @@
         ],
         "source_celex": "02023R0915-20260819",
         "scope": "Citation update after M11 comparison; mercury terminology corrected. The global document_cutoff remains unchanged."
+      }
+    },
+    "record_additions": {
+      "2026-12-06": {
+        "record_ids": [
+          "REG-0492",
+          "REG-0493",
+          "REG-0494"
+        ],
+        "scope": "E424 curdlan: Regulation (EU) 2026/2298; Regulations (EC) 1333/2008 and (EU) 231/2012 consolidated 2026-11-08; EFSA 2024 opinion. The global document_cutoff remains unchanged."
       }
     }
   },
@@ -8901,6 +8911,60 @@
       "verification_status": "完全验证",
       "notes": null,
       "record_id": "REG-0491"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "可得然胶",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "欧盟",
+      "authority": "欧洲议会和理事会 / 欧盟委员会",
+      "measure_type": "有条件授权",
+      "measure_status": "现行",
+      "scope": "欧盟清单所列的食品用途",
+      "exact_measure": "E424可得然胶仅在经法规 (EU) 2026/2298 修订的法规 (EC) No 1333/2008 规定的食品类别、最高用量及其他条件下列入欧盟清单。",
+      "date": "合并文本 2026-11-08",
+      "official_source_title": "欧盟法规 (EC) No 1333/2008 — 欧盟清单中的 E424 — 2026年11月8日合并文本",
+      "official_source_URL": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-11-08/eng",
+      "verification_status": "完全验证",
+      "notes": null,
+      "record_id": "REG-0492"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "可得然胶",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "欧盟",
+      "authority": "欧盟委员会",
+      "measure_type": "身份和纯度规范",
+      "measure_status": "现行",
+      "scope": "已批准添加剂E424可得然胶的规格",
+      "exact_measure": "经法规 (EU) 2026/2298 修订的法规 (EU) No 231/2012 规定了E424可得然胶的官方鉴别和纯度规格。",
+      "date": "合并文本 2026-11-08",
+      "official_source_title": "欧盟委员会法规 (EU) No 231/2012",
+      "official_source_URL": "https://eur-lex.europa.eu/eli/reg/2012/231/2026-11-08/eng",
+      "verification_status": "完全验证",
+      "notes": null,
+      "record_id": "REG-0493"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "可得然胶",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "欧盟",
+      "authority": "欧洲食品安全局 (EFSA)",
+      "measure_type": "官方科学评估",
+      "measure_status": "已发布",
+      "scope": "可得然胶作为新食品添加剂",
+      "exact_measure": "EFSA得出结论：在拟议的用途和使用水平下，可得然胶不存在安全问题。评估采用了暴露限值方法。由于数据存在局限，无法推导出ADI。",
+      "date": "2024",
+      "official_source_title": "EFSA — 可得然胶作为食品添加剂的安全性评估，2024 — DOI 10.2903/j.efsa.2024.8985",
+      "official_source_URL": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8985",
+      "verification_status": "完全验证",
+      "notes": null,
+      "record_id": "REG-0494"
     }
   ]
 }

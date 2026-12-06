@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+<script src="/botia/assets/js/locale-routes.js"></script>
+<!-- Apply the saved/system theme before styles or body content can paint. -->
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('botia-theme'); } catch (_) {}
+  if (theme !== 'light' && theme !== 'dark') theme = null;
+  window.__botiaThemePreference = theme;
+  theme = theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+}());
+</script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>BOTIA — Curdlan | Texture</title>
+
+  <meta property="og:title" content="BOTIA — Curdlan">
+  <meta property="og:description" content="A polysaccharide made by bacterial fermentation, used as a gelling agent, firming agent, stabiliser and thickener. Authorised in the EU as E424 since November 2026.">
+  <meta property="og:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+  <meta property="og:url" content="https://www.botia-safefood.com/ingredients/curdlan.html">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BOTIA — Curdlan">
+  <meta name="twitter:description" content="A polysaccharide made by bacterial fermentation, used as a gelling agent, firming agent, stabiliser and thickener. Authorised in the EU as E424 since November 2026.">
+  <meta name="twitter:image" content="https://www.botia-safefood.com/botia_jar_512.png">
+
+  <link rel="canonical" href="https://www.botia-safefood.com/ingredients/curdlan.html" />
+
+  <meta name="description" content="BOTIA — Curdlan: A polysaccharide made by bacterial fermentation, used as a gelling agent, firming agent, stabiliser and thickener. Authorised in the EU as E424 since November 2026.">
+
+  <link rel="dns-prefetch" href="https://eur-lex.europa.eu">
+  <link rel="dns-prefetch" href="https://efsa.onlinelibrary.wiley.com">
+
+  <link rel="preconnect" href="https://eur-lex.europa.eu">
+  <link rel="preconnect" href="https://efsa.onlinelibrary.wiley.com">
+
+  <link rel="icon" type="image/png" href="/botia_jar_512.png" />
+
+  <link rel="preload" href="/botia-landing.css" as="style">
+  <link rel="stylesheet" href="/botia-landing.css" />
+
+  <link rel="preload" href="/botia/assets/botia-pages.css" as="style">
+  <link rel="stylesheet" href="/botia/assets/botia-pages.css" />
+
+  <style>
+    .landing { max-width:680px; margin:0 auto; padding:8px 16px 20px; }
+    .hero { padding:12px 0 0; text-align:center; }
+    .hero img { width:144px; height:144px; margin-bottom:12px; }
+    .hero h1 { font-size:1.6rem; color:var(--botia-text); margin-bottom:4px; }
+    .e-code { font-size:.9rem; color:var(--botia-accent); margin-bottom:4px; }
+    .aliases { font-size:.8rem; color:var(--botia-text-subtle); margin-bottom:8px; }
+    .section { margin-bottom:14px; }
+    .section-title { font-size:1.2rem; color:var(--botia-accent); margin-bottom:8px; }
+    .section-intro { font-size:.95rem; color:var(--botia-text-muted); line-height:1.6; }
+
+    .layer-badge {
+      display:inline-block;
+      padding:3px 12px;
+      border-radius:20px;
+      font-size:.75rem;
+      font-weight:700;
+      margin:3px;
+      text-transform:uppercase;
+      letter-spacing:.5px;
+    }
+
+    .layer-muslim { background:var(--botia-layer-muslim); color:#fff; }
+    .layer-animal { background:var(--botia-layer-animal); color:#fff; }
+    .layer-woman { background:var(--botia-layer-woman); color:#fff; }
+    .layer-sugar { background:var(--botia-layer-sugar); color:#fff; }
+    .layer-sweetener { background:var(--botia-layer-sweetener); color:#fff; }
+    .layer-texture { background:var(--botia-layer-texture); color:#fff; }
+    .layer-flavour { background:var(--botia-layer-flavour); color:#fff; }
+    .layer-enumbers { background:var(--botia-layer-enumbers); color:#fff; }
+
+    .can-cannot {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+      margin:20px 0;
+    }
+
+    @media (max-width:500px) {
+      .can-cannot { grid-template-columns:1fr; }
+    }
+
+    .can-box,
+    .cannot-box {
+      background:rgba(var(--botia-surface-rgb), .9);
+      border-radius:12px;
+      padding:16px;
+    }
+
+    .can-box { border:1px solid rgba(100,180,100,.4); }
+    .cannot-box { border:1px solid rgba(180,100,100,.4); }
+
+    .can-box h4,
+    .cannot-box h4 {
+      color:var(--botia-text);
+      margin-bottom:8px;
+      font-size:.95rem;
+    }
+
+    .can-box li,
+    .cannot-box li {
+      font-size:.85rem;
+      color:var(--botia-text-muted);
+      padding-left:20px;
+      position:relative;
+      margin-bottom:4px;
+      list-style:none;
+    }
+
+    .can-box li::before { content:"✅"; position:absolute; left:0; }
+    .cannot-box li::before { content:"❌"; position:absolute; left:0; }
+
+    .sources-list { list-style:none; padding:0; }
+    .sources-list li { margin-bottom:8px; }
+
+    .sources-list a {
+      color:var(--botia-accent);
+      font-size:.9rem;
+      text-decoration:none;
+    }
+
+    .sources-list a:hover { text-decoration:underline; }
+
+    .closing { text-align:center; padding:20px 0; }
+
+    .cta-button {
+      display:inline-block;
+      background:rgba(190,122,72,.20);
+      color:var(--botia-text-soft);
+      padding:10px 24px;
+      border-radius:8px;
+      text-decoration:none;
+      border:1px solid rgba(190,122,72,.40);
+      margin-top:16px;
+    }
+
+    .hero + .section {
+      margin-top:0 !important;
+    }
+  </style>
+
+  <link rel="alternate" hreflang="en" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=en">
+  <link rel="alternate" hreflang="es" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=es">
+  <link rel="alternate" hreflang="ar" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=ar">
+  <link rel="alternate" hreflang="de" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=de">
+  <link rel="alternate" hreflang="fr" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=fr">
+  <link rel="alternate" hreflang="nl" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=nl">
+  <link rel="alternate" hreflang="it" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=it">
+  <link rel="alternate" hreflang="pt" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=pt">
+  <link rel="alternate" hreflang="pl" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=pl">
+  <link rel="alternate" hreflang="ro" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=ro">
+  <link rel="alternate" hreflang="ru" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=ru">
+  <link rel="alternate" hreflang="tr" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=tr">
+  <link rel="alternate" hreflang="zh" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=zh">
+  <link rel="alternate" hreflang="id" href="https://www.botia-safefood.com/ingredients/curdlan.html?lang=id">
+  <link rel="alternate" hreflang="x-default" href="https://www.botia-safefood.com/ingredients/curdlan.html">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "BOTIA — Curdlan",
+    "description": "A polysaccharide made by bacterial fermentation, used as a gelling agent, firming agent, stabiliser and thickener. Authorised in the EU as E424 since November 2026.",
+    "url": "https://www.botia-safefood.com/ingredients/curdlan.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "BOTIA Food Transparency"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="/botia/assets/menu.css">
+  <script src="/botia/assets/js/menu.js"></script>
+  <link rel="stylesheet" href="/botia/assets/footer.css">
+<link rel="stylesheet" href="/botia/assets/theme.css"/>
+<script defer src="/botia/assets/js/theme.js"></script>
+</head>
+
+<body data-botia-module="curdlan" class="has-botia-header">
+
+  <button id="menuBtn" aria-label="Menu">☰</button>
+
+  <div class="botia-header-bar">
+    <div class="botia-nav-left">
+      <a href="/">
+        <img class="nav-logo" src="/botia_jar_512.png" alt="BOTIA" style="width:28px;height:28px;">
+      </a>
+    </div>
+
+    <div class="lang-switcher">
+
+      <label
+        for="lang-select"
+        class="sr-only"
+        style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);"
+      >
+        Select language
+      </label>
+
+      <select id="lang-select" onchange="cambiarIdioma(this.value)" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="nl">Nederlands</option>
+        <option value="pl">Polski</option>
+        <option value="pt">Português</option>
+        <option value="ro">Română</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="zh">中文</option>
+      </select>
+
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link"
+     style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+    Skip to main content
+  </a>
+
+  <main class="landing" id="main-content">
+
+    <section class="hero">
+
+      <h1 id="name">Curdlan</h1>
+
+      <p class="e-code" id="e_code">E424</p>
+
+      <p class="aliases" id="aliases">E424, E 424, INS 424, curdlan, curdlano, curdlane, curdlana, kurdlan, kürdlan, 可得然胶, 커드란, курдлан</p>
+
+      <div id="layers_container"></div>
+
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="what_is_title">What it is</h2>
+
+      <p class="section-intro" id="what_is">Curdlan is used to thicken foods and to make them gel. It is also a stabiliser and firming agent. It is a long chain of glucose units (a polysaccharide). Bacteria of the species Rhizobium radiobacter make it by fermentation. When heated in water, it forms a gel. Some of these gels stay firm after cooling.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="why_botia_title">Why BOTIA flags it</h2>
+
+      <p class="section-intro" id="why_botia">Curdlan is new in the EU list. It was authorised as E424 in October 2026. EFSA found no safety concern at the proposed uses and levels. EFSA could not set an acceptable daily intake (ADI), because the data had limitations. The body does not absorb curdlan. Gut bacteria break it down. At high doses in animal studies, it caused soft stools, as indigestible fibres do.</p>
+    </section>
+
+    <section class="section">
+
+      <div class="can-cannot">
+
+        <div class="can-box">
+          <h4 id="can_title">BOTIA CAN</h4>
+
+          <ul>
+            <li id="can_1">Identify E424 or curdlan when declared on the label.</li>
+
+            <li id="can_2">
+              Trigger the E-number and texture information layers.
+            </li>
+          </ul>
+        </div>
+
+        <div class="cannot-box">
+          <h4 id="cannot_title">BOTIA CANNOT</h4>
+
+          <ul>
+            <li id="cannot_1">Tell how much curdlan the food contains.</li>
+
+            <li id="cannot_2">Check whether curdlan is authorised in that food category, or at what maximum level. The label does not show this.</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="sources_title">Sources</h2>
+      <ul class="sources-list" id="sources_container"></ul>
+    </section>
+
+    <section class="closing">
+      <a href="/" class="cta-button" id="back-button">← Back</a>
+    </section>
+
+  </main>
+
+  <script src="/botia/assets/js/i18n-loader.js" defer></script>
+  <script src="/botia/assets/js/botia-chat.js"></script>
+  <script src="/botia/assets/js/footer.js?v=20260817-1502"></script>
+
+</body>
+</html>
