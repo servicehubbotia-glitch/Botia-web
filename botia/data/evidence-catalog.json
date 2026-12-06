@@ -14,7 +14,14 @@
       "findings": "B01–B11",
       "scope": "Bibliographic corrections; earlier generation metadata describes the previous full snapshot."
     },
-    "previous_snapshot_source_content_sha256": "a6f2d593a1413c883c6bc320c97220559a2a30208092cc1f3e3b78c664f50962"
+    "previous_snapshot_source_content_sha256": "a6f2d593a1413c883c6bc320c97220559a2a30208092cc1f3e3b78c664f50962",
+    "incremental_additions": {
+      "date": "2026-12-06",
+      "ingredients": [
+        "curdlan"
+      ],
+      "scope": "E424 curdlan added from BOTIA-Knowledge-Base records 498 and 500 (branch orden-avisos); the EFSA 2024 opinion is not yet catalogued."
+    }
   },
   "ingredients": {
     "acesulfame_k": {
@@ -1610,6 +1617,45 @@
           "label": "Regulation (EC) No 1333/2008 — E427 in the Union list — consolidated 18 August 2026",
           "official_url": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-08-18/eng",
           "catalog_path": "official/eu-regulations/EU_Regulation-1333-2008_2026_CONSOLIDATED-2026-08-18.xhtml"
+        }
+      ]
+    },
+    "curdlan": {
+      "name": "Curdlan",
+      "e_code": "E424",
+      "sources": [
+        {
+          "title": "Commission Regulation (EU) 2026/2298 of 16 October 2026 amending Annex II to Regulation (EC) No 1333/2008 and the Annex to Commission Regulation (EU) No 231/2012 as regards the use of curdlan",
+          "author": "European Commission",
+          "date": "2026-10-16",
+          "version": "Acto modificador original; CELEX 32026R2298; OJ L, 2026/2298, 19.10.2026",
+          "jurisdiction": "Unión Europea",
+          "subject": "Aditivos: autorización y especificaciones del E 424 curdlan",
+          "document_status": "VIGENTE",
+          "verification_status": "VERIFICADO",
+          "label": "Commission Regulation (EU) 2026/2298 — authorisation of curdlan (E424)",
+          "official_url": "https://eur-lex.europa.eu/eli/reg/2026/2298/oj",
+          "catalog_path": "official/eu-regulations/EU_Regulation-2026-2298_2026.xhtml"
+        },
+        {
+          "title": "Consolidated text: Regulation (EC) No 1333/2008 on food additives",
+          "author": "European Parliament and Council of the European Union",
+          "date": "2026-11-08",
+          "version": "Consolidated text; CELEX 02008R1333-20261108",
+          "jurisdiction": "Unión Europea",
+          "subject": "Aditivos alimentarios",
+          "document_status": "VIGENTE",
+          "verification_status": "VERIFICADO",
+          "label": "Regulation (EC) No 1333/2008 — E424 in the Union list — consolidated 8 November 2026",
+          "official_url": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-11-08/eng",
+          "catalog_path": "official/eu-regulations/EU_Regulation-1333-2008_2026_CONSOLIDATED-2026-11-08.xhtml"
+        },
+        {
+          "label": "EFSA (2024) — Safety evaluation of curdlan as a food additive — DOI 10.2903/j.efsa.2024.8985",
+          "title": "EFSA (2024) — Safety evaluation of curdlan as a food additive — DOI 10.2903/j.efsa.2024.8985",
+          "official_url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8985",
+          "catalog_path": null,
+          "verification_status": "NO CATALOGADO"
         }
       ]
     },

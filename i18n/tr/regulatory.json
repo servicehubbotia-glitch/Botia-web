@@ -44,8 +44,8 @@
   "_meta": {
     "module": "regulatory",
     "document_cutoff": "2026-09-12",
-    "records": 491,
-    "ingredients": 99,
+    "records": 494,
+    "ingredients": 100,
     "language": "tr",
     "record_revalidations": {
       "2026-10-27": {
@@ -57,6 +57,16 @@
         ],
         "source_celex": "02023R0915-20260819",
         "scope": "Citation update after M11 comparison; mercury terminology corrected. The global document_cutoff remains unchanged."
+      }
+    },
+    "record_additions": {
+      "2026-12-06": {
+        "record_ids": [
+          "REG-0492",
+          "REG-0493",
+          "REG-0494"
+        ],
+        "scope": "E424 curdlan: Regulation (EU) 2026/2298; Regulations (EC) 1333/2008 and (EU) 231/2012 consolidated 2026-11-08; EFSA 2024 opinion. The global document_cutoff remains unchanged."
       }
     }
   },
@@ -8901,6 +8911,60 @@
       "verification_status": "TAM DOĞRULANMIŞ",
       "notes": null,
       "record_id": "REG-0491"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "Kürdlan",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "Avrupa Birliği",
+      "authority": "Avrupa Parlamentosu ve Konseyi / Avrupa Komisyonu",
+      "measure_type": "Koşullu yetkilendirme",
+      "measure_status": "Güncel",
+      "scope": "Birlik listesinde yer alan gıda kullanımları",
+      "exact_measure": "E424 kürdlan, Birlik listesine yalnızca (AB) 2026/2298 sayılı Tüzükle değiştirilen (EC) No 1333/2008 sayılı Tüzükte belirtilen gıda kategorileri, en yüksek miktarlar ve diğer koşullar için alınmıştır.",
+      "date": "Konsolide metin 2026-11-08",
+      "official_source_title": "Gıda katkı maddelerine ilişkin (EC) No 1333/2008 Tüzüğü — Birlik listesinde E424 — 8 Kasım 2026",
+      "official_source_URL": "https://eur-lex.europa.eu/eli/reg/2008/1333/2026-11-08/eng",
+      "verification_status": "TAM DOĞRULANMIŞ",
+      "notes": null,
+      "record_id": "REG-0492"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "Kürdlan",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "Avrupa Birliği",
+      "authority": "Avrupa Komisyonu",
+      "measure_type": "Kimlik ve saflık spesifikasyonu",
+      "measure_status": "Güncel",
+      "scope": "İzinli katkı maddesi E424 kürdlanın spesifikasyonları",
+      "exact_measure": "(AB) 2026/2298 sayılı Tüzükle değiştirilen (AB) No 231/2012 sayılı Tüzük, E424 kürdlanın resmi kimlik ve saflık spesifikasyonlarını belirler.",
+      "date": "Konsolide metin 2026-11-08",
+      "official_source_title": "Komisyon Tüzüğü (AB) No 231/2012",
+      "official_source_URL": "https://eur-lex.europa.eu/eli/reg/2012/231/2026-11-08/eng",
+      "verification_status": "TAM DOĞRULANMIŞ",
+      "notes": null,
+      "record_id": "REG-0493"
+    },
+    {
+      "ingredient_slug": "curdlan",
+      "ingredient_name": "Kürdlan",
+      "e_code_or_INS": "E424",
+      "BOTIA_URL": "https://www.botia-safefood.com/ingredients/curdlan.html",
+      "jurisdiction_or_scope": "Avrupa Birliği",
+      "authority": "Avrupa Gıda Güvenliği Otoritesi (EFSA)",
+      "measure_type": "Resmî bilimsel değerlendirme",
+      "measure_status": "Yayımlanmış",
+      "scope": "Yeni gıda katkı maddesi olarak kürdlan",
+      "exact_measure": "EFSA, önerilen kullanımlarda ve kullanım düzeylerinde kürdlan için bir güvenlik endişesi olmadığı sonucuna vardı. Maruziyet marjı yaklaşımını uyguladı. Verilerdeki sınırlamalar nedeniyle ADI belirlenemedi.",
+      "date": "2024",
+      "official_source_title": "EFSA — Kürdlanın gıda katkı maddesi olarak güvenlik değerlendirmesi, 2024 — DOI 10.2903/j.efsa.2024.8985",
+      "official_source_URL": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8985",
+      "verification_status": "TAM DOĞRULANMIŞ",
+      "notes": null,
+      "record_id": "REG-0494"
     }
   ]
 }
