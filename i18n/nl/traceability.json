@@ -12,6 +12,9 @@
   "empty_state": "Er zijn geen traceerbaarheidsgegevens naar deze weergave gestuurd.",
   "consulted_title": "Geraadpleegde bronnen",
   "warnings_title": "Opmerkingen",
+  "halal_check_title": "Halal-certificeringsinstelling",
+  "halal_check_hint": "Als de verpakking een halal-logo heeft, typ dan de naam of de afkorting van de certificeringsinstelling die erop staat. BOTIA controleert of die op de officiële erkenningslijsten van Maleisië, Turkije en Indonesië staat. Dit controleert wie certificeert, niet dit product.",
+  "halal_check_button": "Controleren",
   "principle": "Ontbrekende informatie is geen negatief resultaat. BOTIA toont alleen wat de bron bevestigt. En alleen voor het precies genoemde onderwerp en toepassingsgebied.",
   "disclaimer": "Een streepjescode identificeert het product. Bronnen controleren de feiten. BOTIA vult ontbrekende informatie niet in.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "De bron kon niet worden geraadpleegd. Dat betekent niet dat er geen bewijs bestaat.",
       "INVALID_GTIN": "De code is geen geldige GTIN. Daarom kon geen bron worden geraadpleegd."
     },
-    "contract_error": "Dit item wordt niet als geverifieerd getoond. Sommige verplichte traceerbaarheidsgegevens ontbraken."
+    "contract_error": "Dit item wordt niet als geverifieerd getoond. Sommige verplichte traceerbaarheidsgegevens ontbraken.",
+    "halal_check_empty": "Typ de naam of de afkorting die op het halal-logo staat.",
+    "halal_check_error": "De controle kon niet worden uitgevoerd. Dat zegt niets over het product. Probeer het later opnieuw."
   }
 }

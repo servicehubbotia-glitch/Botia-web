@@ -12,6 +12,9 @@
   "empty_state": "An diese Ansicht wurden keine Daten zur Rückverfolgbarkeit gesendet.",
   "consulted_title": "Konsultierte Quellen",
   "warnings_title": "Hinweise",
+  "halal_check_title": "Halal-Zertifizierungsstelle",
+  "halal_check_hint": "Wenn die Verpackung ein Halal-Logo trägt, gib den Namen oder die Abkürzung der Zertifizierungsstelle ein, die darauf steht. BOTIA prüft, ob sie in den amtlichen Anerkennungslisten Malaysias, der Türkei und Indonesiens steht. Damit wird geprüft, wer zertifiziert, nicht dieses Produkt.",
+  "halal_check_button": "Prüfen",
   "principle": "Fehlende Informationen sind kein negatives Ergebnis. BOTIA zeigt nur, was die Quelle bestätigt. Und nur für den genau genannten Gegenstand und Umfang.",
   "disclaimer": "Ein Barcode kennzeichnet das Produkt. Quellen prüfen die Fakten. BOTIA ergänzt nicht, was fehlt.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "Die Quelle konnte nicht abgefragt werden. Das bedeutet nicht, dass keine Belege existieren.",
       "INVALID_GTIN": "Der Code ist keine gültige GTIN. Deshalb konnte keine Quelle abgefragt werden."
     },
-    "contract_error": "Dieses Element wird nicht als geprüft angezeigt. Einige erforderliche Daten zur Rückverfolgbarkeit fehlten."
+    "contract_error": "Dieses Element wird nicht als geprüft angezeigt. Einige erforderliche Daten zur Rückverfolgbarkeit fehlten.",
+    "halal_check_empty": "Gib den Namen oder die Abkürzung auf dem Halal-Logo ein.",
+    "halal_check_error": "Die Prüfung konnte nicht durchgeführt werden. Das sagt nichts über das Produkt aus. Versuche es später erneut."
   }
 }

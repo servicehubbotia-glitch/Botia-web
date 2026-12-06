@@ -12,6 +12,9 @@
   "empty_state": "Do tego widoku nie przesłano danych o identyfikowalności.",
   "consulted_title": "Wykorzystane źródła",
   "warnings_title": "Uwagi",
+  "halal_check_title": "Jednostka certyfikująca halal",
+  "halal_check_hint": "Jeśli na opakowaniu jest logo halal, wpisz nazwę lub skrót jednostki certyfikującej, która się na nim znajduje. BOTIA sprawdza, czy figuruje ona w oficjalnych wykazach uznania Malezji, Turcji i Indonezji. To sprawdza, kto certyfikuje, a nie ten produkt.",
+  "halal_check_button": "Sprawdź",
   "principle": "Brak informacji nie jest wynikiem negatywnym. BOTIA pokazuje tylko to, co potwierdza źródło. I tylko dla dokładnie wskazanego przedmiotu i zakresu.",
   "disclaimer": "Kod kreskowy identyfikuje produkt. Źródła sprawdzają fakty. BOTIA nie uzupełnia brakujących informacji.",
   "runtime": {
@@ -56,6 +59,8 @@
       "SOURCE_UNAVAILABLE": "Nie udało się sprawdzić źródła. Nie oznacza to, że dowody nie istnieją.",
       "INVALID_GTIN": "Kod nie jest prawidłowym GTIN. Dlatego nie można było sprawdzić żadnego źródła."
     },
-    "contract_error": "Ta pozycja nie jest pokazana jako zweryfikowana. Brakowało niektórych wymaganych danych o identyfikowalności."
+    "contract_error": "Ta pozycja nie jest pokazana jako zweryfikowana. Brakowało niektórych wymaganych danych o identyfikowalności.",
+    "halal_check_empty": "Wpisz nazwę lub skrót widoczny na logo halal.",
+    "halal_check_error": "Nie udało się przeprowadzić sprawdzenia. Nie mówi to nic o produkcie. Spróbuj ponownie później."
   }
 }
