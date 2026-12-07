@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4a1622">
+<title>BOTIA, eenvoudig uitgelegd · Paloma García Muley</title>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<link rel="alternate" hreflang="nl" href="nl.html">
+<meta name="description" content="Wat BOTIA is, hoe het werkt, de modules, traceerbaarheid en wat er nog komt.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap');
+:root{--ink:#2a1a1f;--muted:#6b5a5e;--wine:#6b1e2e;--wine-dark:#4a1622;--gold:#b8892f;--gold-soft:#f3e6c8;--paper:#fbf8f3;--card:#fff;--line:#e8dfd2;--teal:#0f6e56;--teal-soft:#e1f5ee;--plum:#534ab7;--plum-soft:#eeedfe;--serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--wine)}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px}
+p{margin:0 0 1em}.lead{font-size:19px;color:var(--muted);max-width:720px}
+.kicker{font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+header.hero{background:var(--wine-dark);color:#fbf1e6;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center;padding:64px 0 56px}
+.hero h1{font-size:clamp(38px,5.4vw,64px);color:#fff}.hero h1 em{font-style:normal;color:#e9c77b}
+.hero p{font-size:19px;color:#ead9cf;max-width:600px}
+.hero img{width:100%;max-width:300px;justify-self:center}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.facts li{border:1px solid rgba(233,199,123,.45);border-radius:999px;padding:6px 14px;font-size:14px;color:#f3e3c9}
+nav.toc{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav.toc .wrap{display:flex;gap:22px;overflow-x:auto;padding:12px 0;white-space:nowrap}
+nav.toc a{text-decoration:none;font-size:14px;font-weight:600;color:var(--muted)}nav.toc a:hover{color:var(--wine)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}section:nth-of-type(even){background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+section:nth-of-type(even) .card{background:var(--paper)}
+.compare .card h3{font-size:19px}.compare .them{opacity:.85}.compare .us{border:2px solid var(--wine)}
+.compare ul{margin:0;padding-left:20px}.compare li{margin-bottom:6px}
+.croquis{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:28px 0}
+.croquis svg{width:100%;max-width:720px;margin:auto;height:auto;display:block}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:28px}
+.step figure{margin:0}.step img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#fff}
+.step figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.4}.step b{display:block;color:var(--ink);font-size:15px}
+.modgroup{margin-top:30px}.modgroup>h3{display:flex;align-items:center;gap:10px}
+.tag{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 8px}
+.tag.ev{background:var(--teal-soft);color:var(--teal)}.tag.ch{background:var(--plum-soft);color:var(--plum)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:14px}
+.mod{display:flex;gap:14px;align-items:flex-start}.mod img{width:58px;height:58px;flex:none}
+.mod h4{margin:0 0 4px;font-size:17px}.mod p{font-size:15px;color:var(--muted);margin:0}
+.src{font-size:13px;color:var(--teal);font-weight:600;margin-top:6px;display:block}.mod.c .src{color:var(--plum)}
+.note{border-left:4px solid var(--gold);background:var(--gold-soft);padding:14px 18px;border-radius:0 10px 10px 0;margin:24px 0 0;font-size:16px}
+.twocol{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.twocol img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.shots2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.shots2 img{aspect-ratio:1/2;object-fit:cover;object-position:top;background:#fff}
+.road{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.road li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+section:nth-of-type(even) .road li{background:var(--paper)}
+.road b{display:block;font-size:17px}
+.inv{background:#2b2140!important;color:#ece6f7}.inv h2{color:#fff}.inv .lead{color:#cfc5e4}.inv .kicker{color:#c8b6f0}
+.inv .card{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.16);color:#ece6f7}
+.inv .num{font:650 34px var(--serif);color:#fff;display:block}.inv a{color:#d9c9ff}
+.motto{font-family:var(--serif);font-style:italic;color:#d9c9ff;font-size:18px}
+.langs{margin:0 0 14px;font-size:14px}.langs a{color:#e9c77b;text-decoration:none;font-weight:600}.langs a[aria-current]{color:#fff;text-decoration:underline}.langs span{color:#a88;margin:0 6px}
+.btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;margin-top:8px}
+.inv .btn{background:#d9c9ff;color:#2b2140}
+.fit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
+@media (max-width:640px){.croquis{overflow-x:auto}.croquis svg{min-width:600px}}
+@media (max-width:860px){.hero-in,.grid2,.twocol,.fit{grid-template-columns:1fr}.hero img{max-width:200px;order:-1}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.step img{aspect-ratio:3/5}section{padding:52px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="langs"><a href="index.html">English</a><span>·</span><a href="es.html">Español</a><span>·</span><a href="nl.html" aria-current="page">Nederlands</a></p>
+      <div class="kicker">BOTIA · transparantie over voeding</div>
+      <h1>BOTIA, <em>eenvoudig uitgelegd</em></h1>
+      <p>BOTIA leest de echte ingrediëntenlijst op het etiket en laat zien wat elk ingrediënt is, waarom het ertoe doet en welke officiële instantie dat zegt. Met die kennis beslis je zelf.</p>
+      <ul class="facts">
+        <li>Android-app in Google Play</li>
+        <li>Website: botia-safefood.com</li>
+        <li>15 talen</li>
+        <li>Onafhankelijk van voedingsmerken</li>
+      </ul>
+    </div>
+    <img src="img/robot.png" alt="De BOTIA-robot, een pot met armen en benen, die zwaait">
+  </div>
+</header>
+
+<nav class="toc" aria-label="Onderdelen">
+  <div class="wrap">
+    <a href="#different">Waarom het anders is</a>
+    <a href="#how">Hoe het werkt</a>
+    <a href="#modules">De modules</a>
+    <a href="#traceability">Traceerbaarheid</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="different">
+  <div class="wrap">
+    <div class="kicker">1 · Het idee</div>
+    <h2>Waarom BOTIA anders aanvoelt</h2>
+    <p class="lead">De meeste voedingsapps geven elk product een cijfer of een kleur, en jij volgt dat. BOTIA laat je de informatie achter het product zien, zodat jij beslist. Daarom hebben mensen soms even nodig om het te begrijpen: het is niet het soort app dat ze gewend zijn.</p>
+    <div class="grid2 compare">
+      <div class="card them">
+        <h3>Een typische app met scores</h3>
+        <ul>
+          <li>Scant de barcode en zoekt het product op in een database</li>
+          <li>Geeft één cijfer of kleur voor het hele product</li>
+          <li>Iemand anders heeft al besloten wat “goed” voor je is</li>
+        </ul>
+      </div>
+      <div class="card us">
+        <h3>BOTIA</h3>
+        <ul>
+          <li>Leest de echte ingrediëntenlijst op de verpakking, in elke taal</li>
+          <li>Laat zien wat elk ingrediënt is en waarom het voor jou belangrijk kan zijn</li>
+          <li>Koppelt elke uitspraak aan de officiële bron: WHO, EFSA, IARC, FAO, Codex Alimentarius en nationale autoriteiten</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note"><b>Het motto van BOTIA:</b> BOTIA geeft mensen zeggenschap door kennis. Zonder informatie is er geen echte keuzevrijheid.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kicker">2 · Hoe het werkt</div>
+    <h2>Van het etiket naar de officiële bron</h2>
+    <p class="lead">Er zijn twee ingangen: een foto van de ingrediëntenlijst, of de code op de verpakking. Beide eindigen op dezelfde plek: een duidelijk resultaat op je telefoon, in je eigen taal, met de bronnen één tik verderop.</p>
+
+    <div class="croquis">
+      <svg viewBox="0 0 680 580" role="img" aria-labelledby="ct cd">
+        <title id="ct">Hoe BOTIA werkt</title>
+        <desc id="cd">De foto van het etiket gaat door een tekstleesmodel en het algoritme van BOTIA. De code op de verpakking gaat door traceerbaarheid. Beide komen uit bij het resultaat op de telefoon, verdeeld in modules op basis van wetenschappelijk bewijs en van persoonlijke keuze. Elk resultaat opent de bijbehorende pagina op de website van BOTIA, met bronnen.</desc>
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#8a7a7e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+        <style>.t{font:600 15px 'Source Sans 3',Arial,sans-serif}.s{font:400 13px 'Source Sans 3',Arial,sans-serif}.l{stroke:#8a7a7e;stroke-width:1.2}</style>
+        <g><rect x="40" y="40" width="290" height="58" rx="8" fill="#e1f5ee" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="185" y="62" text-anchor="middle" fill="#085041">Foto van het etiket</text><text class="s" x="185" y="83" text-anchor="middle" fill="#0f6e56">Leest de echte ingrediëntenlijst</text></g>
+        <g><rect x="360" y="40" width="280" height="58" rx="8" fill="#eeedfe" stroke="#534ab7" stroke-width=".8"/><text class="t" x="500" y="62" text-anchor="middle" fill="#3c3489">Code op de verpakking</text><text class="s" x="500" y="83" text-anchor="middle" fill="#534ab7">QR, DataMatrix, eiercode</text></g>
+        <line class="l" x1="185" y1="98" x2="185" y2="134" marker-end="url(#ar)"/><line class="l" x1="500" y1="98" x2="500" y2="134" marker-end="url(#ar)"/>
+        <g><rect x="40" y="136" width="290" height="58" rx="8" fill="#e1f5ee" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="185" y="158" text-anchor="middle" fill="#085041">AI-model dat tekst leest (OCR)</text><text class="s" x="185" y="179" text-anchor="middle" fill="#0f6e56">In Europa, bewaart geen gegevens</text></g>
+        <g><rect x="360" y="136" width="280" height="58" rx="8" fill="#eeedfe" stroke="#534ab7" stroke-width=".8"/><text class="t" x="500" y="158" text-anchor="middle" fill="#3c3489">Traceerbaarheid</text><text class="s" x="500" y="179" text-anchor="middle" fill="#534ab7">Wat achter de code zit</text></g>
+        <line class="l" x1="185" y1="194" x2="185" y2="230" marker-end="url(#ar)"/>
+        <g><rect x="40" y="232" width="290" height="58" rx="8" fill="#e1f5ee" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="185" y="254" text-anchor="middle" fill="#085041">Eigen algoritme van BOTIA</text><text class="s" x="185" y="275" text-anchor="middle" fill="#0f6e56">Deelt elk ingrediënt in</text></g>
+        <line class="l" x1="185" y1="290" x2="185" y2="328" marker-end="url(#ar)"/><line class="l" x1="500" y1="194" x2="500" y2="328" marker-end="url(#ar)"/>
+        <rect x="40" y="330" width="600" height="126" rx="16" fill="#f6f1ea" stroke="#b9aaa0" stroke-width=".8"/>
+        <text class="t" x="340" y="356" text-anchor="middle" fill="#2a1a1f">Resultaat op je telefoon, in je taal</text>
+        <rect x="60" y="376" width="270" height="58" rx="8" fill="#fff" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="195" y="398" text-anchor="middle" fill="#085041">Wetenschappelijk bewijs</text><text class="s" x="195" y="419" text-anchor="middle" fill="#0f6e56">WHO, EFSA, IARC, Codex</text>
+        <rect x="350" y="376" width="270" height="58" rx="8" fill="#fff" stroke="#534ab7" stroke-width=".8"/><text class="t" x="485" y="398" text-anchor="middle" fill="#3c3489">Persoonlijke keuze</text><text class="s" x="485" y="419" text-anchor="middle" fill="#534ab7">Islamitisch, Dierlijk</text>
+        <line class="l" x1="340" y1="456" x2="340" y2="494" marker-end="url(#ar)"/>
+        <rect x="170" y="496" width="340" height="58" rx="8" fill="#fff" stroke="#6b1e2e" stroke-width=".8"/><text class="t" x="340" y="518" text-anchor="middle" fill="#4a1622">Website botia-safefood.com</text><text class="s" x="340" y="539" text-anchor="middle" fill="#6b1e2e">Elk resultaat opent zijn pagina, met bronnen</text>
+      </svg>
+    </div>
+
+    <h3>Zo ziet het eruit in de supermarkt</h3>
+    <div class="steps">
+      <div class="step"><figure><img src="img/label.jpg" alt="Foto van de ingrediëntenlijst op een verpakking"><figcaption><b>1. Foto</b>Je fotografeert de ingrediëntenlijst.</figcaption></figure></div>
+      <div class="step"><figure><img style="object-fit:contain;background:#1b1012" src="img/result.jpg" alt="Resultaatscherm van BOTIA in de app"><figcaption><b>2. Resultaat</b>De app toont de gevonden ingrediënten, per module.</figcaption></figure></div>
+      <div class="step"><figure><img src="img/ingredient-light-nl.jpg" alt="Ingrediëntpagina van natriumbicarbonaat, E500"><figcaption><b>3. Ingrediënt</b>Een korte pagina zegt wat het is, in gewone woorden.</figcaption></figure></div>
+      <div class="step"><figure><img src="img/why-light-nl.jpg" alt="Waarom BOTIA het markeert en wat BOTIA wel en niet kan zeggen"><figcaption><b>4. Waarom het ertoe doet</b>Waarom het gemarkeerd is, en wat BOTIA wel en niet kan zeggen.</figcaption></figure></div>
+      <div class="step"><figure><img src="img/sources-light-nl.jpg" alt="Lijst met officiële bronnen over natriumbicarbonaat"><figcaption><b>5. Bronnen</b>Elke uitspraak is gekoppeld aan de bron.</figcaption></figure></div>
+      <div class="step"><figure><img style="object-fit:contain;background:#fff" src="img/source.jpg" alt="Officiële WHO-beoordeling (JECFA) van natriumbicarbonaat"><figcaption><b>6. Officieel document</b>Het origineel, bijvoorbeeld een beoordeling van de WHO.</figcaption></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="modules">
+  <div class="wrap">
+    <div class="kicker">3 · De modules</div>
+    <h2>Waar BOTIA naar kijkt, en waar dat vandaan komt</h2>
+    <p class="lead">Elk ingrediënt wordt behandeld als ingrediënt. De modules zijn gewoon de manier waarop BOTIA groepeert wat het vindt. Er zijn twee soorten: modules op basis van wetenschappelijk bewijs, en modules op basis van persoonlijke keuzes die BOTIA respecteert zonder te oordelen.</p>
+
+    <div class="modgroup">
+      <h3><span class="tag ev">Wetenschappelijk bewijs</span></h3>
+      <div class="mods">
+        <div class="mod"><img src="img/icon-sugar.png" alt=""><div><h4>Suiker</h4><p>Toegevoegde en verborgen suikers, onder hun vele namen.</p><span class="src">WHO, EFSA</span></div></div>
+        <div class="mod"><img src="img/icon-sweeteners.png" alt=""><div><h4>Zoetstoffen</h4><p>Zoetstoffen en polyolen die suiker vervangen.</p><span class="src">WHO, EFSA, JECFA</span></div></div>
+        <div class="mod"><img src="img/icon-texture.png" alt=""><div><h4>Textuur</h4><p>Verdikkingsmiddelen, gommen en emulgatoren die voedsel bij elkaar houden.</p><span class="src">EFSA, Codex</span></div></div>
+        <div class="mod"><img src="img/icon-flavors.png" alt=""><div><h4>Smaakstoffen</h4><p>Aroma's en smaakversterkers, zoals glutamaten.</p><span class="src">EFSA, Codex</span></div></div>
+        <div class="mod"><img src="img/icon-enumbers.png" alt=""><div><h4>E-nummers</h4><p>Codes van additieven, vertaald naar wat ze echt zijn.</p><span class="src">EFSA, JECFA, EU-wetgeving</span></div></div>
+        <div class="mod"><img src="img/icon-mujer.png" alt=""><div><h4>Vrouw</h4><p>Bewijs dat specifiek gaat over de biologie van vrouwen, bijvoorbeeld over hormonen of zwangerschap.</p><span class="src">WHO, EFSA, IARC, Codex</span></div></div>
+      </div>
+    </div>
+
+    <div class="modgroup">
+      <h3><span class="tag ch">Persoonlijke keuze</span></h3>
+      <div class="mods">
+        <div class="mod c"><img src="img/icon-muslim.png" alt=""><div><h4>Islamitisch</h4><p>Markeert haram en twijfelachtige (mashbooh) ingrediënten, zoals varkensvlees, bloed of alcohol.</p><span class="src">Herkomst van ingrediënten</span></div></div>
+        <div class="mod c"><img src="img/icon-animal.png" alt=""><div><h4>Dierlijk</h4><p>Ingrediënten van dierlijke herkomst, van onzekere herkomst of zonder dierlijke herkomst. Handig voor vegetariërs en veganisten.</p><span class="src">Herkomst van ingrediënten</span></div></div>
+      </div>
+    </div>
+
+    <p class="note">BOTIA doet geen eigen beweringen en certificeert geen producten. Het geeft weer wat internationale en nationale autoriteiten zeggen, en neemt nooit geld aan van voedingsmerken.</p>
+  </div>
+</section>
+
+<section id="traceability">
+  <div class="wrap">
+    <div class="kicker">4 · Traceerbaarheid</div>
+    <h2>Als de informatie achter een code verdwijnt</h2>
+    <p class="lead">Informatie over voeding verhuist van de bedrukte verpakking naar codes: QR-codes van GS1 Digital Link, de digitale etiketten van China, de voedsel-QR van Korea, het elektronische wijnetiket van de EU. Voor de industrie is dat goedkoper, maar het roept een simpele vraag op: hoe weten mensen wat ze eten als de informatie achter een code zit? Daar richt BOTIA zich nu op.</p>
+    <div class="card"><h3>Leest de codes</h3><p>Sinds versie 1.0.5 leest BOTIA de QR- of DataMatrix-code op de verpakking en de code op eieren, en laat zien welke informatie er echt achter zit.</p></div>
+    <p class="note">De camera die de gedrukte ingrediëntenlijst leest, blijft het hart van BOTIA. Het lezen van codes komt erbij; het vervangt dat niet.</p>
+  </div>
+</section>
+
+<section><div class="wrap" style="text-align:center"><a class="btn" href="https://botia-safefood.com">Bezoek botia-safefood.com</a></div></section>
+</main>
+
+<footer>
+  <div class="wrap">Paloma García Muley · Oprichter en ontwikkelaar van BOTIA · ServiceHub, Nederland</div>
+</footer>
+</body>
+</html>
