@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4a1622">
+<title>BOTIA, expliqué simplement · Paloma García Muley</title>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<link rel="alternate" hreflang="nl" href="nl.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<meta name="description" content="Ce qu’est BOTIA, comment il fonctionne, ses modules et la traçabilité.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap');
+:root{--ink:#2a1a1f;--muted:#6b5a5e;--wine:#6b1e2e;--wine-dark:#4a1622;--gold:#b8892f;--gold-soft:#f3e6c8;--paper:#fbf8f3;--card:#fff;--line:#e8dfd2;--teal:#0f6e56;--teal-soft:#e1f5ee;--plum:#534ab7;--plum-soft:#eeedfe;--serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--wine)}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px}
+p{margin:0 0 1em}.lead{font-size:19px;color:var(--muted);max-width:720px}
+.kicker{font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+header.hero{background:var(--wine-dark);color:#fbf1e6;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center;padding:64px 0 56px}
+.hero h1{font-size:clamp(38px,5.4vw,64px);color:#fff}.hero h1 em{font-style:normal;color:#e9c77b}
+.hero p{font-size:19px;color:#ead9cf;max-width:600px}
+.hero img{width:100%;max-width:300px;justify-self:center}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.facts li{border:1px solid rgba(233,199,123,.45);border-radius:999px;padding:6px 14px;font-size:14px;color:#f3e3c9}
+nav.toc{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav.toc .wrap{display:flex;gap:22px;overflow-x:auto;padding:12px 0;white-space:nowrap}
+nav.toc a{text-decoration:none;font-size:14px;font-weight:600;color:var(--muted)}nav.toc a:hover{color:var(--wine)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}section:nth-of-type(even){background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+section:nth-of-type(even) .card{background:var(--paper)}
+.compare .card h3{font-size:19px}.compare .them{opacity:.85}.compare .us{border:2px solid var(--wine)}
+.compare ul{margin:0;padding-left:20px}.compare li{margin-bottom:6px}
+.croquis{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:28px 0}
+.croquis svg{width:100%;max-width:720px;margin:auto;height:auto;display:block}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:28px}
+.step figure{margin:0}.step img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#fff}
+.step figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.4}.step b{display:block;color:var(--ink);font-size:15px}
+.modgroup{margin-top:30px}.modgroup>h3{display:flex;align-items:center;gap:10px}
+.tag{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 8px}
+.tag.ev{background:var(--teal-soft);color:var(--teal)}.tag.ch{background:var(--plum-soft);color:var(--plum)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:14px}
+.mod{display:flex;gap:14px;align-items:flex-start}.mod img{width:58px;height:58px;flex:none}
+.mod h4{margin:0 0 4px;font-size:17px}.mod p{font-size:15px;color:var(--muted);margin:0}
+.src{font-size:13px;color:var(--teal);font-weight:600;margin-top:6px;display:block}.mod.c .src{color:var(--plum)}
+.note{border-left:4px solid var(--gold);background:var(--gold-soft);padding:14px 18px;border-radius:0 10px 10px 0;margin:24px 0 0;font-size:16px}
+.twocol{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.twocol img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.shots2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.shots2 img{aspect-ratio:1/2;object-fit:cover;object-position:top;background:#fff}
+.road{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.road li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+section:nth-of-type(even) .road li{background:var(--paper)}
+.road b{display:block;font-size:17px}
+.inv{background:#2b2140!important;color:#ece6f7}.inv h2{color:#fff}.inv .lead{color:#cfc5e4}.inv .kicker{color:#c8b6f0}
+.inv .card{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.16);color:#ece6f7}
+.inv .num{font:650 34px var(--serif);color:#fff;display:block}.inv a{color:#d9c9ff}
+.motto{font-family:var(--serif);font-style:italic;color:#d9c9ff;font-size:18px}
+.langs{margin:0 0 14px;font-size:14px}.langs a{color:#e9c77b;text-decoration:none;font-weight:600}.langs a[aria-current]{color:#fff;text-decoration:underline}.langs span{color:#a88;margin:0 6px}
+.btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;margin-top:8px}
+.inv .btn{background:#d9c9ff;color:#2b2140}
+.fit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
+@media (max-width:640px){.croquis{overflow-x:auto}.croquis svg{min-width:600px}}
+@media (max-width:860px){.hero-in,.grid2,.twocol,.fit{grid-template-columns:1fr}.hero img{max-width:200px;order:-1}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.step img{aspect-ratio:3/5}section{padding:52px 0}}
+.trust{background:#fff;border-bottom:1px solid var(--line)}.trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:26px 0}.trust div div{border-left:4px solid var(--wine);padding:4px 0 4px 14px}.trust b{display:block;font-family:var(--serif);font-size:19px;color:var(--wine-dark);margin-bottom:4px}.trust p{margin:0;font-size:15px;color:var(--muted);line-height:1.45}@media (max-width:860px){.trust .wrap{grid-template-columns:1fr}}
+.trust{background:#fff;border-bottom:1px solid var(--line)}.trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:26px 0}.trust div div{border-left:4px solid var(--wine);padding:4px 0 4px 14px}.trust b{display:block;font-family:var(--serif);font-size:19px;color:var(--wine-dark);margin-bottom:4px}.trust p{margin:0;font-size:15px;color:var(--muted);line-height:1.45}@media (max-width:860px){.trust .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="langs"><a href="index.html">English</a><span>·</span><a href="es.html">Español</a><span>·</span><a href="nl.html">Nederlands</a><span>·</span><a href="de.html">Deutsch</a><span>·</span><a href="fr.html" aria-current="page">Français</a></p>
+      <div class="kicker">BOTIA · transparence alimentaire</div>
+      <h1>BOTIA, <em>expliqué simplement</em></h1>
+      <p>BOTIA lit la vraie liste d’ingrédients sur l’étiquette et vous montre ce qu’est chaque ingrédient, pourquoi il compte et quel organisme officiel le dit. Avec ces connaissances, c’est vous qui décidez.</p>
+      <ul class="facts">
+        <li>Application Android sur Google Play</li>
+        <li>Site web : botia-safefood.com</li>
+        <li>15 langues</li>
+        <li>Indépendant des marques alimentaires</li>
+      </ul>
+    </div>
+    <img src="img/robot.png" alt="Le robot BOTIA, un bocal avec des bras et des jambes, qui fait signe">
+  </div>
+</header>
+
+<!--trust--><div class="trust"><div class="wrap"><div><b>Pas d’argent des marques alimentaires</b><p>BOTIA n’accepte jamais d’argent des entreprises alimentaires. Il ne certifie ni ne promeut aucun produit.</p></div><div><b>Fait en Europe</b><p>Développé aux Pays-Bas. Les photos d’étiquettes sont lues sur des serveurs en Europe.</p></div><div><b>Vos photos ne sont pas conservées</b><p>La photo de l’étiquette sert uniquement à lire les ingrédients. Elle n’est pas enregistrée.</p></div></div></div><!--/trust-->
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <a href="#different">Ce qui change</a>
+    <a href="#how">Comment ça marche</a>
+    <a href="#modules">Les modules</a>
+    <a href="#traceability">Traçabilité</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="different">
+  <div class="wrap">
+    <div class="kicker">1 · L’idée</div>
+    <h2>Pourquoi BOTIA est différent</h2>
+    <p class="lead">La plupart des applis alimentaires donnent à chaque produit une note ou une couleur, et on la suit. BOTIA vous montre l’information derrière le produit, pour que la décision vous appartienne. C’est pourquoi il faut parfois un moment pour le comprendre : ce n’est pas le type d’appli auquel on est habitué.</p>
+    <div class="grid2 compare">
+      <div class="card them">
+        <h3>Une appli de notation classique</h3>
+        <ul>
+          <li>Scanne le code-barres et cherche le produit dans une base de données</li>
+          <li>Donne une seule note ou couleur pour tout le produit</li>
+          <li>Quelqu’un d’autre a déjà décidé ce qui est « bon » pour vous</li>
+        </ul>
+      </div>
+      <div class="card us">
+        <h3>BOTIA</h3>
+        <ul>
+          <li>Lit la vraie liste d’ingrédients imprimée sur l’emballage, dans n’importe quelle langue</li>
+          <li>Montre ce qu’est chaque ingrédient et pourquoi il peut vous concerner</li>
+          <li>Relie chaque affirmation à la source officielle : OMS, EFSA, CIRC, FAO, Codex Alimentarius et autorités nationales</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note"><b>La devise de BOTIA :</b> BOTIA donne aux gens la souveraineté par la connaissance. Il n’y a pas de vraie liberté de choix sans information.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kicker">2 · Comment ça marche</div>
+    <h2>De l’étiquette à la source officielle</h2>
+    <p class="lead">Il y a deux entrées : une photo de la liste d’ingrédients, ou le code imprimé sur l’emballage. Les deux mènent au même endroit : un résultat clair sur votre téléphone, dans votre langue, avec les sources à portée de doigt.</p>
+
+    <div class="croquis">
+      <svg viewBox="0 0 680 580" role="img" aria-labelledby="ct cd">
+        <title id="ct">Comment fonctionne BOTIA</title>
+        <desc id="cd">La photo de l’étiquette passe par un modèle de lecture de texte et par l’algorithme de BOTIA. Le code de l’emballage passe par la traçabilité. Les deux arrivent au résultat sur le téléphone, réparti en modules de preuves scientifiques et de choix personnel. Chaque résultat ouvre sa page sur le site de BOTIA, avec les sources.</desc>
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#8a7a7e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+        <style>.t{font:600 15px 'Source Sans 3',Arial,sans-serif}.s{font:400 13px 'Source Sans 3',Arial,sans-serif}.l{stroke:#8a7a7e;stroke-width:1.2}</style>
+        <g><rect x="40" y="40" width="290" height="58" rx="8" fill="#e1f5ee" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="185" y="62" text-anchor="middle" fill="#085041">Photo de l’étiquette</text><text class="s" x="185" y="83" text-anchor="middle" fill="#0f6e56">Lit la vraie liste d’ingrédients</text></g>
+        <g><rect x="360" y="40" width="280" height="58" rx="8" fill="#eeedfe" stroke="#534ab7" stroke-width=".8"/><text class="t" x="500" y="62" text-anchor="middle" fill="#3c3489">Code sur l’emballage</text><text class="s" x="500" y="83" text-anchor="middle" fill="#534ab7">QR, DataMatrix, code des œufs</text></g>
+        <line class="l" x1="185" y1="98" x2="185" y2="134" marker-end="url(#ar)"/><line class="l" x1="500" y1="98" x2="500" y2="134" marker-end="url(#ar)"/>
+        <g><rect x="40" y="136" width="290" height="58" rx="8" fill="#e1f5ee" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="185" y="158" text-anchor="middle" fill="#085041">IA de lecture de texte (OCR)</text><text class="s" x="185" y="179" text-anchor="middle" fill="#0f6e56">Hébergé en Europe, ne garde aucune donnée</text></g>
+        <g><rect x="360" y="136" width="280" height="58" rx="8" fill="#eeedfe" stroke="#534ab7" stroke-width=".8"/><text class="t" x="500" y="158" text-anchor="middle" fill="#3c3489">Traçabilité</text><text class="s" x="500" y="179" text-anchor="middle" fill="#534ab7">Ce qu’il y a derrière le code</text></g>
+        <line class="l" x1="185" y1="194" x2="185" y2="230" marker-end="url(#ar)"/>
+        <g><rect x="40" y="232" width="290" height="58" rx="8" fill="#e1f5ee" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="185" y="254" text-anchor="middle" fill="#085041">L’algorithme propre de BOTIA</text><text class="s" x="185" y="275" text-anchor="middle" fill="#0f6e56">Classe chaque ingrédient</text></g>
+        <line class="l" x1="185" y1="290" x2="185" y2="328" marker-end="url(#ar)"/><line class="l" x1="500" y1="194" x2="500" y2="328" marker-end="url(#ar)"/>
+        <rect x="40" y="330" width="600" height="126" rx="16" fill="#f6f1ea" stroke="#b9aaa0" stroke-width=".8"/>
+        <text class="t" x="340" y="356" text-anchor="middle" fill="#2a1a1f">Résultat sur votre téléphone, dans votre langue</text>
+        <rect x="60" y="376" width="270" height="58" rx="8" fill="#fff" stroke="#0f6e56" stroke-width=".8"/><text class="t" x="195" y="398" text-anchor="middle" fill="#085041">Preuves scientifiques</text><text class="s" x="195" y="419" text-anchor="middle" fill="#0f6e56">OMS, EFSA, CIRC, Codex</text>
+        <rect x="350" y="376" width="270" height="58" rx="8" fill="#fff" stroke="#534ab7" stroke-width=".8"/><text class="t" x="485" y="398" text-anchor="middle" fill="#3c3489">Choix personnel</text><text class="s" x="485" y="419" text-anchor="middle" fill="#534ab7">Musulman, Animal</text>
+        <line class="l" x1="340" y1="456" x2="340" y2="494" marker-end="url(#ar)"/>
+        <rect x="170" y="496" width="340" height="58" rx="8" fill="#fff" stroke="#6b1e2e" stroke-width=".8"/><text class="t" x="340" y="518" text-anchor="middle" fill="#4a1622">Site web botia-safefood.com</text><text class="s" x="340" y="539" text-anchor="middle" fill="#6b1e2e">Chaque résultat ouvre sa page, avec les sources</text>
+      </svg>
+    </div>
+
+    <h3>À quoi ça ressemble au supermarché</h3>
+    <div class="steps">
+      <div class="step"><figure><img src="img/label.jpg" alt="Photo de la liste d’ingrédients sur un emballage"><figcaption><b>1. Photo</b>Vous photographiez la liste d’ingrédients.</figcaption></figure></div>
+      <div class="step"><figure><img style="object-fit:contain;background:#1b1012" src="img/result.jpg" alt="Écran de résultat de BOTIA dans l’appli"><figcaption><b>2. Résultat</b>L’appli montre les ingrédients trouvés, regroupés par module.</figcaption></figure></div>
+      <div class="step"><figure><img src="img/ingredient-light.jpg" alt="Page de l’ingrédient bicarbonate de sodium, E500"><figcaption><b>3. Ingrédient</b>Une page courte dit ce que c’est, avec des mots simples.</figcaption></figure></div>
+      <div class="step"><figure><img src="img/why-light.jpg" alt="Pourquoi BOTIA le signale, et ce que BOTIA peut et ne peut pas dire"><figcaption><b>4. Pourquoi c’est important</b>Pourquoi il est signalé, et ce que BOTIA peut et ne peut pas vous dire.</figcaption></figure></div>
+      <div class="step"><figure><img src="img/sources-light.jpg" alt="Liste des sources officielles pour le bicarbonate de sodium"><figcaption><b>5. Sources</b>Chaque affirmation est reliée à sa source.</figcaption></figure></div>
+      <div class="step"><figure><img style="object-fit:contain;background:#fff" src="img/source.jpg" alt="Évaluation officielle OMS/JECFA du bicarbonate de sodium"><figcaption><b>6. Document officiel</b>L’original, par exemple une évaluation de l’OMS.</figcaption></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="modules">
+  <div class="wrap">
+    <div class="kicker">3 · Les modules</div>
+    <h2>Ce que BOTIA examine, et d’où vient l’information</h2>
+    <p class="lead">Chaque ingrédient est traité comme un ingrédient. Les modules sont simplement la façon dont BOTIA regroupe ce qu’il trouve. Il y en a deux sortes : ceux fondés sur les preuves scientifiques, et ceux fondés sur des choix personnels que BOTIA respecte sans juger.</p>
+
+    <div class="modgroup">
+      <h3><span class="tag ev">Preuves scientifiques</span></h3>
+      <div class="mods">
+        <div class="mod"><img src="img/icon-sugar.png" alt=""><div><h4>Sucre</h4><p>Sucres ajoutés et cachés, sous leurs nombreux noms.</p><span class="src">OMS, EFSA</span></div></div>
+        <div class="mod"><img src="img/icon-sweeteners.png" alt=""><div><h4>Édulcorants</h4><p>Édulcorants et polyols qui remplacent le sucre.</p><span class="src">OMS, EFSA, JECFA</span></div></div>
+        <div class="mod"><img src="img/icon-texture.png" alt=""><div><h4>Texture</h4><p>Épaississants, gommes et émulsifiants qui donnent sa tenue à l’aliment.</p><span class="src">EFSA, Codex</span></div></div>
+        <div class="mod"><img src="img/icon-flavors.png" alt=""><div><h4>Arômes</h4><p>Arômes et exhausteurs de goût, comme les glutamates.</p><span class="src">EFSA, Codex</span></div></div>
+        <div class="mod"><img src="img/icon-enumbers.png" alt=""><div><h4>Additifs E</h4><p>Les codes d’additifs traduits en ce qu’ils sont vraiment.</p><span class="src">EFSA, JECFA, droit de l’UE</span></div></div>
+        <div class="mod"><img src="img/icon-mujer.png" alt=""><div><h4>Femme</h4><p>Preuves propres à la biologie des femmes, par exemple sur les hormones ou la grossesse.</p><span class="src">OMS, EFSA, CIRC, Codex</span></div></div>
+      </div>
+    </div>
+
+    <div class="modgroup">
+      <h3><span class="tag ch">Choix personnel</span></h3>
+      <div class="mods">
+        <div class="mod c"><img src="img/icon-muslim.png" alt=""><div><h4>Musulman</h4><p>Signale les ingrédients haram et douteux (mashbooh), comme le porc, le sang ou l’alcool.</p><span class="src">Origine de l’ingrédient</span></div></div>
+        <div class="mod c"><img src="img/icon-animal.png" alt=""><div><h4>Animal</h4><p>Ingrédients d’origine animale, d’origine incertaine ou sans origine animale. Utile pour les végétariens et les végans.</p><span class="src">Origine de l’ingrédient</span></div></div>
+      </div>
+    </div>
+
+    <p class="note">BOTIA ne fait aucune affirmation propre et ne certifie pas de produits. Il rapporte ce que disent les autorités internationales et nationales, et n’accepte jamais d’argent des marques alimentaires.</p>
+  </div>
+</section>
+
+<section id="traceability">
+  <div class="wrap">
+    <div class="kicker">4 · Traçabilité</div>
+    <h2>Quand l’information passe derrière un code</h2>
+    <p class="lead">L’information alimentaire passe de l’emballage imprimé aux codes : QR GS1 Digital Link, étiquettes numériques chinoises, QR alimentaire coréen, étiquette électronique européenne du vin. C’est moins cher pour l’industrie, mais cela pose une question simple : comment saura-t-on ce qu’on mange si l’information est derrière un code ? C’est là que BOTIA concentre ses efforts aujourd’hui.</p>
+    <div class="card"><h3>Lit les codes</h3><p>Depuis la version 1.0.5, BOTIA lit le code QR ou DataMatrix de l’emballage et le code imprimé sur les œufs, et montre quelle information se trouve vraiment derrière.</p></div>
+    <p class="note">La caméra qui lit la liste d’ingrédients imprimée reste au cœur de BOTIA. La lecture des codes la complète, elle ne la remplace pas.</p>
+  </div>
+</section>
+
+<section><div class="wrap" style="text-align:center"><a class="btn" href="https://botia-safefood.com">Visiter botia-safefood.com</a></div></section>
+</main>
+
+<footer>
+  <div class="wrap">Paloma García Muley · Fondatrice et développeuse de BOTIA · ServiceHub, Pays-Bas</div>
+</footer>
+</body>
+</html>
